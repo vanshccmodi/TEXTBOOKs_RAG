@@ -1,0 +1,3463 @@
+CHUNK 1
+Chapter 3 TRIGONOMETRIC FUNCTIONS vA mathematician knows how to solve a problem, he can not solve it. – MILNE v 3.1 Introduction The word ‘trigonometry’ is derived from the Greek words ‘trigon’ and ‘metron’ and it means ‘measuring the sides of a triangle’. The subject was originally developed to solve geometric problems involving triangles. It was studied by sea captains for navigation, surveyor to map out the new lands, by engineers and others. Currently, trigonometry is used in many areas such as the science of seismology, designing electric circuits, describing the state of an atom, predicting the heights of tides in the ocean, analysing a musical tone and in many other areas. In earlier classes, we have studied the trigonometric Arya Bhatt ratios of acute angles as the ratio of the sides of a right (476-550) angled triangle. We have also studied the trigonometric identities and application of trigonometric ratios in solving the problems related to heights and distances. In this
+
+CHUNK 2
+Chapter, we will generalise the concept of trigonometric ratios to trigonometric functions and study their properties. 3.2 Angles Angle is a measure of rotation of a given ray about its initial point. The original ray is Vertex Fig 3.1
+
+CHUNK 3
+11076CHOS
+
+Chapter 3
+
+TRIGONOMETRIC FUNCTIONS
+
+CHUNK 4
+vA mathematician knows how to solve a problem, he can not solve it. – MILNE v 3.1 Introduction The word ‘trigonometry’ is derived from the Greek words ‘trigon’ and ‘metron’ and it means ‘measuring the sides of a triangle’. The subject was originally developed to solve geometric problems involving triangles. It was studied by sea captains for navigation, surveyor to map out the new lands, by engineers and others. Currently, trigonometry is used in many areas such as the science of seismology, designing electric circuits, describing the state of an atom, predicting the heights of tides in the ocean, analysing a musical tone and in many other areas. In earlier classes, we have studied the trigonometric Arya Bhatt ratios of acute angles as the ratio of the sides of a right (476-550) angled triangle. We have also studied the trigonometric identities and application of trigonometric ratios in solving the problems related to heights and distances. In this Chapter, we will generalise the
+
+CHUNK 5
+concept of trigonometric ratios to trigonometric functions and study their properties. 3.2 Angles Angle is a measure of rotation of a given ray about its initial point. The original ray is Vertex
+
+CHUNK 6
+vA mathematician knows how to solve a problem,
+
+he can not solve it. – MILNE v
+
+3.1 Introduction The word ‘trigonometry’ is derived from the Greek words ‘trigon’ and ‘metron’ and it means ‘measuring the sides of a triangle’. The subject was originally developed to solve geometric problems involving triangles. It was studied by sea captains for navigation, surveyor to map out the new lands, by engineers and others. Currently, trigonometry is used in many areas such as the science of seismology, designing electric circuits, describing the state of an atom,
+
+Arya Bhatt
+
+predicting the heights of tides in the ocean, analysing a
+
+musical tone and in many other areas. In earlier classes, we have studied the trigonometric Arya Bhatt ratios of acute angles as the ratio of the sides of a right (476-550) angled triangle. We have also studied the trigonometric identities and application of trigonometric ratios in solving the problems related to heights and distances. In this
+
+CHUNK 7
+Chapter, we will generalise the concept of trigonometric ratios to trigonometric functions
+
+and study their properties.
+
+3.2 Angles
+
+Fig 3.1
+
+CHUNK 8
+44 MATHEMATICS called the initial side and the final position of the ray after rotation is called the terminal side of the angle. The point of rotation is called the vertex. If the direction of rotation is anticlockwise, the angle is said to be positive and if the direction of rotation is clockwise, then the angle is negative (Fig 3.1). The measure of an angle is the amount of rotation performed to get the terminal side from the initial side. There are several units for Fig 3.2 measuring angles. The definition of an angle suggests a unit, viz. one complete revolution from the position of the initial side as indicated in Fig 3.2. This is often convenient for large angles. For example, we can say that a rapidly spinning wheel is making an angle of say 15 revolution per second. We shall describe two other units of measurement of an angle which are most commonly used, viz. degree measure and radian measure. th 1 3.2.1 Degree measure If a rotation from the initial side to terminal side is
+
+CHUNK 9
+of 360 a revolution, the angle is said to have a measure of one degree, written as 1°. A degree is divided into 60 minutes, and a minute is divided into 60 seconds . One sixtieth of a degree is called a minute, written as 1′, and one sixtieth of a minute is called a second, written as 1″. 1′ = 60″ Thus, 1° = 60′, Some of the angles whose measures are 360°,180°, 270°, 420°, – 30°, – 420° are shown in Fig 3.3. Fig 3.3
+
+CHUNK 10
+44
+
+MATHEMATICS
+
+called the initial side and the final position of the ray after rotation is called the terminal side of the angle. The point of rotation is called the vertex. If the direction of
+
+rotation is anticlockwise, the angle is said to be positive and if the direction of rotation
+
+is clockwise, then the angle is negative (Fig 3.1). The measure of an angle is the amount of
+
+rotation performed to get the terminal side from
+
+CHUNK 11
+the initial side. There are several units for Fig 3.2 measuring angles. The definition of an angle suggests a unit, viz. one complete revolution from the position of the initial side as indicated in Fig 3.2. This is often convenient for large angles. For example, we can say that a rapidly spinning wheel is making an angle of say 15 revolution per second. We shall describe two other units of measurement of an angle which are most commonly used, viz. degree measure and radian measure. th 1 3.2.1 Degree measure If a rotation from the initial side to terminal side is of 360 a revolution, the angle is said to have a measure of one degree, written as 1°. A degree is divided into 60 minutes, and a minute is divided into 60 seconds . One sixtieth of a degree is called a minute, written as 1′, and one sixtieth of a minute is called a second, written as 1″. 1′ = 60″ Thus, 1° = 60′, Some of the angles whose measures are 360°,180°, 270°, 420°, – 30°, – 420° are shown in Fig 3.3.
+
+CHUNK 12
+the initial side. There are several units for
+
+Fig 3.2 measuring angles. The definition of an angle
+
+suggests a unit, viz. one complete revolution from the position of the initial side as
+
+indicated in Fig 3.2. This is often convenient for large angles. For example, we can say that a rapidly spinning wheel is making an angle of say 15 revolution per second. We shall describe
+
+two other units of measurement of an angle which are most commonly used, viz.
+
+degree measure and radian measure.
+
+th
+
+1
+
+3.2.1 Degree measure If a rotation from the initial side to terminal side is
+
+of
+
+360 a revolution, the angle is said to have a measure of one degree, written as 1°. A degree is divided into 60 minutes, and a minute is divided into 60 seconds . One sixtieth of a degree is
+
+called a minute, written as 1′, and one sixtieth of a minute is called a second, written as 1″.
+
+CHUNK 13
+1′ = 60″ Thus, 1° = 60′,
+
+Fig 3.3
+
+CHUNK 14
+TRIGONOMETRIC FUNCTIONS 45 3.2.2 Radian measure There is another unit for measurement of an angle, called the radian measure. Angle subtended at the centre by an arc of length 1 unit in a unit circle (circle of radius 1 unit) is said to have a measure of 1 radian. In the Fig 3.4(i) to (iv), OA is the initial side and OB is the terminal side. The figures show the 1 1 angles whose measures are 1 radian, –1 radian, 1 radian and –1 radian. 2 2 (ii) (i) (iii) (iv) Fig 3.4 (i) to (iv) We know that the circumference of a circle of radius 1 unit is 2π. Thus, one complete revolution of the initial side subtends an angle of 2π radian. More generally, in a circle of radius r, an arc of length r will subtend an angle of 1 radian. It is well-known that equal arcs of a circle subtend equal angle at the centre. Since in a circle of radius r, an arc of length r subtends an angle whose measure is 1 l radian, an arc of length l will subtend an angle whose measure is radian. Thus, if in r a circle of
+
+CHUNK 15
+radius r, an arc of length l subtends an angle θ radian at the centre, we have l θ = or l = r θ. r
+
+CHUNK 16
+TRIGONOMETRIC FUNCTIONS 45
+
+3.2.2 Radian measure There is another unit for measurement of an angle, called the radian measure. Angle subtended at the centre by an arc of length 1 unit in a
+
+unit circle (circle of radius 1 unit) is said to have a measure of 1 radian. In the Fig
+
+3.4(i) to (iv), OA is the initial side and OB is the terminal side. The figures show the
+
+(ii) (i) (iii) (iv) Fig 3.4 (i) to (iv) We know that the circumference of a circle of radius 1 unit is 2π. Thus, one complete revolution of the initial side subtends an angle of 2π radian. More generally, in a circle of radius r, an arc of length r will subtend an angle of 1 radian. It is well-known that equal arcs of a circle subtend equal angle at the centre. Since in a circle of radius r, an arc of length r subtends an angle whose measure is 1 l radian, an arc of length l will subtend an angle whose measure is radian. Thus, if in r
+
+CHUNK 17
+(iv)
+
+Fig 3.4 (i) to (iv)
+
+We know that the circumference of a circle of radius 1 unit is 2π. Thus, one
+
+complete revolution of the initial side subtends an angle of 2π radian. More generally, in a circle of radius r, an arc of length r will subtend an angle of 1 radian. It is well-known that equal arcs of a circle subtend equal angle at the centre. Since in a circle of radius r, an arc of length r subtends an angle whose measure is 1 l radian, an arc of length l will subtend an angle whose measure is radian. Thus, if in r a circle of radius r, an arc of length l subtends an angle θ radian at the centre, we have
+
+l
+
+θ =
+
+or l = r θ.
+
+r
+
+CHUNK 18
+46 MATHEMATICS P 3.2.3 Relation between radian and real numbers 2 Consider the unit circle with centre O. Let A be any point on the circle. Consider OA as initial side of an angle. Then the length of an arc of the circle will give the radian 1 measure of the angle which the arc will subtend at the centre of the circle. Consider the line PAQ which is 1 A 0 tangent to the circle at A. Let the point A represent the O real number zero, AP represents positive real number and AQ represents negative real numbers (Fig 3.5). If we −1 rope the line AP in the anticlockwise direction along the circle, and AQ in the clockwise direction, then every real −2 number will correspond to a radian measure and conversely. Thus, radian measures and real numbers can Q Fig 3.5 be considered as one and the same. 3.2.4 Relation between degree and radian Since a circle subtends at the centre an angle whose radian measure is 2π and its degree measure is 360°, it follows that 2π radian = 360° or π radian = 180° The
+
+CHUNK 19
+above relation enables us to express a radian measure in terms of degree measure and a degree measure in terms of radian measure. Using approximate value 22 of π as , we have 7 180 ° 1 radian = = 57° 16′ approximately. π π Also 1° = radian = 0.01746 radian approximately. 180 The relation between degree measures and radian measure of some common angles are given in the following table: 60° 90° 180° 270° 360° Degree 30° 45° π π π π 3π Radian π 2π 6 4 3 2 2
+
+CHUNK 20
+46
+
+MATHEMATICS
+
+3.2.3 Relation between radian and real numbers Consider the unit circle with centre O. Let A be any point on the circle. Consider OA as initial side of an angle. Then the length of an arc of the circle will give the radian measure of the angle which the arc will subtend at the centre of the circle. Consider the line PAQ which is tangent to the circle at A. Let the point A represent the real number zero, AP represents positive real number and AQ represents negative real numbers (Fig 3.5). If we rope the line AP in the anticlockwise direction along the circle, and AQ in the clockwise direction, then every real number will correspond to a radian measure and
+
+P
+
+2
+
+1
+
+CHUNK 21
+centre of the circle. Consider the line PAQ which is 1 A 0 tangent to the circle at A. Let the point A represent the O real number zero, AP represents positive real number and AQ represents negative real numbers (Fig 3.5). If we −1 rope the line AP in the anticlockwise direction along the circle, and AQ in the clockwise direction, then every real −2 number will correspond to a radian measure and conversely. Thus, radian measures and real numbers can Q Fig 3.5 be considered as one and the same. 3.2.4 Relation between degree and radian Since a circle subtends at the centre an angle whose radian measure is 2π and its degree measure is 360°, it follows that 2π radian = 360° or π radian = 180° The above relation enables us to express a radian measure in terms of degree measure and a degree measure in terms of radian measure. Using approximate value 22 of π as , we have 7 180 ° 1 radian = = 57° 16′ approximately. π π Also 1° = radian = 0.01746 radian approximately. 180 The relation between
+
+CHUNK 22
+degree measures and radian measure of some common angles are given in the following table:
+
+CHUNK 23
+0
+
+−1
+
+−2
+
+conversely. Thus, radian measures and real numbers can
+
+Q
+
+Fig 3.5
+
+be considered as one and the same.
+
+3.2.4 Relation between degree and radian Since a circle subtends at the centre
+
+an angle whose radian measure is 2π and its degree measure is 360°, it follows that
+
+2π radian = 360° or π radian = 180°
+
+The above relation enables us to express a radian measure in terms of degree
+
+measure and a degree measure in terms of radian measure. Using approximate value
+
+Also
+
+1° =
+
+radian = 0.01746 radian approximately.
+
+180
+
+The relation between degree measures and radian measure of some common angles
+
+are given in the following table:
+
+60° 90° 180° 270° Degree 30° 45° π π π π 3π
+
+360°
+
+Radian
+
+π
+
+2π
+
+6
+
+4
+
+3
+
+2
+
+2
+
+CHUNK 24
+TRIGONOMETRIC FUNCTIONS 47 Notational Convention Since angles are measured either in degrees or in radians, we adopt the convention that whenever we write angle θ°, we mean the angle whose degree measure is θ and whenever we write angle β, we mean the angle whose radian measure is β. Note that when an angle is expressed in radians, the word ‘radian’ is frequently π π ° are written with the understanding that π and π 180 and = ° = 45 omitted. Thus, 4 4 are radian measures. Thus, we can say that π Radian measure = ×Degree measure 180 180 ×Radian measure Degree measure = π Example 1 Convert 40° 20′ into radian measure. Solution We know that 180° = π radian. 121 1 π 121π × Hence 40° 20′ = 40 degree = radian = radian. 3 3 180 540 121π radian. Therefore 40° 20′ = 540 Example 2 Convert 6 radians into degree measure. Solution We know that π radian = 180°. 1080 7 × 180 ×6 degree = Hence 6 radians = degree 22 π 7 7 60 × = 343 degree = 343° + minute [as 1° = 60′] 11 11 2 [as 1′ = 60″] = 343° +
+
+CHUNK 25
+38′ + minute 11 = 343° + 38′ + 10.9″ = 343°38′ 11″ approximately. Hence 6 radians = 343° 38′ 11″ approximately. Example 3 Find the radius of the circle in which a central angle of 60° intercepts an 22 π = arc of length 37.4 cm (use ). 7
+
+CHUNK 26
+TRIGONOMETRIC FUNCTIONS 47
+
+Notational Convention Since angles are measured either in degrees or in radians, we adopt the convention
+
+that whenever we write angle θ°, we mean the angle whose degree measure is θ and
+
+whenever we write angle β, we mean the angle whose radian measure is β.
+
+Note that when an angle is expressed in radians, the word ‘radian’ is frequently
+
+π
+
+π
+
+CHUNK 27
+° are written with the understanding that π and π 180 and = ° = 45 omitted. Thus, 4 4 are radian measures. Thus, we can say that π Radian measure = ×Degree measure 180 180 ×Radian measure Degree measure = π Example 1 Convert 40° 20′ into radian measure. Solution We know that 180° = π radian. 121 1 π 121π × Hence 40° 20′ = 40 degree = radian = radian. 3 3 180 540 121π radian. Therefore 40° 20′ = 540 Example 2 Convert 6 radians into degree measure. Solution We know that π radian = 180°. 1080 7 × 180 ×6 degree = Hence 6 radians = degree 22 π 7 7 60 × = 343 degree = 343° + minute [as 1° = 60′] 11 11 2 [as 1′ = 60″] = 343° + 38′ + minute 11 = 343° + 38′ + 10.9″ = 343°38′ 11″ approximately. Hence 6 radians = 343° 38′ 11″ approximately.
+
+CHUNK 28
+° are written with the understanding that π and
+
+π 180 and
+
+=
+
+°
+
+=
+
+45
+
+omitted. Thus,
+
+4
+
+4
+
+are radian measures. Thus, we can say that
+
+π
+
+Radian measure =
+
+×Degree measure
+
+180 180
+
+×Radian measure
+
+Degree measure =
+
+π
+
+Example 1 Convert 40° 20′ into radian measure.
+
+Solution We know that 180° = π radian. 121 1 π 121π × Hence 40° 20′ = 40 degree = radian = 3 3 180 540 121π
+
+radian.
+
+radian.
+
+Therefore
+
+40° 20′ =
+
+540
+
+Example 2 Convert 6 radians into degree measure.
+
+Solution We know that π radian = 180°. 1080 7 × 180 ×6 degree = Hence 6 radians = degree 22 π 7 7 60 × = 343 degree = 343° + minute [as 1° = 60′] 11 11 2 [as 1′ = 60″] = 343° + 38′ + minute 11
+
+= 343° + 38′ + 10.9″
+
+= 343°38′ 11″ approximately.
+
+Hence 6 radians = 343° 38′ 11″ approximately.
+
+Example 3 Find the radius of the circle in which a central angle of 60° intercepts an
+
+CHUNK 29
+22
+
+π
+
+=
+
+arc of length 37.4 cm (use
+
+).
+
+7
+
+CHUNK 30
+48 MATHEMATICS 60π π Solution Here l = 37.4 cm and θ = 60° = radian = 180 3 l Hence, by r = , we have θ 37.4×3 37.4×3×7 = r = = 35.7 cm π 22 Example 4 The minute hand of a watch is 1.5 cm long. How far does its tip move in 40 minutes? (Use π = 3.14). Solution In 60 minutes, the minute hand of a watch completes one revolution. Therefore, 2 2 θ = × 360° in 40 minutes, the minute hand turns through of a revolution. Therefore, 3 3 4π or radian. Hence, the required distance travelled is given by 3 4π l = r θ = 1.5 × cm = 2π cm = 2 ×3.14 cm = 6.28 cm. 3 Example 5 If the arcs of the same lengths in two circles subtend angles 65°and 110° at the centre, find the ratio of their radii. Solution Let r1 and r2 be the radii of the two circles. Given that π 13π × 65 θ1 = 65° = = radian 180 36 π 22π × 110 and θ2 = 110° = = radian 180 36 Let l be the length of each of the arc. Then l = r1θ1 = r2θ2, which gives r 22 13π 22π 1 ×r1 = ×r2 , i.e., r = 13 36 36 2 Hence r1 : r2 = 22 : 13. EXERCISE 3.1 1. Find
+
+CHUNK 31
+the radian measures corresponding to the following degree measures: (i) 25° (ii) – 47°30′ (iii) 240° (iv) 520°
+
+CHUNK 32
+48
+
+MATHEMATICS
+
+60π
+
+π
+
+Solution Here l = 37.4 cm and θ = 60° =
+
+radian =
+
+180
+
+3
+
+l
+
+Hence,
+
+by r =
+
+, we have
+
+θ 37.4×3 37.4×3×7
+
+CHUNK 33
+= r = = 35.7 cm π 22 Example 4 The minute hand of a watch is 1.5 cm long. How far does its tip move in 40 minutes? (Use π = 3.14). Solution In 60 minutes, the minute hand of a watch completes one revolution. Therefore, 2 2 θ = × 360° in 40 minutes, the minute hand turns through of a revolution. Therefore, 3 3 4π or radian. Hence, the required distance travelled is given by 3 4π l = r θ = 1.5 × cm = 2π cm = 2 ×3.14 cm = 6.28 cm. 3 Example 5 If the arcs of the same lengths in two circles subtend angles 65°and 110° at the centre, find the ratio of their radii. Solution Let r1 and r2 be the radii of the two circles. Given that π 13π × 65 θ1 = 65° = = radian 180 36 π 22π × 110 and θ2 = 110° = = radian 180 36 Let l be the length of each of the arc. Then l = r1θ1 = r2θ2, which gives r 22 13π 22π 1 ×r1 = ×r2 , i.e., r = 13 36 36 2 Hence r1 : r2 = 22 : 13.
+
+CHUNK 34
+=
+
+r =
+
+= 35.7 cm
+
+π 22
+
+Example 4 The minute hand of a watch is 1.5 cm long. How far does its tip move in
+
+40 minutes? (Use π = 3.14).
+
+Solution In 60 minutes, the minute hand of a watch completes one revolution. Therefore,
+
+2 2
+
+θ = × 360°
+
+in 40 minutes, the minute hand turns through
+
+of a revolution. Therefore,
+
+3
+
+3
+
+4π
+
+or
+
+radian. Hence, the required distance travelled is given by
+
+3
+
+4π
+
+l = r θ = 1.5 ×
+
+cm = 2π cm = 2 ×3.14 cm = 6.28 cm.
+
+3
+
+Example 5 If the arcs of the same lengths in two circles subtend angles 65°and 110°
+
+at the centre, find the ratio of their radii.
+
+Solution Let r1 and r2 be the radii of the two circles. Given that
+
+π 13π × 65 θ1 = 65° = = 180 36 π 22π
+
+radian
+
+×
+
+110
+
+and
+
+θ2 = 110° =
+
+=
+
+radian
+
+180 36
+
+Let l be the length of each of the arc. Then l = r1θ1 = r2θ2, which gives
+
+CHUNK 35
+r 13π 22π 1 ×r1 = ×r2 , i.e., r = 36 36 2
+
+22
+
+13
+
+Hence
+
+r1 : r2 = 22 : 13.
+
+EXERCISE 3.1
+
+1.
+
+Find the radian measures corresponding to the following degree measures:
+
+(i) 25°
+
+(ii) – 47°30′
+
+(iii) 240°
+
+(iv) 520°
+
+CHUNK 36
+TRIGONOMETRIC FUNCTIONS 49 2. Find the degree measures corresponding to the following radian measures 22 π = (Use ). 7 11 5π 7π (i) (ii) – 4 (iii) (iv) 16 3 6 3. A wheel makes 360 revolutions in one minute. Through how many radians does it turn in one second? 4. Find the degree measure of the angle subtended at the centre of a circle of 22 π = radius 100 cm by an arc of length 22 cm (Use ). 7 5. In a circle of diameter 40 cm, the length of a chord is 20 cm. Find the length of minor arc of the chord. 6. If in two circles, arcs of the same length subtend angles 60° and 75° at the centre, find the ratio of their radii. 7. Find the angle in radian through which a pendulum swings if its length is 75 cm and th e tip describes an arc of length (i) 10 cm (ii) 15 cm (iii) 21 cm 3.3 Trigonometric Functions In earlier classes, we have studied trigonometric ratios for acute angles as the ratio of sides of a right angled triangle. We will now extend the definition of trigonometric ratios to any
+
+CHUNK 37
+angle in terms of radian measure and study them as trigonometric functions. Consider a unit circle with centre at origin of the coordinate axes. Let P (a, b) be any point on the circle with angle AOP = x radian, i.e., length of arc AP = x (Fig 3.6). We define cos x = a and sin x = b Since ∆OMP is a right triangle, we have OM2 + MP2 = OP2 or a2 + b2 = 1 Thus, for every point on the unit circle, we have a2 + b2 = 1 or cos2 x + sin2 x = 1 Since one complete revolution subtends an angle of 2π radian at the π Fig 3.6 centre of the circle, ∠AOB = , 2
+
+CHUNK 38
+TRIGONOMETRIC FUNCTIONS 49
+
+2.
+
+Find the degree measures corresponding to the following radian measures
+
+22
+
+π
+
+=
+
+(Use
+
+).
+
+7 5π
+
+11
+
+7π
+
+(i)
+
+(ii) – 4
+
+(iii)
+
+(iv)
+
+16 3 6
+
+CHUNK 39
+3. A wheel makes 360 revolutions in one minute. Through how many radians does it turn in one second? 4. Find the degree measure of the angle subtended at the centre of a circle of 22 π = radius 100 cm by an arc of length 22 cm (Use ). 7 5. In a circle of diameter 40 cm, the length of a chord is 20 cm. Find the length of minor arc of the chord. 6. If in two circles, arcs of the same length subtend angles 60° and 75° at the centre, find the ratio of their radii. 7. Find the angle in radian through which a pendulum swings if its length is 75 cm and th e tip describes an arc of length (i) 10 cm (ii) 15 cm (iii) 21 cm 3.3 Trigonometric Functions In earlier classes, we have studied trigonometric ratios for acute angles as the ratio of sides of a right angled triangle. We will now extend the definition of trigonometric ratios to any angle in terms of radian measure and study them as trigonometric functions. Consider a unit circle with centre at origin of the coordinate axes. Let P (a, b) be
+
+CHUNK 40
+any point on the circle with angle AOP = x radian, i.e., length of arc AP = x (Fig 3.6). We define cos x = a and sin x = b Since ∆OMP is a right triangle, we have OM2 + MP2 = OP2 or a2 + b2 = 1 Thus, for every point on the unit circle, we have a2 + b2 = 1 or cos2 x + sin2 x = 1 Since one complete revolution
+
+CHUNK 41
+3. A wheel makes 360 revolutions in one minute. Through how many radians does
+
+it turn in one second?
+
+4.
+
+Find the degree measure of the angle subtended at the centre of a circle of
+
+22
+
+π
+
+=
+
+radius 100 cm by an arc of length 22 cm (Use
+
+).
+
+7
+
+5.
+
+In a circle of diameter 40 cm, the length of a chord is 20 cm. Find the length of
+
+minor arc of the chord.
+
+6.
+
+If in two circles, arcs of the same length subtend angles 60° and 75° at the
+
+centre, find the ratio of their radii.
+
+7.
+
+Find the angle in radian through which a pendulum swings if its length is 75 cm
+
+and th e tip describes an arc of length
+
+CHUNK 42
+(i) 10 cm
+
+(ii) 15 cm
+
+(iii) 21 cm
+
+3.3 Trigonometric Functions In earlier classes, we have studied trigonometric ratios for acute angles as the ratio of
+
+sides of a right angled triangle. We will now extend the definition of trigonometric
+
+Consider a unit circle with centre at origin of the coordinate axes. Let P (a, b) be any point on the circle with
+
+ratios to any angle in terms of radian measure and study them as trigonometric functions.
+
+angle AOP = x radian, i.e., length of arc
+
+AP = x (Fig 3.6).
+
+We define cos x = a and sin x = b
+
+Since ∆OMP is a right triangle, we have OM2 + MP2 = OP2 or a2 + b2 = 1
+
+Thus, for every point on the unit circle,
+
+we have
+
+a2 + b2 = 1 or cos2 x + sin2 x = 1
+
+Since one complete revolution
+
+subtends an angle of 2π radian at the
+
+π
+
+Fig 3.6
+
+centre of the circle, ∠AOB =
+
+CHUNK 43
+,
+
+2
+
+CHUNK 44
+50 MATHEMATICS 3π π ∠AOC = π and ∠AOD = . All angles which are integral multiples of are called 2 2 quadrantal angles. The coordinates of the points A, B, C and D are, respectively, (1, 0), (0, 1), (–1, 0) and (0, –1). Therefore, for quadrantal angles, we have cos 0° = 1 sin 0° = 0, π π cos = 0 sin = 1 2 2 cosπ = − 1 sinπ = 0 3π 3π cos = 0 sin = –1 2 2 cos 2π = 1 sin 2π = 0 Now, if we take one complete revolution from the point P, we again come back to same point P. Thus, we also observe that if x increases (or decreases) by any integral multiple of 2π, the values of sine and cosine functions do not change. Thus, sin (2nπ + x) = sinx, n ∈ Z , cos (2nπ + x) = cosx, n ∈ Z Further, sin x = 0, if x = 0, ± π, ± 2π , ± 3π, ..., i.e., when x is an integral multiple of π π 3π 5π and cos x = 0, if x = ± , ± , ± , ... i.e., cos x vanishes when x is an odd 2 2 2 π . Thus multiple of 2 sin x = 0 implies x = nπ, π, π, π, π, where n is any integer π cos x = 0 implies x = (2n + 1) , where n is any
+
+CHUNK 45
+integer. 2 We now define other trigonometric functions in terms of sine and cosine functions: 1 , x ≠ nπ, where n is any integer. cosec x = sin x 1 π sec x = , x ≠ (2n + 1) , where n is any integer. cosx 2 sin x π tan x = , x ≠ (2n +1) , where n is any integer. cos x 2 cos x cot x = , x ≠ n π, where n is any integer. sin x
+
+CHUNK 46
+50
+
+MATHEMATICS
+
+3π π
+
+∠AOC = π and ∠AOD =
+
+. All angles which are integral multiples of
+
+are called
+
+2 2
+
+quadrantal angles. The coordinates of the points A, B, C and D are, respectively,
+
+(1, 0), (0, 1), (–1, 0) and (0, –1). Therefore, for quadrantal angles, we have
+
+cos 0° = 1 π π cos = 0 sin 2 2 cosπ = − 1 3π 3π cos = 0 sin
+
+sin 0° = 0,
+
+CHUNK 47
+π π cos = 0 sin = 1 2 2 cosπ = − 1 sinπ = 0 3π 3π cos = 0 sin = –1 2 2 cos 2π = 1 sin 2π = 0 Now, if we take one complete revolution from the point P, we again come back to same point P. Thus, we also observe that if x increases (or decreases) by any integral multiple of 2π, the values of sine and cosine functions do not change. Thus, sin (2nπ + x) = sinx, n ∈ Z , cos (2nπ + x) = cosx, n ∈ Z Further, sin x = 0, if x = 0, ± π, ± 2π , ± 3π, ..., i.e., when x is an integral multiple of π π 3π 5π and cos x = 0, if x = ± , ± , ± , ... i.e., cos x vanishes when x is an odd 2 2 2 π . Thus multiple of 2 sin x = 0 implies x = nπ, π, π, π, π, where n is any integer π cos x = 0 implies x = (2n + 1) , where n is any integer. 2 We now define other trigonometric functions in terms of sine and cosine functions: 1 , x ≠ nπ, where n is any integer. cosec x = sin x 1 π sec x = , x ≠ (2n + 1) , where n is any integer. cosx 2 sin x π
+
+CHUNK 48
+= 1
+
+sinπ = 0
+
+= –1
+
+2
+
+2
+
+cos 2π = 1 sin 2π = 0 Now, if we take one complete revolution from the point P, we again come back to
+
+same point P. Thus, we also observe that if x increases (or decreases) by any integral
+
+multiple of 2π, the values of sine and cosine functions do not change. Thus,
+
+sin (2nπ + x) = sinx, n ∈ Z , cos (2nπ + x) = cosx, n ∈ Z
+
+Further, sin x = 0, if x = 0, ± π, ± 2π , ± 3π, ..., i.e., when x is an integral multiple of π
+
+π 3π 5π and cos x = 0, if x = ± , ± , ± , ... i.e., cos x vanishes when x is an odd 2 2 2 π
+
+. Thus
+
+multiple of
+
+2
+
+sin x = 0 implies x = nπ, π, π, π, π, where n is any integer π
+
+cos x = 0 implies x = (2n + 1)
+
+, where n is any integer.
+
+2
+
+We now define other trigonometric functions in terms of sine and cosine functions:
+
+1 , x ≠ nπ, where n is any integer. cosec x = sin x 1 π sec x = , x ≠ (2n + 1) , where n is any integer. cosx 2 sin x π tan x = , x ≠ (2n +1) , where n is any integer. cos x 2 cos x
+
+CHUNK 49
+cot x =
+
+, x ≠ n π, where n is any integer.
+
+sin
+
+x
+
+CHUNK 50
+TRIGONOMETRIC FUNCTIONS 51 We have shown that for all real x, sin2 x + cos2 x = 1 It follows that 1 + tan2 x = sec2 x (why?) 1 + cot2 x = cosec2 x (why?) In earlier classes, we have discussed the values of trigonometric ratios for 0°, 30°, 45°, 60° and 90°. The values of trigonometric functions for these angles are same as that of trigonometric ratios studied in earlier classes. Thus, we have the following table: π π π π 3π 0° π 2π 6 4 3 2 2 1 1 3 sin 0 1 0 – 1 0 2 2 2 1 1 3 cos 1 0 – 1 0 1 2 2 2 1 not not tan 0 1 0 0 3 defined defined 3 The values of cosec x, sec x and cot x are the reciprocal of the values of sin x, cos x and tan x, respectively. 3.3.1 Sign of trigonometric functions Let P (a, b) be a point on the unit circle with centre at the origin such that ∠AOP = x. If ∠AOQ = – x, then the coordinates of the point Q will be (a, –b) (Fig 3.7). Therefore cos (– x) = cos x and sin (– x) = – sin x Since for every point P (a, b) on the unit circle, – 1 ≤ a ≤ 1 and Fig 3.7
+
+CHUNK 51
+TRIGONOMETRIC FUNCTIONS 51
+
+We have shown that for all real x, sin2 x + cos2 x = 1
+
+It follows that
+
+1 + tan2 x = sec2 x
+
+(why?)
+
+1 + cot2 x = cosec2 x (why?) In earlier classes, we have discussed the values of trigonometric ratios for 0°, 30°, 45°, 60° and 90°. The values of trigonometric functions for these angles are same as that of trigonometric ratios studied in earlier classes. Thus, we have the following table: π π π π 3π 0° π 2π 6 4 3 2 2 1 1 3 sin 0 1 0 – 1 0 2 2 2 1 1 3 cos 1 0 – 1 0 1 2 2 2 1 not not tan 0 1 0 0 3 defined defined 3 The values of cosec x, sec x and cot x are the reciprocal of the values of sin x, cos x and tan x, respectively. 3.3.1 Sign of trigonometric functions Let P (a, b) be a point on the unit circle with centre at the origin such that ∠AOP = x. If ∠AOQ = – x, then the coordinates of the point Q will be (a, –b) (Fig 3.7). Therefore cos (– x) = cos x
+
+CHUNK 52
+1 + cot2 x = cosec2 x (why?) In earlier classes, we have discussed the values of trigonometric ratios for 0°, 30°, 45°, 60° and 90°. The values of trigonometric functions for these angles are same
+
+as that of trigonometric ratios studied in earlier classes. Thus, we have the following
+
+table: π π π π 3π 0° π 6 4 3 2 2 1 1 3 sin 0 1 0 – 1 2 2 2 1 1 3 cos 1 0 – 1 0 2 2 2 1 not not
+
+2π
+
+0
+
+1
+
+tan
+
+0
+
+1
+
+0
+
+0
+
+3
+
+defined
+
+defined
+
+3
+
+The values of cosec x, sec x and cot x
+
+are the reciprocal of the values of sin x,
+
+cos x and tan x, respectively.
+
+3.3.1 Sign of trigonometric functions
+
+Let P (a, b) be a point on the unit circle
+
+with centre at the origin such that
+
+∠AOP = x. If ∠AOQ = – x, then the
+
+coordinates of the point Q will be (a, –b)
+
+(Fig 3.7). Therefore
+
+cos (– x) = cos x
+
+and
+
+sin (– x) = – sin x
+
+CHUNK 53
+Since for every point P (a, b) on
+
+the unit circle, – 1 ≤ a ≤ 1 and
+
+Fig 3.7
+
+CHUNK 54
+52 MATHEMATICS – 1 ≤ b ≤ 1, we have – 1 ≤ cos x ≤ 1 and –1 ≤ sin x ≤ 1 for all x. We have learnt in π previous classes that in the first quadrant (0 < x < ) a and b are both positive, in the 2 π second quadrant ( < x <π) a is negative and b is positive, in the third quadrant 2 3π 3π (π < x < ) a and b are both negative and in the fourth quadrant ( < x < 2π) a is 2 2 positive and b is negative. Therefore, sin x is positive for 0 < x < π, and negative for π π 3π π < x < 2π. Similarly, cos x is positive for 0 < x < < x < , negative for and also 2 2 2 3π positive for < x < 2π. Likewise, we can find the signs of other trigonometric 2 functions in different quadrants. In fact, we have the following table. I II III IV sin x + + – – cos x + – – + tan x + – + – cosec x + + – – sec x + – – + cot x + – + – 3.3.2 Domain and range of trigonometric functions From the definition of sine and cosine functions, we observe that they are defined for all real numbers. Further, we observe that for each real
+
+CHUNK 55
+number x, – 1 ≤ sin x ≤ 1 and – 1 ≤ cos x ≤ 1 Thus, domain of y = sin x and y = cos x is the set of all real numbers and range is the interval [–1, 1], i.e., – 1 ≤ y ≤ 1.
+
+CHUNK 56
+52
+
+MATHEMATICS
+
+– 1 ≤ b ≤ 1, we have – 1 ≤ cos x ≤ 1 and –1 ≤ sin x ≤ 1 for all x. We have learnt in
+
+π
+
+previous classes that in the first quadrant (0 < x <
+
+) a and b are both positive, in the
+
+2
+
+π
+
+second quadrant (
+
+< x <π) a is negative and b is positive, in the third quadrant
+
+2
+
+3π 3π
+
+CHUNK 57
+3π 3π (π < x < ) a and b are both negative and in the fourth quadrant ( < x < 2π) a is 2 2 positive and b is negative. Therefore, sin x is positive for 0 < x < π, and negative for π π 3π π < x < 2π. Similarly, cos x is positive for 0 < x < < x < , negative for and also 2 2 2 3π positive for < x < 2π. Likewise, we can find the signs of other trigonometric 2 functions in different quadrants. In fact, we have the following table. I II III IV sin x + + – – cos x + – – + tan x + – + – cosec x + + – – sec x + – – + cot x + – + – 3.3.2 Domain and range of trigonometric functions From the definition of sine and cosine functions, we observe that they are defined for all real numbers. Further, we observe that for each real number x,
+
+CHUNK 58
+(π < x <
+
+) a and b are both negative and in the fourth quadrant (
+
+< x < 2π) a is
+
+2
+
+2
+
+positive and b is negative. Therefore, sin x is positive for 0 < x < π, and negative for
+
+π π 3π
+
+π < x < 2π. Similarly, cos x is positive for 0 < x <
+
+< x <
+
+, negative for
+
+and also
+
+2
+
+2
+
+2
+
+3π
+
+positive for
+
+< x < 2π. Likewise, we can find the signs of other trigonometric
+
+2
+
+functions in different quadrants. In fact, we have the following table.
+
+I II III IV sin x + + – – cos x + – – + tan x + – + – cosec x + + – – sec x + – – +
+
+cot x
+
++
+
+–
+
++
+
+–
+
+3.3.2 Domain and range of trigonometric functions From the definition of sine
+
+and cosine functions, we observe that they are defined for all real numbers. Further,
+
+we observe that for each real number x,
+
+– 1 ≤ sin x ≤ 1 and – 1 ≤ cos x ≤ 1
+
+Thus, domain of y = sin x and y = cos x is the set of all real numbers and range
+
+CHUNK 59
+is the interval [–1, 1], i.e., – 1 ≤ y ≤ 1.
+
+CHUNK 60
+TRIGONOMETRIC FUNCTIONS 53 1 Since cosec x = sin x , the domain of y = cosec x is the set { x : x ∈ R and x ≠ n π, n ∈ Z} and range is the set {y : y ∈ R, y ≥ 1 or y ≤ – 1}. Similarly, the domain π of y = sec x is the set {x : x ∈ R and x ≠ (2n + 1) , n ∈ Z} and range is the set 2 {y : y ∈ R, y ≤ – 1or y ≥ 1}. The domain of y = tan x is the set {x : x ∈ R and π x ≠ (2n + 1) , n ∈ Z} and range is the set of all real numbers. The domain of 2 y = cot x is the set {x : x ∈ R and x ≠ n π, n ∈ Z} and the range is the set of all real numbers. π We further observe that in the first quadrant, as x increases from 0 to , sin x 2 π to π, sin x decreases from 1 to 0. In the increases from 0 to 1, as x increases from 2 3π third quadrant, as x increases from π to , sin x decreases from 0 to –1and finally, in 2 3π the fourth quadrant, sin x increases from –1 to 0 as x increases from to 2π. 2 Similarly, we can discuss the behaviour of other trigonometric functions. In fact, we have the following table:
+
+CHUNK 61
+I quadrant II quadrant III quadrant IV quadrant sin increases from 0 to 1 decreases from 1 to 0 decreases from 0 to –1 increases from –1 to 0 cos decreases from 1 to 0 decreases from 0 to – 1 increases from –1 to 0 increases from 0 to 1 increases from 0 to ∞ increases from –∞to 0 increases from 0 to ∞ increases from –∞to 0 tan decreases from ∞ to 0 decreases from 0 to–∞ decreases from ∞ to 0 decreases from 0to –∞ cot increases from 1 to ∞ increases from –∞to–1 decreases from –1to–∞ decreases from ∞ to 1 sec cosec decreases from ∞ to 1 increases from 1 to ∞ increases from –∞to–1 decreases from–1to–∞ Remark In the above table, the statement tan x increases from 0 to ∞ (infinity) for π π simply means that tan x increases as x increases for 0 < x < 0 < x < and 2 2
+
+CHUNK 62
+TRIGONOMETRIC FUNCTIONS 53
+
+1 Since cosec x =
+
+sin x , the domain of y = cosec x is the set { x : x ∈ R and
+
+x ≠ n π, n ∈ Z} and range is the set {y : y ∈ R, y ≥ 1 or y ≤ – 1}. Similarly, the domain
+
+π
+
+of y = sec x is the set {x : x ∈ R and x ≠ (2n + 1)
+
+, n ∈ Z} and range is the set
+
+2
+
+{y : y ∈ R, y ≤ – 1or y ≥ 1}. The domain of y = tan x is the set {x : x ∈ R and
+
+CHUNK 63
+π x ≠ (2n + 1) , n ∈ Z} and range is the set of all real numbers. The domain of 2 y = cot x is the set {x : x ∈ R and x ≠ n π, n ∈ Z} and the range is the set of all real numbers. π We further observe that in the first quadrant, as x increases from 0 to , sin x 2 π to π, sin x decreases from 1 to 0. In the increases from 0 to 1, as x increases from 2 3π third quadrant, as x increases from π to , sin x decreases from 0 to –1and finally, in 2 3π the fourth quadrant, sin x increases from –1 to 0 as x increases from to 2π. 2 Similarly, we can discuss the behaviour of other trigonometric functions. In fact, we have the following table: I quadrant II quadrant III quadrant IV quadrant sin increases from 0 to 1 decreases from 1 to 0 decreases from 0 to –1 increases from –1 to 0 cos decreases from 1 to 0 decreases from 0 to – 1 increases from –1 to 0 increases from 0 to 1 increases from 0 to ∞ increases from –∞to 0 increases from 0 to ∞ increases from –∞to 0 tan decreases from ∞ to 0 decreases
+
+CHUNK 64
+from 0 to–∞ decreases from ∞ to 0 decreases from 0to –∞ cot increases from 1 to ∞ increases from –∞to–1 decreases from –1to–∞ decreases from ∞ to 1 sec cosec decreases from ∞ to 1 increases from 1 to ∞ increases from –∞to–1 decreases from–1to–∞
+
+CHUNK 65
+π x ≠ (2n + 1) , n ∈ Z} and range is the set of all real numbers. The domain of 2
+
+y = cot x is the set {x : x ∈ R and x ≠ n π, n ∈ Z} and the range is the set of all real
+
+numbers.
+
+π
+
+We further observe that in the first quadrant, as x increases from 0 to
+
+, sin x
+
+2
+
+π
+
+to π, sin x decreases from 1 to 0. In the
+
+increases from 0 to 1, as x increases from
+
+2
+
+3π
+
+third quadrant, as x increases from π to
+
+, sin x decreases from 0 to –1and finally, in
+
+2 3π the fourth quadrant, sin x increases from –1 to 0 as x increases from 2
+
+to 2π.
+
+Similarly, we can discuss the behaviour of other trigonometric functions. In fact, we
+
+have the following table:
+
+I quadrant II quadrant III quadrant IV quadrant sin increases from 0 to 1 decreases from 1 to 0 cos tan cot sec
+
+decreases from 0 to –1 increases from –1 to 0
+
+CHUNK 66
+decreases from 1 to 0 decreases from 0 to – 1 increases from –1 to 0 increases from 0 to 1
+
+increases from 0 to ∞ increases from –∞to 0 increases from 0 to ∞ increases from –∞to 0
+
+decreases from ∞ to 0 decreases from 0 to–∞ decreases from ∞ to 0 decreases from 0to –∞
+
+increases from 1 to ∞ increases from –∞to–1 decreases from –1to–∞ decreases from ∞ to 1
+
+cosec decreases from ∞ to 1 increases from 1 to ∞ increases from –∞to–1 decreases from–1to–∞
+
+Remark In the above table, the statement tan x increases from 0 to ∞ (infinity) for
+
+π π
+
+simply means that tan x increases as x increases for 0 < x <
+
+0 < x <
+
+and
+
+2
+
+2
+
+CHUNK 67
+54 MATHEMATICS π assumes arbitraily large positive values as x approaches to . Similarly, to say that 2 cosec x decreases from –1 to – ∞ (minus infinity) in the fourth quadrant means that 3π cosec x decreases for x ∈ ( , 2π) and assumes arbitrarily large negative values as 2 x approaches to 2π. The symbols ∞ and – ∞ simply specify certain types of behaviour of functions and variables. We have already seen that values of sin x and cos x repeats after an interval of 2π. Hence, values of cosec x and sec x will also repeat after an interval of 2π. We Fig 3.8 Fig 3.9 Fig 3.10 Fig 3.11
+
+54
+
+MATHEMATICS
+
+π
+
+assumes arbitraily large positive values as x approaches to
+
+. Similarly, to say that
+
+2
+
+cosec x decreases from –1 to – ∞ (minus infinity) in the fourth quadrant means that
+
+CHUNK 68
+3π cosec x decreases for x ∈ ( , 2π) and assumes arbitrarily large negative values as 2 x approaches to 2π. The symbols ∞ and – ∞ simply specify certain types of behaviour
+
+x approaches to 2π. The symbols ∞ and – ∞ simply specify certain types of behaviour of functions and variables. We have already seen that values of sin x and cos x repeats after an interval of 2π. Hence, values of cosec x and sec x will also repeat after an interval of 2π. We Fig 3.8 Fig 3.9
+
+of functions and variables. We have already seen that values of sin x and cos x repeats after an interval of
+
+Fig 3.10
+
+Fig 3.11
+
+CHUNK 69
+TRIGONOMETRIC FUNCTIONS 55 Fig 3.12 Fig 3.13 shall see in the next section that tan (π + x) = tan x. Hence, values of tan x will repeat after an interval of π. Since cot x is reciprocal of tan x, its values will also repeat after an interval of π. Using this knowledge and behaviour of trigonometic functions, we can sketch the graph of these functions. The graph of these functions are given above: Example 6 If cos x = – 3 , x lies in the third quadrant, find the values of other five 5 trigonometric functions. 3 5 − , we have sec x = − Solution Since cos x = 5 3 sin2 x + cos2 x = 1, i.e., sin2 x = 1 – cos2 x Now 16 9 or sin2 x = 1 – = 25 25 4 Hence sin x = ± 5 Since x lies in third quadrant, sin x is negative. Therefore 4 sin x = – 5 which also gives 5 cosec x = – 4
+
+CHUNK 70
+TRIGONOMETRIC FUNCTIONS 55
+
+Fig 3.12 Fig 3.13 shall see in the next section that tan (π + x) = tan x. Hence, values of tan x will repeat after an interval of π. Since cot x is reciprocal of tan x, its values will also repeat after an interval of π. Using this knowledge and behaviour of trigonometic functions, we can sketch the graph of these functions. The graph of these functions are given above: Example 6 If cos x = – 3 , x lies in the third quadrant, find the values of other five 5 trigonometric functions. 3 5 − , we have sec x = − Solution Since cos x = 5 3 sin2 x + cos2 x = 1, i.e., sin2 x = 1 – cos2 x Now 16 9 or sin2 x = 1 – = 25 25 4 Hence sin x = ± 5 Since x lies in third quadrant, sin x is negative. Therefore 4 sin x = –
+
+Fig 3.12
+
+Fig 3.13
+
+CHUNK 71
+shall see in the next section that tan (π + x) = tan x. Hence, values of tan x will repeat after an interval of π. Since cot x is reciprocal of tan x, its values will also repeat after
+
+an interval of π. Using this knowledge and behaviour of trigonometic functions, we can
+
+sketch the graph of these functions. The graph of these functions are given above:
+
+Example 6 If cos x = – 3 5 trigonometric functions. 3 5 − , we have sec x = − Solution Since cos x = 5 3 sin2 x + cos2 x = 1, i.e., sin2 x = 1 – cos2 x Now 16 9 or sin2 x = 1 – = 25 25
+
+, x lies in the third quadrant, find the values of other five
+
+4
+
+Hence
+
+sin x = ±
+
+5
+
+Since x lies in third quadrant, sin x is negative. Therefore
+
+4
+
+sin x = –
+
+5
+
+which also gives
+
+5
+
+cosec x = –
+
+4
+
+CHUNK 72
+56 MATHEMATICS Further, we have sin x cos x 4 3 tan x = = and cot x = = . cos x sin x 3 4 5 Example 7 If cot x = – , x lies in second quadrant, find the values of other five 12 trigonometric functions. 12 5 Solution Since cot x = – , we have tan x = – 5 12 144 169 Now sec2 x = 1 + tan2 x = 1 + = 25 25 13 Hence sec x = ± 5 Since x lies in second quadrant, sec x will be negative. Therefore 13 sec x = – , 5 which also gives 5 cos x = − 13 Further, we have 12 5 12 sin x = tan x cos x = (– ) ×(– ) = 5 13 13 1 13 and cosec x = = . sin x 12 31π Example 8 Find the value of sin . 3 Solution We know that values of sin x repeats after an interval of 2π. Therefore 31π π π 3 sin = sin (10π + ) = sin = . 3 3 3 2
+
+CHUNK 73
+56
+
+MATHEMATICS
+
+Further, we have
+
+sin x cos x 4
+
+3
+
+tan x =
+
+=
+
+and cot x =
+
+=
+
+.
+
+cos
+
+x
+
+sin
+
+x
+
+3
+
+4
+
+5 Example 7 If cot x = – , x lies in second quadrant, find the values of other five
+
+12
+
+trigonometric functions. 12 5 Solution Since cot x = – , we have tan x = – 5 12 144 169 Now sec2 x = 1 + tan2 x = 1 + = 25 25 13 Hence sec x = ± 5 Since x lies in second quadrant, sec x will be negative. Therefore 13 sec x = – , 5 which also gives 5 cos x = − 13 Further, we have 12 5 12 sin x = tan x cos x = (– ) ×(– ) = 5 13 13 1 13 and cosec x = = . sin x 12 31π Example 8 Find the value of sin . 3 Solution We know that values of sin x repeats after an interval of 2π. Therefore
+
+trigonometric functions.
+
+CHUNK 74
+5
+
+12
+
+Solution Since cot x = –
+
+, we have tan x = –
+
+5
+
+12
+
+144
+
+169
+
+Now
+
+sec2 x = 1 + tan2 x = 1 +
+
+=
+
+25
+
+25
+
+13
+
+Hence
+
+sec x = ±
+
+5
+
+which also gives
+
+Further, we have
+
+12
+
+13
+
+and
+
+cosec x =
+
+=
+
+.
+
+sin x
+
+12
+
+31π
+
+Example 8 Find the value of sin
+
+.
+
+3
+
+Solution We know that values of sin x repeats after an interval of 2π. Therefore
+
+31π π π
+
+3
+
+sin
+
+= sin (10π +
+
+) = sin
+
+=
+
+.
+
+3
+
+3
+
+3
+
+2
+
+CHUNK 75
+TRIGONOMETRIC FUNCTIONS 57 Example 9 Find the value of cos (–1710°). Solution We know that values of cos x repeats after an interval of 2π or 360°. cos (–1710°) = cos (–1710° + 5 ×360°) Therefore, = cos (–1710° + 1800°) = cos 90° = 0. EXERCISE 3.2 Find the values of other five trigonometric functions in Exercises 1 to 5. 1 1. cos x = – , x lies in third quadrant. 2 3 sin x = 2. , x lies in second quadrant. 5 3 3. cot x = , x lies in third quadrant. 4 13 sec x = 4. , x lies in fourth quadrant. 5 5 tan x = – 5. , x lies in second quadrant. 12 Find the values of the trigonometric functions in Exercises 6 to 10. 6. sin 765° 7. cosec (– 1410°) 19π 11π 8. tan 9. sin (– ) 3 3 15π 10. cot (– ) 4 3.4 Trigonometric Functions of Sum and Difference of Two Angles In this Section, we shall derive expressions for trigonometric functions of the sum and difference of two numbers (angles) and related expressions. The basic results in this connection are called trigonometric identities. We have seen that
+
+CHUNK 76
+1. sin (– x) = – sin x 2. cos (– x) = cos x We shall now prove some more results:
+
+CHUNK 77
+TRIGONOMETRIC FUNCTIONS 57
+
+Example 9 Find the value of cos (–1710°).
+
+Solution We know that values of cos x repeats after an interval of 2π or 360°.
+
+cos (–1710°) = cos (–1710° + 5 ×360°)
+
+Therefore,
+
+= cos (–1710° + 1800°) = cos 90° = 0.
+
+EXERCISE 3.2
+
+CHUNK 78
+Find the values of other five trigonometric functions in Exercises 1 to 5. 1 1. cos x = – , x lies in third quadrant. 2 3 sin x = 2. , x lies in second quadrant. 5 3 3. cot x = , x lies in third quadrant. 4 13 sec x = 4. , x lies in fourth quadrant. 5 5 tan x = – 5. , x lies in second quadrant. 12 Find the values of the trigonometric functions in Exercises 6 to 10. 6. sin 765° 7. cosec (– 1410°) 19π 11π 8. tan 9. sin (– ) 3 3 15π 10. cot (– ) 4 3.4 Trigonometric Functions of Sum and Difference of Two Angles In this Section, we shall derive expressions for trigonometric functions of the sum and difference of two numbers (angles) and related expressions. The basic results in this connection are called trigonometric identities. We have seen that
+
+CHUNK 79
+Find the values of other five trigonometric functions in Exercises 1 to 5.
+
+tan x = –
+
+5.
+
+, x lies in second quadrant.
+
+12
+
+cosec (– 1410°)
+
+11π
+
+)
+
+10. cot (–
+
+)
+
+CHUNK 80
+4
+
+3.4 Trigonometric Functions of Sum and Difference of Two Angles In this Section, we shall derive expressions for trigonometric functions of the sum and
+
+difference of two numbers (angles) and related expressions. The basic results in this
+
+connection are called trigonometric identities. We have seen that
+
+1.
+
+sin (– x) = – sin x
+
+2. cos (– x) = cos x
+
+We shall now prove some more results:
+
+CHUNK 81
+58 MATHEMATICS cos (x + y) = cos x cos y – sin x sin y 3. Consider the unit circle with centre at the origin. Letx be the angle P4OP1and y be the angle P1OP2. Then (x + y) is the angle P4OP2. Also let (– y) be the angle P4OP3. Therefore, P1, P2, P3 and P4 will have the coordinates P1(cos x, sin x), P2 [cos (x + y), sin (x + y)], P3 [cos (– y), sin (– y)] and P4 (1, 0) (Fig 3.14). Fig 3.14 Consider the triangles P1OP3 and P2OP4. They are congruent (Why?). Therefore, P1P3 and P2P4 are equal. By using distance formula, we get P1P3 2 = [cos x – cos (– y)]2 + [sin x – sin(–y]2 = (cos x – cos y)2 + (sin x + sin y)2 = cos2 x + cos2 y – 2 cos x cos y + sin2 x + sin2 y + 2sin x sin y = 2 – 2 (cos x cos y – sin x sin y) (Why?) 2 = [1 – cos (x + y)] 2 + [0 – sin (x + y)]2 Also, P2P4 = 1 – 2cos (x + y) + cos2 (x + y) + sin2 (x + y) = 2 – 2 cos (x + y)
+
+CHUNK 82
+58
+
+MATHEMATICS
+
+cos (x + y) = cos x cos y – sin x sin y
+
+3.
+
+Consider the unit circle with centre at the origin. Letx be the angle P4OP1and y be the angle P1OP2. Then (x + y) is the angle P4OP2. Also let (– y) be the angle P4OP3.
+
+Therefore, P1, P2, P3 and P4 will have the coordinates P1(cos x, sin x),
+
+Fig 3.14 Consider the triangles P1OP3 and P2OP4. They are congruent (Why?). Therefore, P1P3 and P2P4 are equal. By using distance formula, we get P1P3 2 = [cos x – cos (– y)]2 + [sin x – sin(–y]2 = (cos x – cos y)2 + (sin x + sin y)2 = cos2 x + cos2 y – 2 cos x cos y + sin2 x + sin2 y + 2sin x sin y = 2 – 2 (cos x cos y – sin x sin y) (Why?)
+
+Fig 3.14
+
+Consider the triangles P1OP3 and P2OP4. They are congruent (Why?). Therefore,
+
+CHUNK 83
+P1P3 and P2P4 are equal. By using distance formula, we get P1P3 2 = [cos x – cos (– y)]2 + [sin x – sin(–y]2 = (cos x – cos y)2 + (sin x + sin y)2 = cos2 x + cos2 y – 2 cos x cos y + sin2 x + sin2 y + 2sin x sin y = 2 – 2 (cos x cos y – sin x sin y) (Why?) 2 = [1 – cos (x + y)] 2 + [0 – sin (x + y)]2 Also, P2P4 = 1 – 2cos (x + y) + cos2 (x + y) + sin2 (x + y)
+
+= 2 – 2 cos (x + y)
+
+CHUNK 84
+TRIGONOMETRIC FUNCTIONS 59 Since P1P3 = P2P4, we have P1P3 2 = P2P4 2. Therefore, 2 –2 (cos x cos y – sin x sin y) = 2 – 2 cos (x + y). Hence cos (x + y) = cos x cos y – sin x sin y 4. cos (x – y) = cos x cos y + sin x sin y Replacing y by – y in identity 3, we get cos (x + (– y)) = cos x cos (– y) – sin x sin (– y) cos (x – y) = cos x cos y + sin x sin y or π – x ) = sin x 5. cos ( 2 π If we replace x by and y by x in Identity (4), we get 2 π π π cos x + sin x− ) = cos sin x = sin x. cos ( 2 2 2 π – x 6. sin ( ) = cos x 2 Using the Identity 5, we have π π π − − x x− ) = cos = cos x. sin ( 2 2 2 sin (x + y) = sin x cos y + cos x sin y 7. We know that π π − ( x + y ) ( − x ) − y sin (x + y) = cos = cos 2 2 π π x− ) cos y + sin ( x− ) = cos ( sin y 2 2 = sin x cos y + cos x sin y sin (x – y) = sin x cos y – cos x sin y 8. If we replace y by –y, in the Identity 7, we get the result. 9. By taking suitable values of x and y in the identities 3, 4, 7 and 8, we get the following results: π π
+
+CHUNK 85
+( + ) x ( + ) x cos = – sin x sin = cos x 2 2 cos (πππππ – x) = – cos x sin (πππππ – x) = sin x
+
+CHUNK 86
+TRIGONOMETRIC FUNCTIONS 59
+
+2.
+
+Since P1P3
+
+= P2P4, we have P1P3
+
+2 = P2P4
+
+Therefore, 2 –2 (cos x cos y – sin x sin y) = 2 – 2 cos (x + y).
+
+Hence cos (x + y) = cos x cos y – sin x sin y
+
+4.
+
+cos (x – y) = cos x cos y + sin x sin y
+
+Replacing y by – y in identity 3, we get
+
+CHUNK 87
+cos (x + (– y)) = cos x cos (– y) – sin x sin (– y) cos (x – y) = cos x cos y + sin x sin y or π – x ) = sin x 5. cos ( 2 π If we replace x by and y by x in Identity (4), we get 2 π π π cos x + sin x− ) = cos sin x = sin x. cos ( 2 2 2 π – x 6. sin ( ) = cos x 2 Using the Identity 5, we have π π π − − x x− ) = cos = cos x. sin ( 2 2 2 sin (x + y) = sin x cos y + cos x sin y 7. We know that π π − ( x + y ) ( − x ) − y sin (x + y) = cos = cos 2 2 π π x− ) cos y + sin ( x− ) = cos ( sin y 2 2 = sin x cos y + cos x sin y sin (x – y) = sin x cos y – cos x sin y 8. If we replace y by –y, in the Identity 7, we get the result. 9. By taking suitable values of x and y in the identities 3, 4, 7 and 8, we get the following results:
+
+CHUNK 88
+cos (x + (– y)) = cos x cos (– y) – sin x sin (– y)
+
+cos (x – y) = cos x cos y + sin x sin y
+
+or
+
+π
+
+–
+
+x
+
+) = sin x
+
+5.
+
+cos (
+
+2
+
+π
+
+If we replace x by
+
+and y by x in Identity (4), we get
+
+2
+
+π π π
+
+cos x + sin
+
+x− ) = cos
+
+sin x = sin x.
+
+cos (
+
+2
+
+2
+
+2
+
+π
+
+–
+
+x
+
+6.
+
+sin (
+
+) = cos x
+
+2
+
+Using the Identity 5, we have
+
+π
+
+π
+
+π
+
+−
+
+−
+
+x
+
+x− ) = cos
+
+= cos x.
+
+sin (
+
+2 2 2
+
+sin (x + y) = sin x cos y + cos x sin y
+
+7.
+
+We know that π π − ( x + y ) ( − x ) − sin (x + y) = cos = cos 2 2 π π x− ) cos y + sin ( x− ) = cos ( sin y
+
+y
+
+2
+
+2
+
+= sin x cos y + cos x sin y
+
+sin (x – y) = sin x cos y – cos x sin y
+
+8.
+
+If we replace y by –y, in the Identity 7, we get the result.
+
+9.
+
+By taking suitable values of x and y in the identities 3, 4, 7 and 8, we get the
+
+following results:
+
+π π ( + ) x ( + ) x cos = – sin x sin
+
+CHUNK 89
+= cos x
+
+2
+
+2
+
+cos (πππππ – x) = – cos x
+
+sin (πππππ – x) = sin x
+
+CHUNK 90
+60 MATHEMATICS cos (πππππ + x) = – cos x sin (πππππ + x) = – sin x sin (2πππππ – x) = – sin x cos (2πππππ – x) = cos x Similar results for tan x, cot x, sec x and cosec x can be obtained from the results of sin x and cos x. π If none of the angles x, y and (x + y) is an odd multiple of 10. , then 2 tan +tan x y tan (x + y) = 1– tan tan x y π Since none of the x, y and (x + y) is an odd multiple of , it follows that cos x, 2 cos y and cos (x + y) are non-zero. Now sin( x + y ) sin cos x y + cos sin x y tan (x + y) = = . cos( x + y ) cos cos x y − sin sin x y Dividing numerator and denominator by cos x cos y, we have sin x cos y cos x sin y + cos x cos y cos x cos y tan (x + y) = cos x cos y sin x sin y − cos x cos y cos x cos y tan x + tan y = 1–tan tan x y tan – tan x y 11. tan ( x – y)= 1+ tan tan x y If we replace y by – y in Identity 10, we get tan (x – y) = tan [x + (– y)] tan x + tan( − y ) tan x − tan y = = 1 tan tan( − x − y ) 1 tan tan + x y If none of the angles x, y and (x +
+
+CHUNK 91
+y) is a multiple of πππππ, then 12. cot cot –1 x y cot ( x + y) = cot +cot y x
+
+CHUNK 92
+60
+
+MATHEMATICS
+
+cos (t+ x) =-—cosx sin (1+ x) =—sinx cos (2m — x) = cos x sin (2a — x) = - sin x
+
+cos (πππππ + x) = – cos x
+
+sin (πππππ + x) = – sin x
+
+sin (2πππππ – x) = – sin x cos (2πππππ – x) = cos x
+
+Similar results for tan x, cot x, sec x and cosec x can be obtained from the results of sin
+
+x and cos x.
+
+π
+
+If none of the angles x, y and (x + y) is an odd multiple of
+
+10.
+
+, then
+
+CHUNK 93
+2 tan +tan x y tan (x + y) = 1– tan tan x y π Since none of the x, y and (x + y) is an odd multiple of , it follows that cos x, 2 cos y and cos (x + y) are non-zero. Now sin( x + y ) sin cos x y + cos sin x y tan (x + y) = = . cos( x + y ) cos cos x y − sin sin x y Dividing numerator and denominator by cos x cos y, we have sin x cos y cos x sin y + cos x cos y cos x cos y tan (x + y) = cos x cos y sin x sin y − cos x cos y cos x cos y tan x + tan y = 1–tan tan x y tan – tan x y 11. tan ( x – y)= 1+ tan tan x y If we replace y by – y in Identity 10, we get tan (x – y) = tan [x + (– y)] tan x + tan( − y ) tan x − tan y = = 1 tan tan( − x − y ) 1 tan tan + x y
+
+CHUNK 94
+2
+
+tan +tan
+
+x
+
+y
+
+tan (x + y) =
+
+1– tan tan
+
+x
+
+y
+
+π
+
+Since none of the x, y and (x + y) is an odd multiple of
+
+, it follows that cos x,
+
+2
+
+cos y and cos (x + y) are non-zero. Now
+
+sin( x + y ) sin cos x y + cos sin x
+
+y
+
+tan (x + y) =
+
+=
+
+.
+
+cos( x + y ) cos cos x y −
+
+sin sin
+
+x
+
+y
+
+Dividing numerator and denominator by cos x cos y, we have
+
+sin
+
+x
+
+cos
+
+y
+
+cos
+
+x
+
+sin
+
+y
+
++
+
+cos
+
+x
+
+cos
+
+y
+
+cos
+
+x
+
+cos
+
+y
+
+tan (x + y) =
+
+cos
+
+x
+
+cos
+
+y
+
+sin
+
+x
+
+sin
+
+y
+
+−
+
+cos
+
+x
+
+cos
+
+y
+
+cos
+
+x
+
+cos
+
+y
+
+tan
+
+x
+
++
+
+tan
+
+y
+
+=
+
+1–tan tan
+
+x
+
+y
+
+tan – tan
+
+x
+
+y
+
+11.
+
+tan ( x – y)=
+
+1+ tan tan x
+
+y
+
+If we replace y by – y in Identity 10, we get
+
+tan (x – y) = tan [x + (– y)]
+
+tan
+
+x
+
++
+
+tan(
+
+−
+
+y
+
+)
+
+tan
+
+x
+
+−
+
+tan
+
+y
+
+=
+
+=
+
+1 tan tan(
+
+−
+
+x
+
+−
+
+y
+
+)
+
+1 tan tan
+
++
+
+x
+
+y
+
+If none of the angles x, y and (x + y) is a multiple of πππππ, then
+
+CHUNK 95
+12.
+
+cot cot –1
+
+x
+
+y
+
+cot ( x + y) =
+
+cot +cot
+
+y
+
+x
+
+CHUNK 96
+TRIGONOMETRIC FUNCTIONS 61 Since, none of the x, y and (x + y) is multiple of π, we find that sin x sin y and sin (x + y) are non-zero. Now, cos ( x + y ) cos x cos y – sin sin x y = cot ( x + y)= sin ( x + y ) sin cos x y + cos x sin y Dividing numerator and denominator by sin x sin y, we have cot cot –1 x y cot (x + y) = cot y + cot x cot x cot +1 y 13. cot (x – y)= if none of angles x, y and x–y is a multiple of π cot – cot y x If we replace y by –y in identity 12, we get the result 2 1– tan x 14. cos 2x = cos2x – sin2 x = 2 cos2 x – 1 = 1 – 2 sin2 x = 2 1+ tan x We know that cos (x + y) = cos x cos y – sin x sin y Replacing y by x, we get cos 2x = cos2x – sin2 x = cos2 x – (1 – cos2 x) = 2 cos2x – 1 Again, cos 2x = cos2 x – sin2 x = 1 – sin2 x – sin2 x = 1 – 2 sin2 x. 2 2 cos x − sin x We have cos 2x = cos2 x – sin 2 x = 2 2 cos x + sin x Dividing numerator and denominator by cos2 x, we get 2 π 1– tan x , where n is an integer x ≠ n π + cos 2x = , 2 2 1+ tan x x 2tan π , where n is
+
+CHUNK 97
+an integer x ≠ n π + 15. sin 2x = 2 sinx cos x = x2 1+ tan 2 We have sin (x + y) = sin x cos y + cos x sin y Replacing y by x, we get sin 2x = 2 sin x cos x. 2sin cos x x Again sin 2x = 2 2 cos x + sin x
+
+CHUNK 98
+TRIGONOMETRIC FUNCTIONS 61
+
+Since, none of the x, y and (x + y) is multiple of π, we find that sin x sin y and
+
+sin (x + y) are non-zero. Now,
+
+cos (x + cos x cos y —sin x sin cot (x + y)= SSF NY) _ cos cosy sin xsny sin(x+y) sin xcos y+cos xsin y
+
+cos (
+
+x
+
++
+
+y
+
+)
+
+cos
+
+x
+
+cos
+
+y
+
+– sin sin
+
+x
+
+y
+
+=
+
+cot ( x + y)=
+
+sin ( x + y ) sin cos x y + cos x sin y
+
+Dividing numerator and denominator by sin x sin y, we have
+
+x
+
+CHUNK 99
+cot cot –1 x y cot (x + y) = cot y + cot x cot x cot +1 y 13. cot (x – y)= if none of angles x, y and x–y is a multiple of π cot – cot y x If we replace y by –y in identity 12, we get the result 2 1– tan x 14. cos 2x = cos2x – sin2 x = 2 cos2 x – 1 = 1 – 2 sin2 x = 2 1+ tan x We know that cos (x + y) = cos x cos y – sin x sin y Replacing y by x, we get cos 2x = cos2x – sin2 x = cos2 x – (1 – cos2 x) = 2 cos2x – 1 Again, cos 2x = cos2 x – sin2 x = 1 – sin2 x – sin2 x = 1 – 2 sin2 x. 2 2 cos x − sin x We have cos 2x = cos2 x – sin 2 x = 2 2 cos x + sin x Dividing numerator and denominator by cos2 x, we get 2 π 1– tan x , where n is an integer x ≠ n π + cos 2x = , 2 2 1+ tan x x 2tan π , where n is an integer x ≠ n π + 15. sin 2x = 2 sinx cos x = x2 1+ tan 2 We have sin (x + y) = sin x cos y + cos x sin y
+
+CHUNK 100
+cot cot –1
+
+y
+
+cot (x + y) =
+
+cot
+
+y
+
++
+
+cot
+
+x
+
+cot x cot +1 y
+
+13. cot (x – y)=
+
+if none of angles x, y and x–y is a multiple of π
+
+cot – cot y x
+
+If we replace y by –y in identity 12, we get the result 14. cos 2x = cos2x – sin2 x = 2 cos2 x – 1 = 1 – 2 sin2 x = We know that cos (x + y) = cos x cos y – sin x sin y Replacing y by x, we get cos 2x = cos2x – sin2 x = cos2 x – (1 – cos2 x) = 2 cos2x – 1 Again, cos 2x = cos2 x – sin2 x = 1 – sin2 x – sin2 x = 1 – 2 sin2 x. 2 2 cos x − sin x
+
+2
+
+1– tan
+
+x
+
+2
+
+1+ tan
+
+x
+
+We have
+
+cos 2x = cos2 x – sin 2 x =
+
+2
+
+2
+
+cos x + sin
+
+x
+
+Dividing numerator and denominator by cos2 x, we get 2 π 1– tan x
+
+, where n is an integer
+
+x
+
+≠
+
+n
+
+π
+
++
+
+cos 2x =
+
+,
+
+2
+
+2
+
+1+ tan
+
+x
+
+x 2tan π , where n is an integer x ≠ n π + 15. sin 2x = 2 sinx cos x =
+
+x2
+
+1+ tan
+
+CHUNK 101
+2
+
+We have
+
+sin (x + y) = sin x cos y + cos x sin y
+
+Replacing y by x, we get sin 2x = 2 sin x cos x.
+
+2sin cos
+
+x
+
+x
+
+Again
+
+sin 2x =
+
+2
+
+2
+
+cos
+
+x
+
++
+
+sin
+
+x
+
+CHUNK 102
+62 MATHEMATICS Dividing each term by cos2 x, we get 2tan x sin 2x = 2 1 tan + x 2tan x π , where n is an integer 2 x ≠ n π + 16. tan 2x = if x2 1 – tan 2 We know that tan x + tan y tan (x + y) = 1 tan tan – x y 2 tan x tan2 x = Replacing y by x , we get 2 − 1 tan x 17. sin 3x = 3 sin x – 4 sin3 x We have, sin 3x = sin (2x + x) = sin 2x cos x + cos 2x sin x = 2 sin x cos x cos x + (1 – 2sin2 x) sin x = 2 sin x (1 – sin2 x) + sin x – 2 sin3 x = 2 sin x – 2 sin3 x + sin x – 2 sin3 x = 3 sin x – 4 sin3 x 18. cos 3x= 4 cos3 x – 3 cos x We have, cos 3x = cos (2x +x) = cos 2x cos x – sin 2x sin x = (2cos2 x – 1) cos x – 2sin x cos x sin x = (2cos2 x – 1) cos x – 2cos x (1 – cos2 x) = 2cos3 x – cos x – 2cos x + 2 cos3 x = 4cos3 x – 3cos x. 3 3 tan –tan x x π , where n is an integer tan3 x = 3 x ≠ n π + 19. if 2 1–3tan x 2 We have tan 3x =tan (2x + x) 2tan x + tan x 2 tan 2 x + tan x 1 tan – x = = 2tan x . tan x 1 tan 2 tan – x x 1 – 2 1 tan – x
+
+CHUNK 103
+62
+
+MATHEMATICS
+
+Dividing each term by cos2 x, we get
+
+2tan
+
+x
+
+sin 2x =
+
+2
+
+1 tan
+
++
+
+x
+
+2tan x π
+
+, where n is an integer
+
+2
+
+x
+
+≠
+
+n
+
+π
+
++
+
+16.
+
+tan 2x =
+
+if
+
+x2
+
+1 – tan
+
+2
+
+We know that tan x + tan y tan (x + y) = 1 tan tan – x y 2 tan x tan2 x = Replacing y by x , we get 2 − 1 tan x 17. sin 3x = 3 sin x – 4 sin3 x We have, sin 3x = sin (2x + x) = sin 2x cos x + cos 2x sin x = 2 sin x cos x cos x + (1 – 2sin2 x) sin x = 2 sin x (1 – sin2 x) + sin x – 2 sin3 x = 2 sin x – 2 sin3 x + sin x – 2 sin3 x = 3 sin x – 4 sin3 x 18. cos 3x= 4 cos3 x – 3 cos x We have, cos 3x = cos (2x +x) = cos 2x cos x – sin 2x sin x = (2cos2 x – 1) cos x – 2sin x cos x sin x = (2cos2 x – 1) cos x – 2cos x (1 – cos2 x) = 2cos3 x – cos x – 2cos x + 2 cos3 x = 4cos3 x – 3cos x. 3 3 tan –tan x x π , where n is an integer tan3 x = 3 x ≠ n π + 19. if 2 1–3tan x 2 We have tan 3x =tan (2x + x) 2tan x
+
+CHUNK 104
+We know that
+
+tan
+
+x
+
++
+
+tan
+
+y
+
+tan (x + y) =
+
+1 tan tan
+
+–
+
+x
+
+y
+
+2 tan
+
+x
+
+tan2
+
+x
+
+=
+
+Replacing y by x , we get
+
+2
+
+−
+
+1 tan
+
+x
+
+17.
+
+sin 3x = 3 sin x – 4 sin3 x
+
+We have,
+
+sin 3x = sin (2x + x)
+
+= sin 2x cos x + cos 2x sin x
+
+= 2 sin x cos x cos x + (1 – 2sin2
+
+x) sin x
+
+= 2 sin x (1 – sin2
+
+x) + sin x – 2 sin3
+
+x
+
+= 2 sin x – 2 sin3
+
+x + sin x – 2 sin3
+
+x
+
+= 3 sin x – 4 sin3
+
+x
+
+18. cos 3x= 4 cos3
+
+x – 3 cos x
+
+We have,
+
+cos 3x = cos (2x +x)
+
+= cos 2x cos x – sin 2x sin x
+
+= (2cos2
+
+x – 1) cos x – 2sin x cos x sin x
+
+= (2cos2
+
+x – 1) cos x – 2cos x (1 – cos2
+
+x)
+
+= 2cos3
+
+x – cos x – 2cos x + 2 cos3
+
+x
+
+= 4cos3
+
+x – 3cos x.
+
+3
+
+3 tan –tan
+
+x
+
+x
+
+π
+
+, where n is an integer
+
+tan3
+
+x
+
+=
+
+3
+
+x
+
+≠
+
+n
+
+π
+
++
+
+19.
+
+if
+
+2
+
+1–3tan
+
+x
+
+2
+
+We have tan 3x =tan (2x + x)
+
+2tan
+
+x
+
++
+
+tan
+
+x
+
+2
+
+tan 2
+
+CHUNK 105
+x
+
++
+
+tan
+
+x
+
+1 tan
+
+–
+
+x
+
+=
+
+=
+
+2tan
+
+x .
+
+tan
+
+x
+
+1 tan 2 tan
+
+–
+
+x
+
+x
+
+1
+
+–
+
+2
+
+1 tan
+
+–
+
+x
+
+CHUNK 106
+TRIGONOMETRIC FUNCTIONS 63 3 3 2tan x + tan x – tan x 3 tan x – tan x = = 2 2 2 1 tan – x – 2tan x 1 3tan – x x y + x y – 2cos cos 20. (i) cos x + cos y = 2 2 x y + x y – 2sin sin (ii) cos x – cos y = – 2 2 x y + x y – 2sin cos (iii) sin x + sin y = 2 2 x y + x y – 2cos sin (iv) sin x – sin y = 2 2 We know that cos (x + y) = cos x cos y – sin x sin y ... (1) cos (x – y) = cos x cos y + sin x sin y ... (2) and Adding and subtracting (1) and (2), we get cos (x + y) + cos(x – y) = 2 cos x cos y ... (3) and cos (x + y) – cos (x – y) = – 2 sin x sin y ... (4) Further sin (x + y) = sin x cos y + cos x sin y ... (5) and sin (x – y) = sin x cos y – cos x sin y ... (6) Adding and subtracting (5) and (6), we get sin (x + y) + sin (x – y) = 2 sin x cos y ... (7) sin (x + y) – sin (x – y) = 2cos x sin y ... (8) Let x + y = θ and x – y = φ. Therefore θ +φ θ −φ x = and y = 2 2 Substituting the values of x and y in (3), (4), (7) and (8), we get θ +φ θ −φ cos cos θ + cos φ = 2 cos 2 2 θ + φ θ – φ sin
+
+CHUNK 107
+cos θ – cos φ = – 2 sin 2 2 θ +φ θ −φ cos sin θ + sin φ = 2 sin 2 2
+
+CHUNK 108
+TRIGONOMETRIC FUNCTIONS 63
+
+3 2tan x + tan x – tan x 3 tan x –
+
+3
+
+x y + x y – 2sin sin (ii) cos x – cos y = – 2 2 x y + x y – 2sin cos (iii) sin x + sin y = 2 2 x y + x y – 2cos sin (iv) sin x – sin y = 2 2 We know that cos (x + y) = cos x cos y – sin x sin y ... (1) cos (x – y) = cos x cos y + sin x sin y ... (2) and Adding and subtracting (1) and (2), we get cos (x + y) + cos(x – y) = 2 cos x cos y ... (3) and cos (x + y) – cos (x – y) = – 2 sin x sin y ... (4) Further sin (x + y) = sin x cos y + cos x sin y ... (5) and sin (x – y) = sin x cos y – cos x sin y ... (6) Adding and subtracting (5) and (6), we get sin (x + y) + sin (x – y) = 2 sin x cos y ... (7) sin (x + y) – sin (x – y) = 2cos x sin y ... (8) Let x + y = θ and x – y = φ. Therefore θ +φ θ −φ x = and y = 2 2 Substituting the values of x and y in (3), (4), (7) and (8), we get θ +φ θ −φ cos cos θ + cos φ = 2 cos 2 2 θ + φ θ – φ
+
+CHUNK 109
+Let x + y = θ and x – y = φ. Therefore
+
+θ
+
++φ
+
+θ
+
+−φ
+
+x
+
+=
+
+and
+
+y
+
+=
+
+2 2
+
+Substituting the values of x and y in (3), (4), (7) and (8), we get
+
+θ +φ θ −φ cos cos θ + cos φ = 2 cos 2 2 θ + φ θ – sin cos θ – cos φ = – 2 sin 2 θ +φ θ −φ
+
+φ
+
+2
+
+cos
+
+sin θ + sin φ = 2 sin
+
+2
+
+2
+
+CHUNK 110
+64 MATHEMATICS θ +φ θ −φ sin sin θ – sin φ = 2 cos 2 2 Since θ and φ can take any real values, we can replace θ by x and φ by y. Thus, we get x + y x y − x + y x y − cos sin cos x + cos y = 2 cos ; cos x – cos y = – 2 sin , 2 2 2 2 x + y x y − x + y x y − cos sin sin x + sin y = 2 sin ; sin x – sin y = 2 cos . 2 2 2 2 Remark As a part of identities given in 20, we can prove the following results: 21. (i) 2 cos x cos y = cos (x + y) + cos (x – y) (ii) –2 sin x sin y = cos (x + y) – cos (x – y) (iii) 2 sin x cos y = sin (x + y) + sin (x – y) (iv) 2 cos x sin y = sin (x + y) – sin (x – y). Example 10 Prove that π π 5 π π 3sin sec − 4sin cot = 1 6 3 6 4 Solution We have π π 5 π π 3sin sec − 4sin cot L.H.S. = 6 3 6 4 π 1 π π− = 3 × × 2 – 4 sin × 1 = 3 – 4 sin 6 2 6 1 = 3 – 4 × = 1 = R.H.S. 2 Example 11 Find the value of sin 15°. Solution We have sin 15° = sin (45° – 30°) = sin 45° cos 30° – cos 45° sin 30° 1 3 1 1 3 1 – × − × = = . 2 2 2 2 2 2 13 π Example 12 Find the value of tan . 12
+
+CHUNK 111
+64
+
+MATHEMATICS
+
+θ +φ θ
+
+−φ
+
+sin
+
+sin θ – sin φ = 2 cos
+
+2 2
+
+Since θ and φ can take any real values, we can replace θ by x and φ by y.
+
+Thus, we get
+
+x + y x y − x + y
+
+x y
+
+−
+
+CHUNK 112
+cos sin cos x + cos y = 2 cos ; cos x – cos y = – 2 sin , 2 2 2 2 x + y x y − x + y x y − cos sin sin x + sin y = 2 sin ; sin x – sin y = 2 cos . 2 2 2 2 Remark As a part of identities given in 20, we can prove the following results: 21. (i) 2 cos x cos y = cos (x + y) + cos (x – y) (ii) –2 sin x sin y = cos (x + y) – cos (x – y) (iii) 2 sin x cos y = sin (x + y) + sin (x – y) (iv) 2 cos x sin y = sin (x + y) – sin (x – y). Example 10 Prove that π π 5 π π 3sin sec − 4sin cot = 1 6 3 6 4 Solution We have π π 5 π π 3sin sec − 4sin cot L.H.S. = 6 3 6 4 π 1 π π− = 3 × × 2 – 4 sin × 1 = 3 – 4 sin 6 2 6 1 = 3 – 4 × = 1 = R.H.S. 2 Example 11 Find the value of sin 15°. Solution We have sin 15° = sin (45° – 30°) = sin 45° cos 30° – cos 45° sin 30° 1 3 1 1 3 1 – × − × = = .
+
+CHUNK 113
+cos
+
+sin
+
+cos x + cos y = 2 cos
+
+; cos x – cos y = – 2 sin
+
+,
+
+2
+
+2
+
+2
+
+2
+
+x + y x y − x + y −
+
+x y
+
+cos
+
+sin
+
+sin x + sin y = 2 sin
+
+; sin x – sin y = 2 cos
+
+.
+
+2 2 2 2
+
+Remark As a part of identities given in 20, we can prove the following results:
+
+21.
+
+(i) 2 cos x cos y = cos (x + y) + cos (x – y)
+
+(ii) –2 sin x sin y = cos (x + y) – cos (x – y)
+
+(iii) 2 sin x cos y = sin (x + y) + sin (x – y)
+
+(iv) 2 cos x sin y = sin (x + y) – sin (x – y).
+
+Example 10 Prove that
+
+π
+
+π
+
+5
+
+π
+
+π
+
+3sin sec
+
+−
+
+4sin
+
+cot
+
+=
+
+1
+
+6
+
+3
+
+6
+
+4
+
+Solution We have π π 5 π π 3sin sec − 4sin cot L.H.S. = 6 3 6 4 π 1 π π− = 3 × × 2 – 4 sin × 1 = 3 – 4 sin 6 2 6
+
+1
+
+= 3 – 4 ×
+
+= 1 = R.H.S.
+
+2
+
+Example 11 Find the value of sin 15°.
+
+Solution We have
+
+sin 15° = sin (45° – 30°)
+
+1 3 1 1
+
+= sin 45° cos 30° – cos 45° sin 30°
+
+CHUNK 114
+3 1
+
+–
+
+×
+
+−
+
+× =
+
+=
+
+.
+
+2
+
+2
+
+2
+
+2
+
+2 2
+
+13
+
+π
+
+Example 12 Find the value of tan
+
+.
+
+12
+
+CHUNK 115
+TRIGONOMETRIC FUNCTIONS 65 Solution We have π π π π 13 π π+ = tan − = tan = tan tan 12 12 4 6 12 1 π π 1 − tan − tan 3 1 − 3 4 6 = = − 2 3 = = π π 1 3 1 + 1 + 1 tan tan + 4 6 3 Example 13 Prove that sin( x + y ) tan x + tan y = . − − sin( x y ) tan x tan y Solution We have sin( x + y ) sin cos x y + cos sin x y = = L.H.S. sin( x y − ) sin cos x y − cos sin x y Dividing the numerator and denominator by cos x cos y, we get sin( x + y ) tan x + tan y = . sin( x y − ) tan x − tan y Example 14 Show that tan 3 x tan 2 x tan x = tan 3x – tan 2 x – tan x Solution We know that 3x = 2x + x Therefore, tan 3x = tan (2x + x) tan2 x + tan x tan3 x = or 1–tan 2 tan x x or tan 3x – tan 3x tan 2x tan x = tan 2x + tan x tan 3x – tan 2x – tan x = tan 3x tan 2x tan x or or tan 3x tan 2x tan x = tan 3x – tan 2x – tan x. Example 15 Prove that π π cos + x + cos − x = 2 cos x 4 4 Solution Using the Identity 20(i), we have
+
+CHUNK 116
+TRIGONOMETRIC FUNCTIONS 65
+
+Solution We have π π 13 π
+
+π π
+
+π+
+
+=
+
+tan
+
+−
+
+= tan
+
+= tan
+
+tan
+
+12
+
+12
+
+4 6
+
+12
+
+1 π π 1 − tan − tan 3 1 − 3 4 6 = = − 2 = = π π 1
+
+CHUNK 117
+= = − 2 3 = = π π 1 3 1 + 1 + 1 tan tan + 4 6 3 Example 13 Prove that sin( x + y ) tan x + tan y = . − − sin( x y ) tan x tan y Solution We have sin( x + y ) sin cos x y + cos sin x y = = L.H.S. sin( x y − ) sin cos x y − cos sin x y Dividing the numerator and denominator by cos x cos y, we get sin( x + y ) tan x + tan y = . sin( x y − ) tan x − tan y Example 14 Show that tan 3 x tan 2 x tan x = tan 3x – tan 2 x – tan x Solution We know that 3x = 2x + x Therefore, tan 3x = tan (2x + x) tan2 x + tan x tan3 x = or 1–tan 2 tan x x or tan 3x – tan 3x tan 2x tan x = tan 2x + tan x tan 3x – tan 2x – tan x = tan 3x tan 2x tan x or or tan 3x tan 2x tan x = tan 3x – tan 2x – tan x. Example 15 Prove that π π
+
+CHUNK 118
+3
+
+3 1
+
++
+
+1
+
++
+
+1 tan tan
+
++
+
+4
+
+6
+
+3
+
+Example 13 Prove that
+
+sin(x+y) tanx+tany sin(x—y) ~ tanx—tan y *
+
+sin(
+
+x
+
++
+
+y
+
+)
+
+tan
+
+x
+
++
+
+tan
+
+y
+
+=
+
+.
+
+−
+
+−
+
+sin(
+
+x y
+
+)
+
+tan
+
+x
+
+tan
+
+y
+
+Solution We have
+
+sin(
+
+x
+
++
+
+y
+
+)
+
+sin cos
+
+x
+
+y
+
++
+
+cos sin
+
+x
+
+y
+
+=
+
+=
+
+L.H.S.
+
+sin( x y − ) sin cos x y − cos sin x y
+
+Dividing the numerator and denominator by cos x cos y, we get sin( x + y ) tan x + tan y = . sin( x y − ) tan x − tan y Example 14 Show that tan 3 x tan 2 x tan x = tan 3x – tan 2 x – tan x Solution We know that 3x = 2x + x Therefore, tan 3x = tan (2x + x) tan2 x + tan x tan3 x = or 1–tan 2 tan x x or tan 3x – tan 3x tan 2x tan x = tan 2x + tan x tan 3x – tan 2x – tan x = tan 3x tan 2x tan x or
+
+or
+
+tan 3x tan 2x tan x = tan 3x – tan 2x – tan x.
+
+Example 15 Prove that
+
+π π
+
+cos
+
++
+
+x
+
++
+
+cos
+
+CHUNK 119
+−
+
+x
+
+=
+
+2 cos
+
+x
+
+4
+
+4
+
+Solution Using the Identity 20(i), we have
+
+66 MATHEMATICS π π = cos + x + cos − x L.H.S. 4 4 π π π π + + − x x + x – ( − x ) 4 4 4 4 = 2cos cos 2 2 1 π = 2 cos cos x = 2 × cos x = 2 cos x = R.H.S. 2 4 cos 7 x + cos 5 x = cot x Example 16 Prove that sin 7 – sin 5 x x Solution Using the Identities 20 (i) and 20 (iv), we get 7 x + 5 x 7 x − 5 x 2cos cos cos x 2 2 = cot x L.H.S. = = = R.H.S. 7 x + 5 x 7 x − 5 x sin x 2cos sin 2 2 sin5 − 2sin3 + sin x x x = = tan x Example 17 Prove that cos5 x − cos x Solution We have sin5 x + sin x − 2sin3 x sin5 x − 2sin3 x + sin x = = L.H.S. cos5 x − cos x cos5 x − cos x 2sin3 cos2 x x − 2sin3 x sin3 (cos2 x x − 1) = = – –2sin3 sin2 x x sin3 sin2 x x 2 − x x 1 cos2 2sin = = = tan x = R.H.S. sin2 x 2sin cos x x
+
+CHUNK 120
+66
+
+MATHEMATICS
+
+π π
+
+=
+
+cos
+
++
+
+x
+
++
+
+cos
+
+−
+
+x
+
+L.H.S.
+
+4
+
+4
+
+π π π π + + − x x + x – ( − 4 4 4 4 = 2cos cos
+
+x
+
+)
+
+2 2 1 π = 2 cos cos x = 2 × cos x = 2 cos x = R.H.S. 2 4 cos 7 x + cos 5 x = cot x Example 16 Prove that sin 7 – sin 5 x x Solution Using the Identities 20 (i) and 20 (iv), we get 7 x + 5 x 7 x − 5 x 2cos cos cos x 2 2 = cot x L.H.S. = = = R.H.S. 7 x + 5 x 7 x − 5 x sin x 2cos sin 2 2 sin5 − 2sin3 + sin x x x = = tan x Example 17 Prove that cos5 x − cos x Solution We have sin5 x + sin x − 2sin3 x sin5 x − 2sin3 x + sin x = = L.H.S. cos5 x − cos x cos5 x − cos x 2sin3 cos2 x x − 2sin3 x sin3 (cos2 x x − 1) = = – –2sin3 sin2 x x sin3 sin2 x x
+
+CHUNK 121
+2
+
+2
+
+1
+
+π
+
+= 2 cos
+
+cos x = 2 ×
+
+cos x = 2 cos x = R.H.S.
+
+2
+
+4
+
+cos 7
+
+x
+
++
+
+cos 5
+
+x
+
+=
+
+cot
+
+x
+
+Example 16 Prove that
+
+sin 7 – sin 5
+
+x
+
+x
+
+Solution Using the Identities 20 (i) and 20 (iv), we get
+
+7 x + 5 x 7 x − 5 x 2cos cos cos x 2 2 = cot x L.H.S. = = = R.H.S. 7 x + 5 x 7 x − 5 x sin x 2cos sin 2 2
+
+sin5
+
+−
+
+2sin3
+
++
+
+sin
+
+x
+
+x
+
+x
+
+=
+
+=
+
+tan
+
+x
+
+Example 17 Prove that
+
+cos5
+
+x
+
+−
+
+cos
+
+x
+
+Solution We have
+
+sin5
+
+x
+
++
+
+sin
+
+x
+
+−
+
+2sin3
+
+x
+
+sin5
+
+x
+
+−
+
+2sin3
+
+x
+
++
+
+sin
+
+x
+
+=
+
+=
+
+L.H.S.
+
+cos5
+
+x
+
+−
+
+cos
+
+x
+
+cos5
+
+x
+
+−
+
+cos
+
+x
+
+2sin3 cos2
+
+x
+
+x
+
+−
+
+2sin3
+
+x
+
+sin3 (cos2
+
+x
+
+x
+
+−
+
+1)
+
+=
+
+=
+
+–
+
+–2sin3 sin2
+
+x
+
+x
+
+sin3 sin2
+
+x
+
+x
+
+2
+
+−
+
+x
+
+x
+
+1 cos2
+
+2sin
+
+=
+
+=
+
+= tan x = R.H.S.
+
+sin2
+
+x
+
+2sin cos
+
+x
+
+x
+
+CHUNK 122
+TRIGONOMETRIC FUNCTIONS 67 EXERCISE 3.3 Prove that: π π π 1 π 7 π π 3 2 = – cos = sin2 + cos2 – tan2 2. 2sin2 + cosec2 1. 6 3 4 2 6 6 3 2 π 5 π π 3 π π π 2 2 2 2 2 cot + cosec + 3tan = 6 2sin + 2cos + 2sec = 10 3. 4. 6 6 6 4 4 3 5. Find the value of: (i) sin 75° (ii) tan 15° Prove the following: π π π π cos − x cos − y − sin − x sin − y = sin( x + y ) 6. 4 4 4 4 π + tan x 2 cos ( π+ x ) cos ( − x ) + x 1 tan 4 = 2 = cot x 7. 8. π π − x 1 tan sin ( π− x ) cos + x − x tan 2 4 3π 3π + cos (2π + ) cot − + cot (2π + ) = 1 cos x x x x 9. 2 2 10. sin (n + 1)x sin (n + 2)x + cos (n + 1)x cos (n + 2)x = cos x 3 π 3 π cos + x − cos − x = − 2sin x 11. 4 4 sin2 6x – sin2 4x = sin 2x sin 10x 13. cos2 2x – cos2 6x = sin 4x sin 8x 12. sin2 x + 2 sin 4x + sin 6x = 4 cos2 x sin 4x 14. 15. cot 4x (sin 5x + sin 3x) = cot x (sin 5x – sin 3x) cos 9 x − cos 5 x sin 2 x sin 5 x + sin 3 x = − = tan 4 x 16. 17. sin 17 x − sin 3 x cos 10 x cos 5 x + cos 3 x sin x − sin y x − y sin x + sin 3 x = tan = tan 2 x
+
+CHUNK 123
+18. 19. cos x + cos y 2 cos x + cos 3 x sin x − sin 3 x cos 4 x + cos 3 x + cos 2 x = 2 sin x = cot 3 x 20. 21. 2 2 sin 4 x + sin 3 x + sin 2 x sin x − cos x
+
+CHUNK 124
+TRIGONOMETRIC FUNCTIONS 67
+
+3
+
+=
+
+6 3 4 π 5 π
+
+2
+
+2 2 2 2 2 cot + cosec + 3tan = 6 2sin + 2cos + 2sec = 10 3. 4. 6 6 6 4 4 3 5. Find the value of: (i) sin 75° (ii) tan 15° Prove the following: π π π π cos − x cos − y − sin − x sin − y = sin( x + y ) 6. 4 4 4 4 π + tan x 2 cos ( π+ x ) cos ( − x ) + x 1 tan 4 = 2 = cot x 7. 8. π π − x 1 tan sin ( π− x ) cos + x − x tan 2 4 3π 3π + cos (2π + ) cot − + cot (2π + ) = 1 cos x x x x 9. 2 2 10. sin (n + 1)x sin (n + 2)x + cos (n + 1)x cos (n + 2)x = cos x 3 π 3 π cos + x − cos − x = − 2sin x 11. 4 4 sin2 6x – sin2 4x = sin 2x sin 10x 13. cos2 2x – cos2 6x = sin 4x sin 8x 12. sin2 x + 2 sin 4x + sin 6x = 4 cos2 x sin 4x 14. 15. cot 4x (sin 5x + sin 3x) = cot x (sin 5x – sin 3x) cos 9 x − cos 5 x sin 2 x sin 5 x + sin 3 x = − = tan 4 x 16. 17. sin 17 x − sin 3 x cos 10 x cos 5 x + cos 3 x sin x − sin y x − y sin x + sin 3 x
+
+CHUNK 125
+=
+
+10
+
+(i) sin 75°
+
+(ii) tan 15°
+
+2
+
+cot
+
+x
+
++
+
+cos (2π
+
++
+
+)
+
+cot
+
+−
+
++
+
+cot (2π
+
++
+
+)
+
+=
+
+1
+
+cos
+
+x
+
+x
+
+x
+
+x
+
+9.
+
+2 2
+
+10. 3 π 3 π
+
+sin (n + 1)x sin (n + 2)x + cos (n + 1)x cos (n + 2)x = cos x
+
+cos
+
++
+
+x
+
+−
+
+cos
+
+−
+
+x
+
+= −
+
+2sin
+
+x
+
+11.
+
+4
+
+4
+
+sin2 6x – sin2 4x = sin 2x sin 10x 13. cos2 2x – cos2 6x = sin 4x sin 8x 12.
+
+sin2 x + 2 sin 4x + sin 6x = 4 cos2 x sin 4x 14.
+
+sin x + sin
+
+=
+
+2
+
+sin
+
+x
+
+=
+
+cot
+
+3
+
+x
+
+20.
+
+21.
+
+2
+
+2
+
+sin
+
+4
+
+x
+
++
+
+sin
+
+3
+
+x
+
++
+
+sin
+
+2
+
+x
+
+sin
+
+x
+
+−
+
+cos
+
+x
+
+CHUNK 126
+68 MATHEMATICS 22. cot x cot 2x – cot 2x cot 3x – cot 3x cot x = 1 2 4tan (1 tan ) x − x cos 4x = 1 – 8sin2 x cos2 x 23. 24. tan 4 x = 2 4 − + 1 6 tan x tan x 25. cos 6x = 32 cos6 x – 48cos4 x + 18 cos2 x – 1 Miscellaneous Examples 3 12 , cos y = − Example 18 If sin x = , where x and y both lie in second quadrant, 5 13 find the value of sin (x + y). Solution We know that sin (x + y) = sin x cos y + cos x sin y ... (1) 9 16 Now cos2 x= 1 – sin2 x = 1 – = 25 25 4 cos x = ± Therefore . 5 Since x lies in second quadrant, cos x is negative. 4 cos x = − Hence 5 144 25 = sin2y = 1 – cos2y = 1 – Now 169 169 5 sin y = ± i.e. . 13 5 Since y lies in second quadrant, hence sin y is positive. Therefore, sin y = . Substituting 13 the values of sin x, sin y, cos x and cos y in (1), we get 3 12 4 5 36 20 56 + − × sin( x y+ ) = × − − − = − = . 5 13 5 13 65 65 65 Example 19 Prove that x 9 x 5 x cos 2 cos x − cos 3 cos x = sin 5 sin x . 2 2 2 Solution We have
+
+CHUNK 127
+68
+
+MATHEMATICS
+
+22. cot x cot 2x – cot 2x cot 3x – cot 3x cot x = 1
+
+2 4tan (1 tan ) x − x
+
+cos 4x = 1 – 8sin2 x cos2 x
+
+23.
+
+24.
+
+tan 4
+
+x
+
+=
+
+2
+
+4
+
+−
+
++
+
+1 6 tan
+
+x
+
+tan
+
+x
+
+25. cos 6x = 32 cos6 x – 48cos4 x + 18 cos2 x – 1
+
+CHUNK 128
+Miscellaneous Examples 3 12 , cos y = − Example 18 If sin x = , where x and y both lie in second quadrant, 5 13 find the value of sin (x + y). Solution We know that sin (x + y) = sin x cos y + cos x sin y ... (1) 9 16 Now cos2 x= 1 – sin2 x = 1 – = 25 25 4 cos x = ± Therefore . 5 Since x lies in second quadrant, cos x is negative. 4 cos x = − Hence 5 144 25 = sin2y = 1 – cos2y = 1 – Now 169 169 5 sin y = ± i.e. . 13 5 Since y lies in second quadrant, hence sin y is positive. Therefore, sin y = . Substituting 13 the values of sin x, sin y, cos x and cos y in (1), we get 3 12 4 5 36 20 56 + − × sin( x y+ ) = × − − − = − = . 5 13 5 13 65 65 65 Example 19 Prove that x 9 x 5 x
+
+Miscellaneous Examples
+
+CHUNK 129
+3 12
+
+, cos y = −
+
+Example 18 If sin x =
+
+, where x and y both lie in second quadrant,
+
+5
+
+13
+
+find the value of sin (x + y).
+
+Solution We know that
+
+sin (x + y) = sin x cos y + cos x sin y
+
+... (1)
+
+9
+
+16
+
+Now
+
+cos2 x= 1 – sin2 x = 1 –
+
+=
+
+25 4
+
+25
+
+cos x = ±
+
+Therefore
+
+.
+
+5
+
+Since x lies in second quadrant, cos x is negative. 4 cos x = − Hence 5 144 25 = sin2y = 1 – cos2y = 1 – Now 169 169 5
+
+sin y = ±
+
+i.e.
+
+.
+
+13
+
+5 Since y lies in second quadrant, hence sin y is positive. Therefore, sin y =
+
+. Substituting
+
+13
+
+the values of sin x, sin y, cos x and cos y in (1), we get 3 12 4 5 36 20
+
+56
+
++ −
+
+×
+
+sin(
+
+x
+
+y+
+
+)
+
+=
+
+× −
+
+−
+
+−
+
+= −
+
+=
+
+.
+
+5
+
+13
+
+5
+
+13
+
+65
+
+65
+
+65
+
+Example 19 Prove that
+
+x 9 x
+
+5
+
+x
+
+cos 2 cos
+
+x
+
+−
+
+cos 3 cos
+
+x
+
+=
+
+sin 5 sin
+
+x
+
+.
+
+2
+
+2
+
+2
+
+Solution We have
+
+CHUNK 130
+TRIGONOMETRIC FUNCTIONS 69 x x 1 9 2cos 2 cos x − 2cos cos 3 x L.H.S. = 2 2 2 1 x x 9 x 9 x x + + x − − + x − − x cos 2 cos 2 cos 3 cos 3 = 2 2 2 2 2 1 5 x 3 x 15 x 3 x 1 5 x 15 x cos + cos − cos − cos cos − cos = = 2 2 2 2 2 2 2 2 x x x x 5 15 5 15 + − 1 2 2 2 2 − 2sin sin = 2 2 2 5 x 5 x = = − sin 5 x sin − sin 5 x sin = R.H.S. 2 2 π Example 20 Find the value of tan . 8 π π x = 2 x = Solution Let . Then . 8 4 2 tan x x tan 2 = Now 2 1 − tan x π 2tan π 8 tan = or π 4 2 1 tan − 8 2 y π Let y = tan . Then 1 = 2 1 − y 8 y2 + 2y – 1 = 0 or − ± 2 2 2 Therefore y = = − ± 1 2 2
+
+CHUNK 131
+1 5 x 3 x 15 x 3 x 1 5 x 15 x cos + cos − cos − cos cos − cos = = 2 2 2 2 2 2 2 2 x x x x 5 15 5 15 + − 1 2 2 2 2 − 2sin sin = 2 2 2 5 x 5 x = = − sin 5 x sin − sin 5 x sin = R.H.S. 2 2 π Example 20 Find the value of tan . 8 π π x = 2 x = Solution Let . Then . 8 4 2 tan x x tan 2 = Now 2 1 − tan x π 2tan π 8 tan = or π 4 2 1 tan − 8 2 y π Let y = tan . Then 1 = 2 1 − y 8 y2 + 2y – 1 = 0 or
+
+Now
+
+or
+
+y2 + 2y – 1 = 0
+
+or
+
+− ± 2 2 2
+
+Therefore
+
+y =
+
+= − ±
+
+1
+
+2
+
+2
+
+CHUNK 132
+70 MATHEMATICS π π Since lies in the first quadrant, y = tan is positve. Hence 8 8 π tan = 2 1 − . 8 x x x 3 3π tan = , π < < x x Example 21 If , find the value of sin , cos and tan . 4 2 2 2 2 3π π x< < Solution Since , cosx is negative. 2 π x 3π < < Also . 2 2 4 x x Therefore, sin is positive and cos is negative. 2 2 9 25 sec2 x = 1 + tan2 x = 1 + = Now 16 16 16 4 – Therefore cos2 x = or cos x = (Why?) 5 25 x 4 9 2 2 sin + = = 1 – cos x = 1 Now . 2 5 5 x 9 Therefore sin2 = 2 10 3 x or sin = (Why?) 10 2 4 1 x = 1+ cos x = 1 − = 2cos2 Again 5 5 2 x 1 Therefore cos2 = 2 10 1 x = − or cos (Why?) 10 2
+
+70
+
+MATHEMATICS
+
+π π
+
+Since
+
+lies in the first quadrant, y = tan
+
+CHUNK 133
+is positve. Hence
+
+8
+
+8
+
+π
+
+tan
+
+=
+
+2 1
+
+− .
+
+8
+
+x x 3 3π
+
+x
+
+tan = , π < < x x Example 21 If , find the value of sin , cos and tan . 4 2 2 2 2 3π π x< < Solution Since , cosx is negative. 2 π x 3π < < Also . 2 2 4 x x Therefore, sin is positive and cos is negative. 2 2 9 25 sec2 x = 1 + tan2 x = 1 + = Now 16 16 16 4 – Therefore cos2 x = or cos x = (Why?) 5 25 x 4 9 2 2 sin + = = 1 – cos x = 1 Now . 2 5 5 x 9 Therefore sin2 = 2 10 3 x or sin = (Why?) 10 2 4 1 x = 1+ cos x = 1 − = 2cos2 Again 5 5 2 x 1 Therefore cos2 = 2 10 1 x
+
+tan = , π < <
+
+x
+
+x
+
+Example 21 If
+
+, find the value of sin
+
+, cos
+
+and tan
+
+.
+
+4
+
+2
+
+2
+
+2
+
+2
+
+= −
+
+or
+
+cos
+
+(Why?)
+
+10
+
+2
+
+CHUNK 134
+TRIGONOMETRIC FUNCTIONS 71 x sin − x 3 10 2 = × Hence tan = = – 3. x 2 1 10 cos 2 π π 3 2 Example 22 Prove that cos2 x + cos2 . x + + cos x − = 3 3 2 Solution We have 2π 2π 1 cos 2 + x + 1 cos 2 + x − + 1 cos 2 x 3 3 L.H.S. = . + + 2 2 2 1 2π 2π 3 cos 2 + x + cos 2 x + + cos 2 x − = 2 3 3 1 2π 3 cos 2 + x + 2cos 2 cos x = 2 3 1 π 3 cos 2 + x + 2cos 2 cos π x − = 2 3 1 π 3 cos 2 + x − 2cos 2 cos x = 2 3 1 3 ] [ + − = 3 cos 2 x cos 2 x = = R.H.S. 2 2 Miscellaneous Exercise on Chapter 3 Prove that: π π9 π3 π5 + + = 2 cos cos cos cos 0 1. 13 13 13 13 2. (sin 3x + sin x) sin x + (cos 3x – cos x) cos x = 0 y+ x 3. (cos x + cos y)2 + (sin x – sin y)2 = 4 cos2 2
+
+CHUNK 135
+x sin − x 3 10 2 = × Hence tan = = – 3. x 2 1 10 cos 2 π π 2
+
+TRIGONOMETRIC FUNCTIONS 71
+
+3
+
+Example 22 Prove that cos2 x + cos2
+
+.
+
+x
+
++
+
++
+
+cos
+
+x
+
+−
+
+=
+
+3
+
+3
+
+2
+
+Solution We have 2π 2π 1 cos 2 + x + 1 cos 2 + x − + 1 cos 2 x 3 3 L.H.S. = . + + 2 2 2 1 2π 2π 3 cos 2 + x + cos 2 x + + cos 2 x − = 2 3 3 1 2π 3 cos 2 + x + 2cos 2 cos x = 2 3 1 π 3 cos 2 + x + 2cos 2 cos π x − = 2 3 1 π 3 cos 2 + x − 2cos 2 cos x = 2 3 1 3 ] [ + − = 3 cos 2 x cos 2 x = = R.H.S. 2 2 Miscellaneous Exercise on Chapter 3 Prove that: π π9 π3 π5 + + = 2 cos cos cos cos 0 1. 13 13 13 13 2. (sin 3x + sin x) sin x + (cos 3x – cos x) cos x = 0
+
+CHUNK 136
+Solution We have
+
+L.H.S. =
+
+.
+
+]
+
+[
+
++
+
+−
+
+=
+
+3 cos 2
+
+x
+
+cos 2
+
+x
+
+=
+
+= R.H.S.
+
+2
+
+2
+
+Miscellaneous Exercise on Chapter 3
+
+Prove that:
+
+π
+
+π9
+
+π3
+
+π5
+
++
+
++
+
+=
+
+2
+
+cos
+
+cos
+
+cos
+
+cos
+
+0
+
+1.
+
+13 13 13 13
+
+2.
+
+(sin 3x + sin x) sin x + (cos 3x – cos x) cos x = 0
+
+y+
+
+x
+
+3.
+
+(cos x + cos y)2 + (sin x – sin y)2 = 4 cos2
+
+2
+
+CHUNK 137
+72 MATHEMATICS x y- (cosx – cos y)2 + (sinx– sin y)2 = 4 sin2 4. 2 sin x + sin 3x + sin 5x + sin 7x = 4 cos x cos 2x sin 4x 5. + + + (sin7 sin5 ) (sin9 sin3 ) x x x x = 6 .6 .6 .6 .6 . tan6 x + + + (cos7 cos5 ) (cos9 cos3 ) x x x x x 3 x sin 3x + sin 2x – sin x = 4sin x cos 7. cos 2 2 x x x Find sin , cos and tan in each of the following : 2 2 2 4 1 tanx = − 9. cos x = − 8. , x in quadrant II , x in quadrant III 3 3 1 10. sinx = , x in quadrant II 4 Summary ®If in a circle of radius r, an arc of length l subtends an angle of θ radians, then l = r θ π ®Radian measure = × Degree measure 180 180 ®Degree measure = × Radian measure π ®cos2 x + sin2 x = 1 ®1 + tan2 x = sec2 x ®1 + cot2 x = cosec2 x ®cos (2nπ + x) = cos x ®sin (2nπ + x) = sin x ®sin (– x) = – sin x ®cos (– x) = cos x ®cos (x + y) = cos x cos y – sin x sin y ®cos (x – y) = cos x cos y + sin x sin y π ®cos ( x− ) = sin x 2
+
+CHUNK 138
+72
+
+MATHEMATICS
+
+x y-
+
+(cosx – cos y)2 + (sinx– sin y)2 = 4 sin2
+
+4.
+
+2
+
+5.
+
+sin x + sin 3x + sin 5x + sin 7x = 4 cos x cos 2x sin 4x
+
++
+
++
+
++
+
+(sin7
+
+sin5 )
+
+(sin9
+
+sin3 )
+
+x
+
+x
+
+x
+
+x
+
+=
+
+6 .6 .6 .6 .6 .
+
+tan6
+
+x
+
++ + + (cos7 cos5 ) (cos9 cos3 ) x x x x x
+
+3
+
+x
+
+sin 3x + sin 2x – sin x = 4sin x cos 7. cos 2 2 x x x Find sin , cos and tan in each of the following : 2 2 2 4 1 tanx = − 9. cos x = − 8. , x in quadrant II , x in quadrant III 3 3 1 10. sinx = , x in quadrant II 4 Summary ®If in a circle of radius r, an arc of length l subtends an angle of θ radians, then l = r θ π ®Radian measure = × Degree measure 180 180 ®Degree measure = × Radian measure π ®cos2 x + sin2 x = 1 ®1 + tan2 x = sec2 x ®1 + cot2 x = cosec2 x ®cos (2nπ + x) = cos x ®sin (2nπ + x) = sin x ®sin (– x) = – sin x ®cos (– x) = cos x
+
+CHUNK 139
+sin 3x + sin 2x – sin x = 4sin x cos
+
+7.
+
+cos
+
+2 2 x x x
+
+Find sin
+
+, cos
+
+and tan
+
+in each of the following :
+
+2
+
+2
+
+2
+
+4
+
+1
+
+tanx = −
+
+9. cos x = −
+
+8.
+
+, x in quadrant II
+
+, x in quadrant III
+
+3
+
+3
+
+1
+
+10.
+
+sinx =
+
+, x in quadrant II
+
+4
+
+Summary
+
+®If in a circle of radius r, an arc of length l subtends an angle of θ radians, then
+
+l = r θ π ®Radian measure = × Degree measure 180 180 ®Degree measure = × Radian measure π ®cos2 x + sin2 x = 1 ®1 + tan2 x = sec2 x ®1 + cot2 x = cosec2 x ®cos (2nπ + x) = cos x ®sin (2nπ + x) = sin x ®sin (– x) = – sin x ®cos (– x) = cos x ®cos (x + y) = cos x cos y – sin x sin y ®cos (x – y) = cos x cos y + sin x sin y
+
+π
+
+®cos (
+
+x− ) = sin x
+
+2
+
+CHUNK 140
+TRIGONOMETRIC FUNCTIONS 73 π ®sin ( x− ) = cos x 2 ®sin (x + y) = sin x cos y + cos x sin y ®sin (x – y) = sin x cos y – cos x sin y π π ®cos + x + x = – sin x sin = cos x 2 2 cos (π – x) = – cos x sin (π – x) = sin x cos (π + x) = – cos x sin (π + x) = – sin x sin (2π – x) = – sin x cos (2π – x) = cos x π ®If none of the angles x, y and (x ± y) is an odd multiple of , then 2 + tan x tan y tan (x + y) = −1 tan tan x y − tan x tan y ®tan (x – y) = +1 tan tan x y ®If none of the angles x, y and (x ± y) is a multiple of π, then − cot cot x y 1 cot (x + y) = + cot y cot x + cot cot 1 x y ®cot (x – y) = cot cot y x 2 1 tan – x ®cos 2x = cos2 x – sin2 x = 2cos2 x – 1 = 1 – 2 sin2 x = 2 + 1 tan x 2 tan x ®sin 2x = 2 sinx cos x = 2 + 1 tan x 2tan x ®tan 2x = 2 − 1 tan x ®sin 3x = 3sinx – 4sin3x ®cos 3x = 4cos3x – 3cosx
+
+CHUNK 141
+TRIGONOMETRIC FUNCTIONS 73
+
+π ®sin ( x− ) = cos x 2 ®sin (x + y) = sin x cos y + cos x sin y ®sin (x – y) = sin x cos y – cos x sin y π π ®cos + x + x = – sin x sin = cos x 2 2 cos (π – x) = – cos x sin (π – x) = sin x cos (π + x) = – cos x sin (π + x) = – sin x
+
+CHUNK 142
+®cos + x + x = – sin x sin = cos x 2 2 cos (π – x) = – cos x sin (π – x) = sin x cos (π + x) = – cos x sin (π + x) = – sin x sin (2π – x) = – sin x cos (2π – x) = cos x π ®If none of the angles x, y and (x ± y) is an odd multiple of , then 2 + tan x tan y tan (x + y) = −1 tan tan x y − tan x tan y ®tan (x – y) = +1 tan tan x y ®If none of the angles x, y and (x ± y) is a multiple of π, then − cot cot x y 1 cot (x + y) = + cot y cot x + cot cot 1 x y ®cot (x – y) = cot cot y x 2 1 tan – x ®cos 2x = cos2 x – sin2 x = 2cos2 x – 1 = 1 – 2 sin2 x = 2 + 1 tan x 2 tan x ®sin 2x = 2 sinx cos x = 2 + 1 tan x 2tan x ®tan 2x = 2
+
+sin (2π – x) = – sin x
+
+cos (2π – x) = cos x
+
+, then
+
+CHUNK 143
+x
+
+x
+
+®cos 3x = 4cos3x – 3cosx
+
+CHUNK 144
+74 MATHEMATICS 3 − 3tan x tan x ®tan 3x = 2 − 1 3tan x + − x y x y ® (i) cos x + cos y = 2cos cos 2 2 + − x y x y sin (ii) cos x – cos y = – 2sin 2 2 + − x y x y cos (iii) sin x + sin y = 2 sin 2 2 + − x y x y sin (iv) sin x – sin y = 2cos 2 2 ® (i) 2cos x cos y = cos (x+ y) + cos (x– y) (ii) – 2sin x sin y = cos (x + y) – cos (x – y) (iii) 2sin x cos y = sin (x + y) + sin (x – y) (iv) 2 cos x sin y = sin (x + y) – sin (x – y). Historical Note The study of trigonometry was first started in India. The ancient Indian Mathematicians, Aryabhatta (476), Brahmagupta (598), Bhaskara I (600) and Bhaskara II (1114) got important results. All this knowledge first went from India to middle-east and from there to Europe. The Greeks had also started the study of trigonometry but their approach was so clumsy that when the Indian approach became known, it was immediately adopted throughout the world. In India, the predecessor of the modern trigonometric functions, known as the sine of an angle, and
+
+CHUNK 145
+the introduction of the sine function represents the main contribution of the siddhantas (Sanskrit astronomical works) to the history of mathematics. Bhaskara I (about 600) gave formulae to find the values of sine functions for angles more than 90°. A sixteenth century Malayalam work Yuktibhasa (period) contains a proof for the expansion of sin (A + B). Exact expression for sines or cosines of 18°, 36°, 54°, 72°, etc., are given by Bhaskara II.
+
+CHUNK 146
+sin (ii) cos x – cos y = – 2sin 2 2 + − x y x y cos (iii) sin x + sin y = 2 sin 2 2 + − x y x y sin (iv) sin x – sin y = 2cos 2 2 ® (i) 2cos x cos y = cos (x+ y) + cos (x– y) (ii) – 2sin x sin y = cos (x + y) – cos (x – y) (iii) 2sin x cos y = sin (x + y) + sin (x – y) (iv) 2 cos x sin y = sin (x + y) – sin (x – y). Historical Note The study of trigonometry was first started in India. The ancient Indian Mathematicians, Aryabhatta (476), Brahmagupta (598), Bhaskara I (600) and Bhaskara II (1114) got important results. All this knowledge first went from India to middle-east and from there to Europe. The Greeks had also started the study of trigonometry but their approach was so clumsy that when the Indian approach became known, it was immediately adopted throughout the world. In India, the predecessor of the modern trigonometric functions, known as the sine of an angle, and the introduction of the sine function represents the main contribution of the siddhantas (Sanskrit astronomical
+
+CHUNK 147
+works) to the history of mathematics. Bhaskara I (about 600) gave formulae to find the values of sine functions for angles more than 90°. A sixteenth century Malayalam work Yuktibhasa
+
+CHUNK 148
+Historical Note The study of trigonometry was first started in India. The ancient Indian Mathematicians, Aryabhatta (476), Brahmagupta (598), Bhaskara I (600) and Bhaskara II (1114) got important results. All this knowledge first went from India to middle-east and from there to Europe. The Greeks had also started the
+
+study of trigonometry but their approach was so clumsy that when the Indian
+
+approach became known, it was immediately adopted throughout the world. In India, the predecessor of the modern trigonometric functions, known as the sine of an angle, and the introduction of the sine function represents the main
+
+contribution of the siddhantas (Sanskrit astronomical works) to the history of
+
+mathematics. Bhaskara I (about 600) gave formulae to find the values of sine functions for angles more than 90°. A sixteenth century Malayalam work Yuktibhasa (period) contains a proof for the expansion of sin (A + B). Exact expression for
+
+CHUNK 149
+sines or cosines of 18°, 36°, 54°, 72°, etc., are given by
+
+Bhaskara II.
+
+TRIGONOMETRIC FUNCTIONS 75 The symbols sin–1 x, cos–1 x, etc., for arc sin x, arc cos x, etc., were suggested by the astronomer Sir John F.W. Hersehel (1813) The names of Thales (about 600 B.C.) is invariably associated with height and distance problems. He is credited with the determination of the height of a great pyramid in Egypt by measuring shadows of the pyramid and an auxiliary staff (or gnomon) of known height, and comparing the ratios: H h = = tan (sun’s altitude) S s Thales is also said to have calculated the distance of a ship at sea through the proportionality of sides of similar triangles. Problems on height and distance using the similarity property are also found in ancient Indian works. — vvvvv —
+
+CHUNK 150
+TRIGONOMETRIC FUNCTIONS 75
+
+The symbols sin–1 x, cos–1 x, etc., for arc sin x, arc cos x, etc., were suggested by the astronomer Sir John F.W. Hersehel (1813) The names of Thales (about 600 B.C.) is invariably associated with height and distance problems. He is credited with the determination of the height of a great pyramid in Egypt by
+
+measuring shadows of the pyramid and an auxiliary staff (or gnomon) of known
+
+height, and comparing the ratios:
+
+H h
+
+H h = = tan (sun’s altitude) S s Thales is also said to have calculated the distance of a ship at sea through the proportionality of sides of similar triangles. Problems on height and distance using the similarity property are also found in ancient Indian works. — vvvvv —
+
+=
+
+= tan (sun’s altitude)
+
+S s Thales is also said to have calculated the distance of a ship at sea through
+
+CHUNK 151
+the proportionality of sides of similar triangles. Problems on height and distance
+
+using the similarity property are also found in ancient Indian works.
+

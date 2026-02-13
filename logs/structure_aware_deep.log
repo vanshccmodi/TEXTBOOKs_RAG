@@ -1,0 +1,626 @@
+2026-02-13 12:02:05,981 INFO StructureAware: 
+############################################################
+### RUNNING EXPERIMENT: CPU ###
+############################################################
+2026-02-13 12:02:06,822 INFO StructureAware: Starting file: c_111.pdf ON cpu
+2026-02-13 12:02:06,822 INFO StructureAware: ==== STARTING PDF LOAD: data\c_111.pdf ====
+2026-02-13 12:02:06,824 INFO StructureAware: PDF holds 28 pages
+2026-02-13 12:02:06,825 INFO StructureAware: Processing Page 1/28...
+2026-02-13 12:02:06,859 INFO StructureAware: [Page 1] Selectable text detected. Length: 2717. Blocks: 9
+2026-02-13 12:02:06,859 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:06,859 INFO StructureAware: Page 1 produced 3 chunks
+2026-02-13 12:02:06,860 INFO StructureAware: Processing Page 2/28...
+2026-02-13 12:02:06,867 INFO StructureAware: [Page 2] Selectable text detected. Length: 4228. Blocks: 5
+2026-02-13 12:02:06,867 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:06,867 INFO StructureAware: Page 2 produced 1 chunks
+2026-02-13 12:02:06,867 INFO StructureAware: Processing Page 3/28...
+2026-02-13 12:02:06,872 INFO StructureAware: [Page 3] Selectable text detected. Length: 4174. Blocks: 11
+2026-02-13 12:02:06,873 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:06,873 INFO StructureAware: Page 3 produced 1 chunks
+2026-02-13 12:02:06,873 INFO StructureAware: Processing Page 4/28...
+2026-02-13 12:02:06,878 INFO StructureAware: [Page 4] Selectable text detected. Length: 4031. Blocks: 9
+2026-02-13 12:02:06,878 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:06,878 INFO StructureAware: Page 4 produced 2 chunks
+2026-02-13 12:02:06,878 INFO StructureAware: Processing Page 5/28...
+2026-02-13 12:02:06,886 INFO StructureAware: [Page 5] Selectable text detected. Length: 2994. Blocks: 14
+2026-02-13 12:02:06,886 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:06,886 INFO StructureAware: Page 5 produced 1 chunks
+2026-02-13 12:02:06,887 INFO StructureAware: Processing Page 6/28...
+2026-02-13 12:02:06,929 INFO StructureAware: [Page 6] Selectable text detected. Length: 3051. Blocks: 13
+2026-02-13 12:02:06,929 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:06,931 INFO StructureAware: Page 6 produced 2 chunks
+2026-02-13 12:02:06,931 INFO StructureAware: Processing Page 7/28...
+2026-02-13 12:02:06,934 INFO StructureAware: [Page 7] Selectable text detected. Length: 2971. Blocks: 41
+2026-02-13 12:02:06,934 INFO StructureAware: Structure analysis: 4 headings, 1 lists, 4 paragraphs
+2026-02-13 12:02:06,934 INFO StructureAware: Page 7 produced 3 chunks
+2026-02-13 12:02:06,935 INFO StructureAware: Processing Page 8/28...
+2026-02-13 12:02:06,940 INFO StructureAware: [Page 8] Selectable text detected. Length: 2854. Blocks: 25
+2026-02-13 12:02:06,940 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:06,940 INFO StructureAware: Page 8 produced 1 chunks
+2026-02-13 12:02:06,940 INFO StructureAware: Processing Page 9/28...
+2026-02-13 12:02:06,964 INFO StructureAware: [Page 9] Selectable text detected. Length: 1511. Blocks: 74
+2026-02-13 12:02:06,964 INFO StructureAware: Structure analysis: 7 headings, 1 lists, 3 paragraphs
+2026-02-13 12:02:06,964 INFO StructureAware: Page 9 produced 2 chunks
+2026-02-13 12:02:06,965 INFO StructureAware: Processing Page 10/28...
+2026-02-13 12:02:06,982 INFO StructureAware: [Page 10] Selectable text detected. Length: 1989. Blocks: 18
+2026-02-13 12:02:06,983 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:06,983 INFO StructureAware: Page 10 produced 2 chunks
+2026-02-13 12:02:06,983 INFO StructureAware: Processing Page 11/28...
+2026-02-13 12:02:06,987 INFO StructureAware: [Page 11] Selectable text detected. Length: 3907. Blocks: 12
+2026-02-13 12:02:06,988 INFO StructureAware: Structure analysis: 0 headings, 1 lists, 2 paragraphs
+2026-02-13 12:02:06,988 INFO StructureAware: Page 11 produced 2 chunks
+2026-02-13 12:02:06,988 INFO StructureAware: Processing Page 12/28...
+2026-02-13 12:02:06,995 INFO StructureAware: [Page 12] Selectable text detected. Length: 3447. Blocks: 60
+2026-02-13 12:02:06,996 INFO StructureAware: Structure analysis: 0 headings, 11 lists, 14 paragraphs
+2026-02-13 12:02:06,996 INFO StructureAware: Page 12 produced 2 chunks
+2026-02-13 12:02:06,996 INFO StructureAware: Processing Page 13/28...
+2026-02-13 12:02:07,001 INFO StructureAware: [Page 13] Selectable text detected. Length: 3499. Blocks: 23
+2026-02-13 12:02:07,001 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,001 INFO StructureAware: Page 13 produced 3 chunks
+2026-02-13 12:02:07,001 INFO StructureAware: Processing Page 14/28...
+2026-02-13 12:02:07,010 INFO StructureAware: [Page 14] Selectable text detected. Length: 2539. Blocks: 51
+2026-02-13 12:02:07,010 INFO StructureAware: Structure analysis: 0 headings, 4 lists, 11 paragraphs
+2026-02-13 12:02:07,010 INFO StructureAware: Page 14 produced 3 chunks
+2026-02-13 12:02:07,010 INFO StructureAware: Processing Page 15/28...
+2026-02-13 12:02:07,015 INFO StructureAware: [Page 15] Selectable text detected. Length: 3347. Blocks: 29
+2026-02-13 12:02:07,015 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,015 INFO StructureAware: Page 15 produced 2 chunks
+2026-02-13 12:02:07,015 INFO StructureAware: Processing Page 16/28...
+2026-02-13 12:02:07,027 INFO StructureAware: [Page 16] Selectable text detected. Length: 2914. Blocks: 9
+2026-02-13 12:02:07,027 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,027 INFO StructureAware: Page 16 produced 1 chunks
+2026-02-13 12:02:07,027 INFO StructureAware: Processing Page 17/28...
+2026-02-13 12:02:07,041 INFO StructureAware: [Page 17] Selectable text detected. Length: 2581. Blocks: 26
+2026-02-13 12:02:07,041 INFO StructureAware: Structure analysis: 3 headings, 1 lists, 4 paragraphs
+2026-02-13 12:02:07,041 INFO StructureAware: Page 17 produced 2 chunks
+2026-02-13 12:02:07,042 INFO StructureAware: Processing Page 18/28...
+2026-02-13 12:02:07,047 INFO StructureAware: [Page 18] Selectable text detected. Length: 3317. Blocks: 17
+2026-02-13 12:02:07,048 INFO StructureAware: Structure analysis: 1 headings, 5 lists, 7 paragraphs
+2026-02-13 12:02:07,048 INFO StructureAware: Page 18 produced 4 chunks
+2026-02-13 12:02:07,048 INFO StructureAware: Processing Page 19/28...
+2026-02-13 12:02:07,055 INFO StructureAware: [Page 19] Selectable text detected. Length: 2707. Blocks: 33
+2026-02-13 12:02:07,055 INFO StructureAware: Structure analysis: 0 headings, 2 lists, 9 paragraphs
+2026-02-13 12:02:07,055 INFO StructureAware: Page 19 produced 4 chunks
+2026-02-13 12:02:07,056 INFO StructureAware: Processing Page 20/28...
+2026-02-13 12:02:07,061 INFO StructureAware: [Page 20] Selectable text detected. Length: 3164. Blocks: 19
+2026-02-13 12:02:07,062 INFO StructureAware: Structure analysis: 0 headings, 1 lists, 3 paragraphs
+2026-02-13 12:02:07,062 INFO StructureAware: Page 20 produced 3 chunks
+2026-02-13 12:02:07,062 INFO StructureAware: Processing Page 21/28...
+2026-02-13 12:02:07,067 INFO StructureAware: [Page 21] Selectable text detected. Length: 3446. Blocks: 11
+2026-02-13 12:02:07,067 INFO StructureAware: Structure analysis: 0 headings, 5 lists, 9 paragraphs
+2026-02-13 12:02:07,067 INFO StructureAware: Page 21 produced 4 chunks
+2026-02-13 12:02:07,067 INFO StructureAware: Processing Page 22/28...
+2026-02-13 12:02:07,077 INFO StructureAware: [Page 22] Selectable text detected. Length: 2281. Blocks: 78
+2026-02-13 12:02:07,077 INFO StructureAware: Structure analysis: 0 headings, 4 lists, 7 paragraphs
+2026-02-13 12:02:07,077 INFO StructureAware: Page 22 produced 3 chunks
+2026-02-13 12:02:07,077 INFO StructureAware: Processing Page 23/28...
+2026-02-13 12:02:07,087 INFO StructureAware: [Page 23] Selectable text detected. Length: 2193. Blocks: 27
+2026-02-13 12:02:07,087 INFO StructureAware: Structure analysis: 0 headings, 3 lists, 6 paragraphs
+2026-02-13 12:02:07,087 INFO StructureAware: Page 23 produced 2 chunks
+2026-02-13 12:02:07,088 INFO StructureAware: Processing Page 24/28...
+2026-02-13 12:02:07,097 INFO StructureAware: [Page 24] Selectable text detected. Length: 2535. Blocks: 23
+2026-02-13 12:02:07,097 INFO StructureAware: Structure analysis: 0 headings, 1 lists, 3 paragraphs
+2026-02-13 12:02:07,097 INFO StructureAware: Page 24 produced 2 chunks
+2026-02-13 12:02:07,097 INFO StructureAware: Processing Page 25/28...
+2026-02-13 12:02:07,101 INFO StructureAware: [Page 25] Selectable text detected. Length: 3430. Blocks: 16
+2026-02-13 12:02:07,101 INFO StructureAware: Structure analysis: 0 headings, 4 lists, 6 paragraphs
+2026-02-13 12:02:07,101 INFO StructureAware: Page 25 produced 2 chunks
+2026-02-13 12:02:07,101 INFO StructureAware: Processing Page 26/28...
+2026-02-13 12:02:07,105 INFO StructureAware: [Page 26] Selectable text detected. Length: 2084. Blocks: 40
+2026-02-13 12:02:07,105 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 33 paragraphs
+2026-02-13 12:02:07,105 INFO StructureAware: Page 26 produced 3 chunks
+2026-02-13 12:02:07,105 INFO StructureAware: Processing Page 27/28...
+2026-02-13 12:02:07,109 INFO StructureAware: [Page 27] Selectable text detected. Length: 1896. Blocks: 40
+2026-02-13 12:02:07,109 INFO StructureAware: Structure analysis: 1 headings, 5 lists, 39 paragraphs
+2026-02-13 12:02:07,109 INFO StructureAware: Page 27 produced 2 chunks
+2026-02-13 12:02:07,110 INFO StructureAware: Processing Page 28/28...
+2026-02-13 12:02:07,113 INFO StructureAware: [Page 28] Selectable text detected. Length: 1833. Blocks: 25
+2026-02-13 12:02:07,113 INFO StructureAware: Structure analysis: 0 headings, 7 lists, 22 paragraphs
+2026-02-13 12:02:07,114 INFO StructureAware: Page 28 produced 2 chunks
+2026-02-13 12:02:07,116 INFO StructureAware: ==== FINISHED PDF: Produced 64 total chunks ====
+2026-02-13 12:02:07,118 INFO StructureAware: Starting file: m_113.pdf ON cpu
+2026-02-13 12:02:07,118 INFO StructureAware: ==== STARTING PDF LOAD: data\m_113.pdf ====
+2026-02-13 12:02:07,119 INFO StructureAware: PDF holds 33 pages
+2026-02-13 12:02:07,119 INFO StructureAware: Processing Page 1/33...
+2026-02-13 12:02:07,126 INFO StructureAware: [Page 1] Selectable text detected. Length: 1253. Blocks: 11
+2026-02-13 12:02:07,127 INFO StructureAware: Structure analysis: 2 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,127 INFO StructureAware: Page 1 produced 2 chunks
+2026-02-13 12:02:07,127 INFO StructureAware: Processing Page 2/33...
+2026-02-13 12:02:07,132 INFO StructureAware: [Page 2] Selectable text detected. Length: 1453. Blocks: 8
+2026-02-13 12:02:07,132 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,132 INFO StructureAware: Page 2 produced 2 chunks
+2026-02-13 12:02:07,132 INFO StructureAware: Processing Page 3/33...
+2026-02-13 12:02:07,136 INFO StructureAware: [Page 3] Selectable text detected. Length: 1128. Blocks: 17
+2026-02-13 12:02:07,137 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,137 INFO StructureAware: Page 3 produced 2 chunks
+2026-02-13 12:02:07,137 INFO StructureAware: Processing Page 4/33...
+2026-02-13 12:02:07,139 INFO StructureAware: [Page 4] Selectable text detected. Length: 1488. Blocks: 28
+2026-02-13 12:02:07,141 INFO StructureAware: Structure analysis: 5 headings, 1 lists, 6 paragraphs
+2026-02-13 12:02:07,141 INFO StructureAware: Page 4 produced 3 chunks
+2026-02-13 12:02:07,141 INFO StructureAware: Processing Page 5/33...
+2026-02-13 12:02:07,144 INFO StructureAware: [Page 5] Selectable text detected. Length: 1291. Blocks: 32
+2026-02-13 12:02:07,148 INFO StructureAware: Structure analysis: 1 headings, 4 lists, 5 paragraphs
+2026-02-13 12:02:07,148 INFO StructureAware: Page 5 produced 2 chunks
+2026-02-13 12:02:07,149 INFO StructureAware: Processing Page 6/33...
+2026-02-13 12:02:07,152 INFO StructureAware: [Page 6] Selectable text detected. Length: 1159. Blocks: 32
+2026-02-13 12:02:07,152 INFO StructureAware: Structure analysis: 2 headings, 2 lists, 5 paragraphs
+2026-02-13 12:02:07,152 INFO StructureAware: Page 6 produced 2 chunks
+2026-02-13 12:02:07,153 INFO StructureAware: Processing Page 7/33...
+2026-02-13 12:02:07,157 INFO StructureAware: [Page 7] Selectable text detected. Length: 1575. Blocks: 13
+2026-02-13 12:02:07,157 INFO StructureAware: Structure analysis: 1 headings, 1 lists, 2 paragraphs
+2026-02-13 12:02:07,157 INFO StructureAware: Page 7 produced 3 chunks
+2026-02-13 12:02:07,157 INFO StructureAware: Processing Page 8/33...
+2026-02-13 12:02:07,161 INFO StructureAware: [Page 8] Selectable text detected. Length: 1365. Blocks: 36
+2026-02-13 12:02:07,161 INFO StructureAware: Structure analysis: 1 headings, 8 lists, 10 paragraphs
+2026-02-13 12:02:07,161 INFO StructureAware: Page 8 produced 2 chunks
+2026-02-13 12:02:07,161 INFO StructureAware: Processing Page 9/33...
+2026-02-13 12:02:07,165 INFO StructureAware: [Page 9] Selectable text detected. Length: 1023. Blocks: 27
+2026-02-13 12:02:07,165 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,166 INFO StructureAware: Page 9 produced 2 chunks
+2026-02-13 12:02:07,166 INFO StructureAware: Processing Page 10/33...
+2026-02-13 12:02:07,169 INFO StructureAware: [Page 10] Selectable text detected. Length: 1217. Blocks: 28
+2026-02-13 12:02:07,169 INFO StructureAware: Structure analysis: 5 headings, 5 lists, 8 paragraphs
+2026-02-13 12:02:07,169 INFO StructureAware: Page 10 produced 2 chunks
+2026-02-13 12:02:07,169 INFO StructureAware: Processing Page 11/33...
+2026-02-13 12:02:07,172 INFO StructureAware: [Page 11] Selectable text detected. Length: 1798. Blocks: 31
+2026-02-13 12:02:07,172 INFO StructureAware: Structure analysis: 1 headings, 7 lists, 8 paragraphs
+2026-02-13 12:02:07,172 INFO StructureAware: Page 11 produced 2 chunks
+2026-02-13 12:02:07,172 INFO StructureAware: Processing Page 12/33...
+2026-02-13 12:02:07,181 INFO StructureAware: [Page 12] Selectable text detected. Length: 605. Blocks: 13
+2026-02-13 12:02:07,182 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 4 paragraphs
+2026-02-13 12:02:07,182 INFO StructureAware: Page 12 produced 1 chunks
+2026-02-13 12:02:07,182 INFO StructureAware: Processing Page 13/33...
+2026-02-13 12:02:07,187 INFO StructureAware: [Page 13] Selectable text detected. Length: 806. Blocks: 19
+2026-02-13 12:02:07,188 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,188 INFO StructureAware: Page 13 produced 1 chunks
+2026-02-13 12:02:07,188 INFO StructureAware: Processing Page 14/33...
+2026-02-13 12:02:07,190 INFO StructureAware: [Page 14] Selectable text detected. Length: 769. Blocks: 41
+2026-02-13 12:02:07,191 INFO StructureAware: Structure analysis: 1 headings, 7 lists, 10 paragraphs
+2026-02-13 12:02:07,191 INFO StructureAware: Page 14 produced 1 chunks
+2026-02-13 12:02:07,191 INFO StructureAware: Processing Page 15/33...
+2026-02-13 12:02:07,194 INFO StructureAware: [Page 15] Selectable text detected. Length: 1107. Blocks: 27
+2026-02-13 12:02:07,194 INFO StructureAware: Structure analysis: 2 headings, 5 lists, 7 paragraphs
+2026-02-13 12:02:07,195 INFO StructureAware: Page 15 produced 2 chunks
+2026-02-13 12:02:07,195 INFO StructureAware: Processing Page 16/33...
+2026-02-13 12:02:07,200 INFO StructureAware: [Page 16] Selectable text detected. Length: 871. Blocks: 13
+2026-02-13 12:02:07,200 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,200 INFO StructureAware: Page 16 produced 1 chunks
+2026-02-13 12:02:07,200 INFO StructureAware: Processing Page 17/33...
+2026-02-13 12:02:07,204 INFO StructureAware: [Page 17] Selectable text detected. Length: 1176. Blocks: 26
+2026-02-13 12:02:07,204 INFO StructureAware: Structure analysis: 3 headings, 2 lists, 5 paragraphs
+2026-02-13 12:02:07,204 INFO StructureAware: Page 17 produced 2 chunks
+2026-02-13 12:02:07,205 INFO StructureAware: Processing Page 18/33...
+2026-02-13 12:02:07,208 INFO StructureAware: [Page 18] Selectable text detected. Length: 1124. Blocks: 30
+2026-02-13 12:02:07,208 INFO StructureAware: Structure analysis: 1 headings, 6 lists, 8 paragraphs
+2026-02-13 12:02:07,208 INFO StructureAware: Page 18 produced 2 chunks
+2026-02-13 12:02:07,208 INFO StructureAware: Processing Page 19/33...
+2026-02-13 12:02:07,211 INFO StructureAware: [Page 19] Selectable text detected. Length: 1247. Blocks: 26
+2026-02-13 12:02:07,211 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,211 INFO StructureAware: Page 19 produced 2 chunks
+2026-02-13 12:02:07,211 INFO StructureAware: Processing Page 20/33...
+2026-02-13 12:02:07,214 INFO StructureAware: [Page 20] Selectable text detected. Length: 996. Blocks: 31
+2026-02-13 12:02:07,214 INFO StructureAware: Structure analysis: 1 headings, 5 lists, 7 paragraphs
+2026-02-13 12:02:07,214 INFO StructureAware: Page 20 produced 1 chunks
+2026-02-13 12:02:07,215 INFO StructureAware: Processing Page 21/33...
+2026-02-13 12:02:07,217 INFO StructureAware: [Page 21] Selectable text detected. Length: 1193. Blocks: 15
+2026-02-13 12:02:07,217 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,217 INFO StructureAware: Page 21 produced 3 chunks
+2026-02-13 12:02:07,218 INFO StructureAware: Processing Page 22/33...
+2026-02-13 12:02:07,220 INFO StructureAware: [Page 22] Selectable text detected. Length: 1061. Blocks: 24
+2026-02-13 12:02:07,220 INFO StructureAware: Structure analysis: 3 headings, 5 lists, 9 paragraphs
+2026-02-13 12:02:07,220 INFO StructureAware: Page 22 produced 2 chunks
+2026-02-13 12:02:07,221 INFO StructureAware: Processing Page 23/33...
+2026-02-13 12:02:07,223 INFO StructureAware: [Page 23] Selectable text detected. Length: 1003. Blocks: 31
+2026-02-13 12:02:07,224 INFO StructureAware: Structure analysis: 2 headings, 1 lists, 3 paragraphs
+2026-02-13 12:02:07,224 INFO StructureAware: Page 23 produced 1 chunks
+2026-02-13 12:02:07,224 INFO StructureAware: Processing Page 24/33...
+2026-02-13 12:02:07,229 INFO StructureAware: [Page 24] Selectable text detected. Length: 848. Blocks: 31
+2026-02-13 12:02:07,230 INFO StructureAware: Structure analysis: 5 headings, 2 lists, 10 paragraphs
+2026-02-13 12:02:07,230 INFO StructureAware: Page 24 produced 1 chunks
+2026-02-13 12:02:07,230 INFO StructureAware: Processing Page 25/33...
+2026-02-13 12:02:07,237 INFO StructureAware: [Page 25] Selectable text detected. Length: 1343. Blocks: 70
+2026-02-13 12:02:07,238 INFO StructureAware: Structure analysis: 2 headings, 1 lists, 2 paragraphs
+2026-02-13 12:02:07,239 INFO StructureAware: Page 25 produced 2 chunks
+2026-02-13 12:02:07,239 INFO StructureAware: Processing Page 26/33...
+2026-02-13 12:02:07,243 INFO StructureAware: [Page 26] Selectable text detected. Length: 1005. Blocks: 49
+2026-02-13 12:02:07,244 INFO StructureAware: Structure analysis: 1 headings, 3 lists, 5 paragraphs
+2026-02-13 12:02:07,244 INFO StructureAware: Page 26 produced 2 chunks
+2026-02-13 12:02:07,244 INFO StructureAware: Processing Page 27/33...
+2026-02-13 12:02:07,247 INFO StructureAware: [Page 27] Selectable text detected. Length: 784. Blocks: 51
+2026-02-13 12:02:07,247 INFO StructureAware: Structure analysis: 3 headings, 3 lists, 5 paragraphs
+2026-02-13 12:02:07,247 INFO StructureAware: Page 27 produced 1 chunks
+2026-02-13 12:02:07,248 INFO StructureAware: Processing Page 28/33...
+2026-02-13 12:02:07,250 INFO StructureAware: [Page 28] Selectable text detected. Length: 656. Blocks: 57
+2026-02-13 12:02:07,250 INFO StructureAware: Structure analysis: 1 headings, 12 lists, 14 paragraphs
+2026-02-13 12:02:07,251 INFO StructureAware: Page 28 produced 1 chunks
+2026-02-13 12:02:07,251 INFO StructureAware: Processing Page 29/33...
+2026-02-13 12:02:07,253 INFO StructureAware: [Page 29] Selectable text detected. Length: 855. Blocks: 41
+2026-02-13 12:02:07,253 INFO StructureAware: Structure analysis: 3 headings, 1 lists, 4 paragraphs
+2026-02-13 12:02:07,253 INFO StructureAware: Page 29 produced 1 chunks
+2026-02-13 12:02:07,254 INFO StructureAware: Processing Page 30/33...
+2026-02-13 12:02:07,257 INFO StructureAware: [Page 30] Selectable text detected. Length: 935. Blocks: 33
+2026-02-13 12:02:07,257 INFO StructureAware: Structure analysis: 1 headings, 7 lists, 9 paragraphs
+2026-02-13 12:02:07,258 INFO StructureAware: Page 30 produced 1 chunks
+2026-02-13 12:02:07,258 INFO StructureAware: Processing Page 31/33...
+2026-02-13 12:02:07,261 INFO StructureAware: [Page 31] Selectable text detected. Length: 892. Blocks: 32
+2026-02-13 12:02:07,261 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,261 INFO StructureAware: Page 31 produced 1 chunks
+2026-02-13 12:02:07,261 INFO StructureAware: Processing Page 32/33...
+2026-02-13 12:02:07,264 INFO StructureAware: [Page 32] Selectable text detected. Length: 1471. Blocks: 16
+2026-02-13 12:02:07,264 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 4 paragraphs
+2026-02-13 12:02:07,265 INFO StructureAware: Page 32 produced 2 chunks
+2026-02-13 12:02:07,265 INFO StructureAware: Processing Page 33/33...
+2026-02-13 12:02:07,266 INFO StructureAware: [Page 33] Selectable text detected. Length: 739. Blocks: 8
+2026-02-13 12:02:07,266 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,267 INFO StructureAware: Page 33 produced 1 chunks
+2026-02-13 12:02:07,267 INFO StructureAware: ==== FINISHED PDF: Produced 56 total chunks ====
+2026-02-13 12:02:07,269 INFO StructureAware: Starting file: phy_chpq.pdf ON cpu
+2026-02-13 12:02:07,269 INFO StructureAware: ==== STARTING PDF LOAD: data\phy_chpq.pdf ====
+2026-02-13 12:02:07,270 INFO StructureAware: PDF holds 13 pages
+2026-02-13 12:02:07,271 INFO StructureAware: Processing Page 1/13...
+2026-02-13 12:02:07,277 INFO StructureAware: [Page 1] Selectable text detected. Length: 2300. Blocks: 7
+2026-02-13 12:02:07,277 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,277 INFO StructureAware: Page 1 produced 2 chunks
+2026-02-13 12:02:07,278 INFO StructureAware: Processing Page 2/13...
+2026-02-13 12:02:07,295 INFO StructureAware: [Page 2] Selectable text detected. Length: 3372. Blocks: 11
+2026-02-13 12:02:07,295 INFO StructureAware: Structure analysis: 4 headings, 0 lists, 3 paragraphs
+2026-02-13 12:02:07,295 INFO StructureAware: Page 2 produced 4 chunks
+2026-02-13 12:02:07,295 INFO StructureAware: Processing Page 3/13...
+2026-02-13 12:02:07,302 INFO StructureAware: [Page 3] Selectable text detected. Length: 3537. Blocks: 12
+2026-02-13 12:02:07,302 INFO StructureAware: Structure analysis: 5 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,302 INFO StructureAware: Page 3 produced 3 chunks
+2026-02-13 12:02:07,303 INFO StructureAware: Processing Page 4/13...
+2026-02-13 12:02:07,312 INFO StructureAware: [Page 4] Selectable text detected. Length: 1821. Blocks: 14
+2026-02-13 12:02:07,312 INFO StructureAware: Structure analysis: 4 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,312 INFO StructureAware: Page 4 produced 3 chunks
+2026-02-13 12:02:07,312 INFO StructureAware: Processing Page 5/13...
+2026-02-13 12:02:07,317 INFO StructureAware: [Page 5] Selectable text detected. Length: 2991. Blocks: 31
+2026-02-13 12:02:07,318 INFO StructureAware: Structure analysis: 9 headings, 0 lists, 6 paragraphs
+2026-02-13 12:02:07,318 INFO StructureAware: Page 5 produced 5 chunks
+2026-02-13 12:02:07,318 INFO StructureAware: Processing Page 6/13...
+2026-02-13 12:02:07,322 INFO StructureAware: [Page 6] Selectable text detected. Length: 2506. Blocks: 17
+2026-02-13 12:02:07,323 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,323 INFO StructureAware: Page 6 produced 2 chunks
+2026-02-13 12:02:07,323 INFO StructureAware: Processing Page 7/13...
+2026-02-13 12:02:07,327 INFO StructureAware: [Page 7] Selectable text detected. Length: 2370. Blocks: 26
+2026-02-13 12:02:07,327 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 3 paragraphs
+2026-02-13 12:02:07,327 INFO StructureAware: Page 7 produced 3 chunks
+2026-02-13 12:02:07,327 INFO StructureAware: Processing Page 8/13...
+2026-02-13 12:02:07,334 INFO StructureAware: [Page 8] Selectable text detected. Length: 3760. Blocks: 29
+2026-02-13 12:02:07,334 INFO StructureAware: Structure analysis: 12 headings, 3 lists, 11 paragraphs
+2026-02-13 12:02:07,334 INFO StructureAware: Page 8 produced 6 chunks
+2026-02-13 12:02:07,334 INFO StructureAware: Processing Page 9/13...
+2026-02-13 12:02:07,339 INFO StructureAware: [Page 9] Selectable text detected. Length: 3346. Blocks: 9
+2026-02-13 12:02:07,339 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,340 INFO StructureAware: Page 9 produced 2 chunks
+2026-02-13 12:02:07,340 INFO StructureAware: Processing Page 10/13...
+2026-02-13 12:02:07,343 INFO StructureAware: [Page 10] Selectable text detected. Length: 3320. Blocks: 7
+2026-02-13 12:02:07,344 INFO StructureAware: Structure analysis: 4 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,344 INFO StructureAware: Page 10 produced 3 chunks
+2026-02-13 12:02:07,344 INFO StructureAware: Processing Page 11/13...
+2026-02-13 12:02:07,349 INFO StructureAware: [Page 11] Selectable text detected. Length: 2275. Blocks: 15
+2026-02-13 12:02:07,349 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 3 paragraphs
+2026-02-13 12:02:07,349 INFO StructureAware: Page 11 produced 3 chunks
+2026-02-13 12:02:07,349 INFO StructureAware: Processing Page 12/13...
+2026-02-13 12:02:07,353 INFO StructureAware: [Page 12] Selectable text detected. Length: 2202. Blocks: 7
+2026-02-13 12:02:07,354 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,354 INFO StructureAware: Page 12 produced 2 chunks
+2026-02-13 12:02:07,354 INFO StructureAware: Processing Page 13/13...
+2026-02-13 12:02:07,356 INFO StructureAware: [Page 13] Selectable text detected. Length: 862. Blocks: 3
+2026-02-13 12:02:07,356 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,356 INFO StructureAware: Page 13 produced 1 chunks
+2026-02-13 12:02:07,357 INFO StructureAware: ==== FINISHED PDF: Produced 39 total chunks ====
+2026-02-13 12:02:07,406 INFO StructureAware: Final summary for cpu: 159 chunks in 0.54s
+2026-02-13 12:02:07,419 INFO StructureAware: 
+############################################################
+### RUNNING EXPERIMENT: CUDA ###
+############################################################
+2026-02-13 12:02:07,481 INFO StructureAware: Starting file: c_111.pdf ON cuda
+2026-02-13 12:02:07,481 INFO StructureAware: ==== STARTING PDF LOAD: data\c_111.pdf ====
+2026-02-13 12:02:07,482 INFO StructureAware: PDF holds 28 pages
+2026-02-13 12:02:07,482 INFO StructureAware: Processing Page 1/28...
+2026-02-13 12:02:07,489 INFO StructureAware: [Page 1] Selectable text detected. Length: 2717. Blocks: 9
+2026-02-13 12:02:07,489 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,489 INFO StructureAware: Page 1 produced 3 chunks
+2026-02-13 12:02:07,490 INFO StructureAware: Processing Page 2/28...
+2026-02-13 12:02:07,497 INFO StructureAware: [Page 2] Selectable text detected. Length: 4228. Blocks: 5
+2026-02-13 12:02:07,497 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,497 INFO StructureAware: Page 2 produced 1 chunks
+2026-02-13 12:02:07,497 INFO StructureAware: Processing Page 3/28...
+2026-02-13 12:02:07,502 INFO StructureAware: [Page 3] Selectable text detected. Length: 4174. Blocks: 11
+2026-02-13 12:02:07,502 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,502 INFO StructureAware: Page 3 produced 1 chunks
+2026-02-13 12:02:07,502 INFO StructureAware: Processing Page 4/28...
+2026-02-13 12:02:07,507 INFO StructureAware: [Page 4] Selectable text detected. Length: 4031. Blocks: 9
+2026-02-13 12:02:07,507 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,507 INFO StructureAware: Page 4 produced 2 chunks
+2026-02-13 12:02:07,507 INFO StructureAware: Processing Page 5/28...
+2026-02-13 12:02:07,515 INFO StructureAware: [Page 5] Selectable text detected. Length: 2994. Blocks: 14
+2026-02-13 12:02:07,515 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,515 INFO StructureAware: Page 5 produced 1 chunks
+2026-02-13 12:02:07,515 INFO StructureAware: Processing Page 6/28...
+2026-02-13 12:02:07,558 INFO StructureAware: [Page 6] Selectable text detected. Length: 3051. Blocks: 13
+2026-02-13 12:02:07,558 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,559 INFO StructureAware: Page 6 produced 2 chunks
+2026-02-13 12:02:07,559 INFO StructureAware: Processing Page 7/28...
+2026-02-13 12:02:07,563 INFO StructureAware: [Page 7] Selectable text detected. Length: 2971. Blocks: 41
+2026-02-13 12:02:07,563 INFO StructureAware: Structure analysis: 4 headings, 1 lists, 4 paragraphs
+2026-02-13 12:02:07,564 INFO StructureAware: Page 7 produced 3 chunks
+2026-02-13 12:02:07,564 INFO StructureAware: Processing Page 8/28...
+2026-02-13 12:02:07,568 INFO StructureAware: [Page 8] Selectable text detected. Length: 2854. Blocks: 25
+2026-02-13 12:02:07,568 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,569 INFO StructureAware: Page 8 produced 1 chunks
+2026-02-13 12:02:07,569 INFO StructureAware: Processing Page 9/28...
+2026-02-13 12:02:07,592 INFO StructureAware: [Page 9] Selectable text detected. Length: 1511. Blocks: 74
+2026-02-13 12:02:07,592 INFO StructureAware: Structure analysis: 7 headings, 1 lists, 3 paragraphs
+2026-02-13 12:02:07,592 INFO StructureAware: Page 9 produced 2 chunks
+2026-02-13 12:02:07,594 INFO StructureAware: Processing Page 10/28...
+2026-02-13 12:02:07,612 INFO StructureAware: [Page 10] Selectable text detected. Length: 1989. Blocks: 18
+2026-02-13 12:02:07,613 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,613 INFO StructureAware: Page 10 produced 2 chunks
+2026-02-13 12:02:07,613 INFO StructureAware: Processing Page 11/28...
+2026-02-13 12:02:07,618 INFO StructureAware: [Page 11] Selectable text detected. Length: 3907. Blocks: 12
+2026-02-13 12:02:07,618 INFO StructureAware: Structure analysis: 0 headings, 1 lists, 2 paragraphs
+2026-02-13 12:02:07,618 INFO StructureAware: Page 11 produced 2 chunks
+2026-02-13 12:02:07,618 INFO StructureAware: Processing Page 12/28...
+2026-02-13 12:02:07,623 INFO StructureAware: [Page 12] Selectable text detected. Length: 3447. Blocks: 60
+2026-02-13 12:02:07,624 INFO StructureAware: Structure analysis: 0 headings, 11 lists, 14 paragraphs
+2026-02-13 12:02:07,625 INFO StructureAware: Page 12 produced 2 chunks
+2026-02-13 12:02:07,625 INFO StructureAware: Processing Page 13/28...
+2026-02-13 12:02:07,628 INFO StructureAware: [Page 13] Selectable text detected. Length: 3499. Blocks: 23
+2026-02-13 12:02:07,629 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,629 INFO StructureAware: Page 13 produced 3 chunks
+2026-02-13 12:02:07,629 INFO StructureAware: Processing Page 14/28...
+2026-02-13 12:02:07,639 INFO StructureAware: [Page 14] Selectable text detected. Length: 2539. Blocks: 51
+2026-02-13 12:02:07,640 INFO StructureAware: Structure analysis: 0 headings, 4 lists, 11 paragraphs
+2026-02-13 12:02:07,640 INFO StructureAware: Page 14 produced 3 chunks
+2026-02-13 12:02:07,640 INFO StructureAware: Processing Page 15/28...
+2026-02-13 12:02:07,644 INFO StructureAware: [Page 15] Selectable text detected. Length: 3347. Blocks: 29
+2026-02-13 12:02:07,645 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,645 INFO StructureAware: Page 15 produced 2 chunks
+2026-02-13 12:02:07,645 INFO StructureAware: Processing Page 16/28...
+2026-02-13 12:02:07,657 INFO StructureAware: [Page 16] Selectable text detected. Length: 2914. Blocks: 9
+2026-02-13 12:02:07,657 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,658 INFO StructureAware: Page 16 produced 1 chunks
+2026-02-13 12:02:07,658 INFO StructureAware: Processing Page 17/28...
+2026-02-13 12:02:07,670 INFO StructureAware: [Page 17] Selectable text detected. Length: 2581. Blocks: 26
+2026-02-13 12:02:07,670 INFO StructureAware: Structure analysis: 3 headings, 1 lists, 4 paragraphs
+2026-02-13 12:02:07,670 INFO StructureAware: Page 17 produced 2 chunks
+2026-02-13 12:02:07,671 INFO StructureAware: Processing Page 18/28...
+2026-02-13 12:02:07,677 INFO StructureAware: [Page 18] Selectable text detected. Length: 3317. Blocks: 17
+2026-02-13 12:02:07,677 INFO StructureAware: Structure analysis: 1 headings, 5 lists, 7 paragraphs
+2026-02-13 12:02:07,677 INFO StructureAware: Page 18 produced 4 chunks
+2026-02-13 12:02:07,678 INFO StructureAware: Processing Page 19/28...
+2026-02-13 12:02:07,685 INFO StructureAware: [Page 19] Selectable text detected. Length: 2707. Blocks: 33
+2026-02-13 12:02:07,685 INFO StructureAware: Structure analysis: 0 headings, 2 lists, 9 paragraphs
+2026-02-13 12:02:07,685 INFO StructureAware: Page 19 produced 4 chunks
+2026-02-13 12:02:07,685 INFO StructureAware: Processing Page 20/28...
+2026-02-13 12:02:07,692 INFO StructureAware: [Page 20] Selectable text detected. Length: 3164. Blocks: 19
+2026-02-13 12:02:07,692 INFO StructureAware: Structure analysis: 0 headings, 1 lists, 3 paragraphs
+2026-02-13 12:02:07,692 INFO StructureAware: Page 20 produced 3 chunks
+2026-02-13 12:02:07,692 INFO StructureAware: Processing Page 21/28...
+2026-02-13 12:02:07,696 INFO StructureAware: [Page 21] Selectable text detected. Length: 3446. Blocks: 11
+2026-02-13 12:02:07,697 INFO StructureAware: Structure analysis: 0 headings, 5 lists, 9 paragraphs
+2026-02-13 12:02:07,697 INFO StructureAware: Page 21 produced 4 chunks
+2026-02-13 12:02:07,697 INFO StructureAware: Processing Page 22/28...
+2026-02-13 12:02:07,707 INFO StructureAware: [Page 22] Selectable text detected. Length: 2281. Blocks: 78
+2026-02-13 12:02:07,707 INFO StructureAware: Structure analysis: 0 headings, 4 lists, 7 paragraphs
+2026-02-13 12:02:07,707 INFO StructureAware: Page 22 produced 3 chunks
+2026-02-13 12:02:07,707 INFO StructureAware: Processing Page 23/28...
+2026-02-13 12:02:07,718 INFO StructureAware: [Page 23] Selectable text detected. Length: 2193. Blocks: 27
+2026-02-13 12:02:07,718 INFO StructureAware: Structure analysis: 0 headings, 3 lists, 6 paragraphs
+2026-02-13 12:02:07,718 INFO StructureAware: Page 23 produced 2 chunks
+2026-02-13 12:02:07,718 INFO StructureAware: Processing Page 24/28...
+2026-02-13 12:02:07,727 INFO StructureAware: [Page 24] Selectable text detected. Length: 2535. Blocks: 23
+2026-02-13 12:02:07,727 INFO StructureAware: Structure analysis: 0 headings, 1 lists, 3 paragraphs
+2026-02-13 12:02:07,727 INFO StructureAware: Page 24 produced 2 chunks
+2026-02-13 12:02:07,727 INFO StructureAware: Processing Page 25/28...
+2026-02-13 12:02:07,731 INFO StructureAware: [Page 25] Selectable text detected. Length: 3430. Blocks: 16
+2026-02-13 12:02:07,731 INFO StructureAware: Structure analysis: 0 headings, 4 lists, 6 paragraphs
+2026-02-13 12:02:07,732 INFO StructureAware: Page 25 produced 2 chunks
+2026-02-13 12:02:07,732 INFO StructureAware: Processing Page 26/28...
+2026-02-13 12:02:07,735 INFO StructureAware: [Page 26] Selectable text detected. Length: 2084. Blocks: 40
+2026-02-13 12:02:07,735 INFO StructureAware: Structure analysis: 0 headings, 0 lists, 33 paragraphs
+2026-02-13 12:02:07,735 INFO StructureAware: Page 26 produced 3 chunks
+2026-02-13 12:02:07,735 INFO StructureAware: Processing Page 27/28...
+2026-02-13 12:02:07,739 INFO StructureAware: [Page 27] Selectable text detected. Length: 1896. Blocks: 40
+2026-02-13 12:02:07,739 INFO StructureAware: Structure analysis: 1 headings, 5 lists, 39 paragraphs
+2026-02-13 12:02:07,740 INFO StructureAware: Page 27 produced 2 chunks
+2026-02-13 12:02:07,740 INFO StructureAware: Processing Page 28/28...
+2026-02-13 12:02:07,743 INFO StructureAware: [Page 28] Selectable text detected. Length: 1833. Blocks: 25
+2026-02-13 12:02:07,743 INFO StructureAware: Structure analysis: 0 headings, 7 lists, 22 paragraphs
+2026-02-13 12:02:07,744 INFO StructureAware: Page 28 produced 2 chunks
+2026-02-13 12:02:07,747 INFO StructureAware: ==== FINISHED PDF: Produced 64 total chunks ====
+2026-02-13 12:02:07,749 INFO StructureAware: Starting file: m_113.pdf ON cuda
+2026-02-13 12:02:07,749 INFO StructureAware: ==== STARTING PDF LOAD: data\m_113.pdf ====
+2026-02-13 12:02:07,750 INFO StructureAware: PDF holds 33 pages
+2026-02-13 12:02:07,750 INFO StructureAware: Processing Page 1/33...
+2026-02-13 12:02:07,758 INFO StructureAware: [Page 1] Selectable text detected. Length: 1253. Blocks: 11
+2026-02-13 12:02:07,758 INFO StructureAware: Structure analysis: 2 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,758 INFO StructureAware: Page 1 produced 2 chunks
+2026-02-13 12:02:07,758 INFO StructureAware: Processing Page 2/33...
+2026-02-13 12:02:07,763 INFO StructureAware: [Page 2] Selectable text detected. Length: 1453. Blocks: 8
+2026-02-13 12:02:07,763 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,763 INFO StructureAware: Page 2 produced 2 chunks
+2026-02-13 12:02:07,763 INFO StructureAware: Processing Page 3/33...
+2026-02-13 12:02:07,768 INFO StructureAware: [Page 3] Selectable text detected. Length: 1128. Blocks: 17
+2026-02-13 12:02:07,768 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,768 INFO StructureAware: Page 3 produced 2 chunks
+2026-02-13 12:02:07,768 INFO StructureAware: Processing Page 4/33...
+2026-02-13 12:02:07,771 INFO StructureAware: [Page 4] Selectable text detected. Length: 1488. Blocks: 28
+2026-02-13 12:02:07,771 INFO StructureAware: Structure analysis: 5 headings, 1 lists, 6 paragraphs
+2026-02-13 12:02:07,772 INFO StructureAware: Page 4 produced 3 chunks
+2026-02-13 12:02:07,772 INFO StructureAware: Processing Page 5/33...
+2026-02-13 12:02:07,774 INFO StructureAware: [Page 5] Selectable text detected. Length: 1291. Blocks: 32
+2026-02-13 12:02:07,774 INFO StructureAware: Structure analysis: 1 headings, 4 lists, 5 paragraphs
+2026-02-13 12:02:07,774 INFO StructureAware: Page 5 produced 2 chunks
+2026-02-13 12:02:07,775 INFO StructureAware: Processing Page 6/33...
+2026-02-13 12:02:07,777 INFO StructureAware: [Page 6] Selectable text detected. Length: 1159. Blocks: 32
+2026-02-13 12:02:07,777 INFO StructureAware: Structure analysis: 2 headings, 2 lists, 5 paragraphs
+2026-02-13 12:02:07,777 INFO StructureAware: Page 6 produced 2 chunks
+2026-02-13 12:02:07,778 INFO StructureAware: Processing Page 7/33...
+2026-02-13 12:02:07,782 INFO StructureAware: [Page 7] Selectable text detected. Length: 1575. Blocks: 13
+2026-02-13 12:02:07,782 INFO StructureAware: Structure analysis: 1 headings, 1 lists, 2 paragraphs
+2026-02-13 12:02:07,782 INFO StructureAware: Page 7 produced 3 chunks
+2026-02-13 12:02:07,782 INFO StructureAware: Processing Page 8/33...
+2026-02-13 12:02:07,785 INFO StructureAware: [Page 8] Selectable text detected. Length: 1365. Blocks: 36
+2026-02-13 12:02:07,785 INFO StructureAware: Structure analysis: 1 headings, 8 lists, 10 paragraphs
+2026-02-13 12:02:07,785 INFO StructureAware: Page 8 produced 2 chunks
+2026-02-13 12:02:07,786 INFO StructureAware: Processing Page 9/33...
+2026-02-13 12:02:07,789 INFO StructureAware: [Page 9] Selectable text detected. Length: 1023. Blocks: 27
+2026-02-13 12:02:07,789 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,789 INFO StructureAware: Page 9 produced 2 chunks
+2026-02-13 12:02:07,789 INFO StructureAware: Processing Page 10/33...
+2026-02-13 12:02:07,792 INFO StructureAware: [Page 10] Selectable text detected. Length: 1217. Blocks: 28
+2026-02-13 12:02:07,792 INFO StructureAware: Structure analysis: 5 headings, 5 lists, 8 paragraphs
+2026-02-13 12:02:07,792 INFO StructureAware: Page 10 produced 2 chunks
+2026-02-13 12:02:07,793 INFO StructureAware: Processing Page 11/33...
+2026-02-13 12:02:07,795 INFO StructureAware: [Page 11] Selectable text detected. Length: 1798. Blocks: 31
+2026-02-13 12:02:07,795 INFO StructureAware: Structure analysis: 1 headings, 7 lists, 8 paragraphs
+2026-02-13 12:02:07,795 INFO StructureAware: Page 11 produced 2 chunks
+2026-02-13 12:02:07,795 INFO StructureAware: Processing Page 12/33...
+2026-02-13 12:02:07,802 INFO StructureAware: [Page 12] Selectable text detected. Length: 605. Blocks: 13
+2026-02-13 12:02:07,802 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 4 paragraphs
+2026-02-13 12:02:07,802 INFO StructureAware: Page 12 produced 1 chunks
+2026-02-13 12:02:07,802 INFO StructureAware: Processing Page 13/33...
+2026-02-13 12:02:07,807 INFO StructureAware: [Page 13] Selectable text detected. Length: 806. Blocks: 19
+2026-02-13 12:02:07,807 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,807 INFO StructureAware: Page 13 produced 1 chunks
+2026-02-13 12:02:07,807 INFO StructureAware: Processing Page 14/33...
+2026-02-13 12:02:07,809 INFO StructureAware: [Page 14] Selectable text detected. Length: 769. Blocks: 41
+2026-02-13 12:02:07,810 INFO StructureAware: Structure analysis: 1 headings, 7 lists, 10 paragraphs
+2026-02-13 12:02:07,810 INFO StructureAware: Page 14 produced 1 chunks
+2026-02-13 12:02:07,810 INFO StructureAware: Processing Page 15/33...
+2026-02-13 12:02:07,812 INFO StructureAware: [Page 15] Selectable text detected. Length: 1107. Blocks: 27
+2026-02-13 12:02:07,812 INFO StructureAware: Structure analysis: 2 headings, 5 lists, 7 paragraphs
+2026-02-13 12:02:07,812 INFO StructureAware: Page 15 produced 2 chunks
+2026-02-13 12:02:07,813 INFO StructureAware: Processing Page 16/33...
+2026-02-13 12:02:07,818 INFO StructureAware: [Page 16] Selectable text detected. Length: 871. Blocks: 13
+2026-02-13 12:02:07,818 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,818 INFO StructureAware: Page 16 produced 1 chunks
+2026-02-13 12:02:07,818 INFO StructureAware: Processing Page 17/33...
+2026-02-13 12:02:07,821 INFO StructureAware: [Page 17] Selectable text detected. Length: 1176. Blocks: 26
+2026-02-13 12:02:07,821 INFO StructureAware: Structure analysis: 3 headings, 2 lists, 5 paragraphs
+2026-02-13 12:02:07,821 INFO StructureAware: Page 17 produced 2 chunks
+2026-02-13 12:02:07,821 INFO StructureAware: Processing Page 18/33...
+2026-02-13 12:02:07,824 INFO StructureAware: [Page 18] Selectable text detected. Length: 1124. Blocks: 30
+2026-02-13 12:02:07,825 INFO StructureAware: Structure analysis: 1 headings, 6 lists, 8 paragraphs
+2026-02-13 12:02:07,825 INFO StructureAware: Page 18 produced 2 chunks
+2026-02-13 12:02:07,825 INFO StructureAware: Processing Page 19/33...
+2026-02-13 12:02:07,827 INFO StructureAware: [Page 19] Selectable text detected. Length: 1247. Blocks: 26
+2026-02-13 12:02:07,827 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,828 INFO StructureAware: Page 19 produced 2 chunks
+2026-02-13 12:02:07,828 INFO StructureAware: Processing Page 20/33...
+2026-02-13 12:02:07,830 INFO StructureAware: [Page 20] Selectable text detected. Length: 996. Blocks: 31
+2026-02-13 12:02:07,831 INFO StructureAware: Structure analysis: 1 headings, 5 lists, 7 paragraphs
+2026-02-13 12:02:07,831 INFO StructureAware: Page 20 produced 1 chunks
+2026-02-13 12:02:07,831 INFO StructureAware: Processing Page 21/33...
+2026-02-13 12:02:07,834 INFO StructureAware: [Page 21] Selectable text detected. Length: 1193. Blocks: 15
+2026-02-13 12:02:07,834 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,834 INFO StructureAware: Page 21 produced 3 chunks
+2026-02-13 12:02:07,834 INFO StructureAware: Processing Page 22/33...
+2026-02-13 12:02:07,836 INFO StructureAware: [Page 22] Selectable text detected. Length: 1061. Blocks: 24
+2026-02-13 12:02:07,837 INFO StructureAware: Structure analysis: 3 headings, 5 lists, 9 paragraphs
+2026-02-13 12:02:07,837 INFO StructureAware: Page 22 produced 2 chunks
+2026-02-13 12:02:07,837 INFO StructureAware: Processing Page 23/33...
+2026-02-13 12:02:07,839 INFO StructureAware: [Page 23] Selectable text detected. Length: 1003. Blocks: 31
+2026-02-13 12:02:07,840 INFO StructureAware: Structure analysis: 2 headings, 1 lists, 3 paragraphs
+2026-02-13 12:02:07,840 INFO StructureAware: Page 23 produced 1 chunks
+2026-02-13 12:02:07,840 INFO StructureAware: Processing Page 24/33...
+2026-02-13 12:02:07,842 INFO StructureAware: [Page 24] Selectable text detected. Length: 848. Blocks: 31
+2026-02-13 12:02:07,843 INFO StructureAware: Structure analysis: 5 headings, 2 lists, 10 paragraphs
+2026-02-13 12:02:07,843 INFO StructureAware: Page 24 produced 1 chunks
+2026-02-13 12:02:07,843 INFO StructureAware: Processing Page 25/33...
+2026-02-13 12:02:07,847 INFO StructureAware: [Page 25] Selectable text detected. Length: 1343. Blocks: 70
+2026-02-13 12:02:07,847 INFO StructureAware: Structure analysis: 2 headings, 1 lists, 2 paragraphs
+2026-02-13 12:02:07,847 INFO StructureAware: Page 25 produced 2 chunks
+2026-02-13 12:02:07,847 INFO StructureAware: Processing Page 26/33...
+2026-02-13 12:02:07,850 INFO StructureAware: [Page 26] Selectable text detected. Length: 1005. Blocks: 49
+2026-02-13 12:02:07,850 INFO StructureAware: Structure analysis: 1 headings, 3 lists, 5 paragraphs
+2026-02-13 12:02:07,850 INFO StructureAware: Page 26 produced 2 chunks
+2026-02-13 12:02:07,850 INFO StructureAware: Processing Page 27/33...
+2026-02-13 12:02:07,852 INFO StructureAware: [Page 27] Selectable text detected. Length: 784. Blocks: 51
+2026-02-13 12:02:07,853 INFO StructureAware: Structure analysis: 3 headings, 3 lists, 5 paragraphs
+2026-02-13 12:02:07,853 INFO StructureAware: Page 27 produced 1 chunks
+2026-02-13 12:02:07,854 INFO StructureAware: Processing Page 28/33...
+2026-02-13 12:02:07,856 INFO StructureAware: [Page 28] Selectable text detected. Length: 656. Blocks: 57
+2026-02-13 12:02:07,856 INFO StructureAware: Structure analysis: 1 headings, 12 lists, 14 paragraphs
+2026-02-13 12:02:07,856 INFO StructureAware: Page 28 produced 1 chunks
+2026-02-13 12:02:07,856 INFO StructureAware: Processing Page 29/33...
+2026-02-13 12:02:07,859 INFO StructureAware: [Page 29] Selectable text detected. Length: 855. Blocks: 41
+2026-02-13 12:02:07,859 INFO StructureAware: Structure analysis: 3 headings, 1 lists, 4 paragraphs
+2026-02-13 12:02:07,859 INFO StructureAware: Page 29 produced 1 chunks
+2026-02-13 12:02:07,859 INFO StructureAware: Processing Page 30/33...
+2026-02-13 12:02:07,863 INFO StructureAware: [Page 30] Selectable text detected. Length: 935. Blocks: 33
+2026-02-13 12:02:07,863 INFO StructureAware: Structure analysis: 1 headings, 7 lists, 9 paragraphs
+2026-02-13 12:02:07,864 INFO StructureAware: Page 30 produced 1 chunks
+2026-02-13 12:02:07,864 INFO StructureAware: Processing Page 31/33...
+2026-02-13 12:02:07,867 INFO StructureAware: [Page 31] Selectable text detected. Length: 892. Blocks: 32
+2026-02-13 12:02:07,867 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 3 paragraphs
+2026-02-13 12:02:07,867 INFO StructureAware: Page 31 produced 1 chunks
+2026-02-13 12:02:07,867 INFO StructureAware: Processing Page 32/33...
+2026-02-13 12:02:07,869 INFO StructureAware: [Page 32] Selectable text detected. Length: 1471. Blocks: 16
+2026-02-13 12:02:07,870 INFO StructureAware: Structure analysis: 1 headings, 2 lists, 4 paragraphs
+2026-02-13 12:02:07,870 INFO StructureAware: Page 32 produced 2 chunks
+2026-02-13 12:02:07,870 INFO StructureAware: Processing Page 33/33...
+2026-02-13 12:02:07,872 INFO StructureAware: [Page 33] Selectable text detected. Length: 739. Blocks: 8
+2026-02-13 12:02:07,872 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,872 INFO StructureAware: Page 33 produced 1 chunks
+2026-02-13 12:02:07,873 INFO StructureAware: ==== FINISHED PDF: Produced 56 total chunks ====
+2026-02-13 12:02:07,875 INFO StructureAware: Starting file: phy_chpq.pdf ON cuda
+2026-02-13 12:02:07,875 INFO StructureAware: ==== STARTING PDF LOAD: data\phy_chpq.pdf ====
+2026-02-13 12:02:07,876 INFO StructureAware: PDF holds 13 pages
+2026-02-13 12:02:07,876 INFO StructureAware: Processing Page 1/13...
+2026-02-13 12:02:07,881 INFO StructureAware: [Page 1] Selectable text detected. Length: 2300. Blocks: 7
+2026-02-13 12:02:07,881 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,881 INFO StructureAware: Page 1 produced 2 chunks
+2026-02-13 12:02:07,882 INFO StructureAware: Processing Page 2/13...
+2026-02-13 12:02:07,898 INFO StructureAware: [Page 2] Selectable text detected. Length: 3372. Blocks: 11
+2026-02-13 12:02:07,898 INFO StructureAware: Structure analysis: 4 headings, 0 lists, 3 paragraphs
+2026-02-13 12:02:07,898 INFO StructureAware: Page 2 produced 4 chunks
+2026-02-13 12:02:07,898 INFO StructureAware: Processing Page 3/13...
+2026-02-13 12:02:07,906 INFO StructureAware: [Page 3] Selectable text detected. Length: 3537. Blocks: 12
+2026-02-13 12:02:07,906 INFO StructureAware: Structure analysis: 5 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,907 INFO StructureAware: Page 3 produced 3 chunks
+2026-02-13 12:02:07,907 INFO StructureAware: Processing Page 4/13...
+2026-02-13 12:02:07,916 INFO StructureAware: [Page 4] Selectable text detected. Length: 1821. Blocks: 14
+2026-02-13 12:02:07,917 INFO StructureAware: Structure analysis: 4 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,917 INFO StructureAware: Page 4 produced 3 chunks
+2026-02-13 12:02:07,917 INFO StructureAware: Processing Page 5/13...
+2026-02-13 12:02:07,922 INFO StructureAware: [Page 5] Selectable text detected. Length: 2991. Blocks: 31
+2026-02-13 12:02:07,923 INFO StructureAware: Structure analysis: 9 headings, 0 lists, 6 paragraphs
+2026-02-13 12:02:07,923 INFO StructureAware: Page 5 produced 5 chunks
+2026-02-13 12:02:07,923 INFO StructureAware: Processing Page 6/13...
+2026-02-13 12:02:07,927 INFO StructureAware: [Page 6] Selectable text detected. Length: 2506. Blocks: 17
+2026-02-13 12:02:07,927 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,928 INFO StructureAware: Page 6 produced 2 chunks
+2026-02-13 12:02:07,928 INFO StructureAware: Processing Page 7/13...
+2026-02-13 12:02:07,932 INFO StructureAware: [Page 7] Selectable text detected. Length: 2370. Blocks: 26
+2026-02-13 12:02:07,933 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 3 paragraphs
+2026-02-13 12:02:07,933 INFO StructureAware: Page 7 produced 3 chunks
+2026-02-13 12:02:07,933 INFO StructureAware: Processing Page 8/13...
+2026-02-13 12:02:07,939 INFO StructureAware: [Page 8] Selectable text detected. Length: 3760. Blocks: 29
+2026-02-13 12:02:07,940 INFO StructureAware: Structure analysis: 12 headings, 3 lists, 11 paragraphs
+2026-02-13 12:02:07,940 INFO StructureAware: Page 8 produced 6 chunks
+2026-02-13 12:02:07,940 INFO StructureAware: Processing Page 9/13...
+2026-02-13 12:02:07,946 INFO StructureAware: [Page 9] Selectable text detected. Length: 3346. Blocks: 9
+2026-02-13 12:02:07,946 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,946 INFO StructureAware: Page 9 produced 2 chunks
+2026-02-13 12:02:07,947 INFO StructureAware: Processing Page 10/13...
+2026-02-13 12:02:07,951 INFO StructureAware: [Page 10] Selectable text detected. Length: 3320. Blocks: 7
+2026-02-13 12:02:07,951 INFO StructureAware: Structure analysis: 4 headings, 0 lists, 4 paragraphs
+2026-02-13 12:02:07,951 INFO StructureAware: Page 10 produced 3 chunks
+2026-02-13 12:02:07,951 INFO StructureAware: Processing Page 11/13...
+2026-02-13 12:02:07,956 INFO StructureAware: [Page 11] Selectable text detected. Length: 2275. Blocks: 15
+2026-02-13 12:02:07,956 INFO StructureAware: Structure analysis: 3 headings, 0 lists, 3 paragraphs
+2026-02-13 12:02:07,956 INFO StructureAware: Page 11 produced 3 chunks
+2026-02-13 12:02:07,956 INFO StructureAware: Processing Page 12/13...
+2026-02-13 12:02:07,962 INFO StructureAware: [Page 12] Selectable text detected. Length: 2202. Blocks: 7
+2026-02-13 12:02:07,962 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 2 paragraphs
+2026-02-13 12:02:07,962 INFO StructureAware: Page 12 produced 2 chunks
+2026-02-13 12:02:07,962 INFO StructureAware: Processing Page 13/13...
+2026-02-13 12:02:07,963 INFO StructureAware: [Page 13] Selectable text detected. Length: 862. Blocks: 3
+2026-02-13 12:02:07,964 INFO StructureAware: Structure analysis: 1 headings, 0 lists, 1 paragraphs
+2026-02-13 12:02:07,964 INFO StructureAware: Page 13 produced 1 chunks
+2026-02-13 12:02:07,965 INFO StructureAware: ==== FINISHED PDF: Produced 39 total chunks ====
+2026-02-13 12:02:08,003 INFO StructureAware: Final summary for cuda: 159 chunks in 0.49s

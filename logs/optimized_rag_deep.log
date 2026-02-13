@@ -1,0 +1,52 @@
+2026-02-13 12:20:13,321 INFO OptimizedRAG: 
+############################################################
+### STARTING OPTIMIZED RAG: CPU ###
+############################################################
+2026-02-13 12:20:14,707 INFO OptimizedRAG: Processing c_111.pdf ON cpu
+2026-02-13 12:20:14,707 INFO OptimizedRAG: ==== OPTIMIZED PARTITIONING: data\c_111.pdf ====
+2026-02-13 12:22:20,911 INFO OptimizedRAG: Hi-Res partitioning finished in 126.20s. Elements found: 2061
+2026-02-13 12:22:20,911 INFO OptimizedRAG: Phase 2: Semantic grouping + LangChain recursive split
+2026-02-13 12:22:20,933 INFO OptimizedRAG: Created 66 base semantic groups.
+2026-02-13 12:22:20,944 INFO OptimizedRAG: After cleaning and filtering short groups (<300), 64 groups remain.
+2026-02-13 12:22:20,948 INFO OptimizedRAG: Final retrieval-optimized chunking produced 257 chunks in 0.04s
+2026-02-13 12:22:20,950 INFO OptimizedRAG: Processing m_113.pdf ON cpu
+2026-02-13 12:22:20,953 INFO OptimizedRAG: ==== OPTIMIZED PARTITIONING: data\m_113.pdf ====
+2026-02-13 12:23:31,371 INFO OptimizedRAG: Hi-Res partitioning finished in 70.42s. Elements found: 1667
+2026-02-13 12:23:31,371 INFO OptimizedRAG: Phase 2: Semantic grouping + LangChain recursive split
+2026-02-13 12:23:31,386 INFO OptimizedRAG: Created 24 base semantic groups.
+2026-02-13 12:23:31,392 INFO OptimizedRAG: After cleaning and filtering short groups (<300), 24 groups remain.
+2026-02-13 12:23:31,394 INFO OptimizedRAG: Final retrieval-optimized chunking produced 119 chunks in 0.02s
+2026-02-13 12:23:31,396 INFO OptimizedRAG: Processing phy_chpq.pdf ON cpu
+2026-02-13 12:23:31,399 INFO OptimizedRAG: ==== OPTIMIZED PARTITIONING: data\phy_chpq.pdf ====
+2026-02-13 12:24:21,793 INFO OptimizedRAG: Hi-Res partitioning finished in 50.39s. Elements found: 854
+2026-02-13 12:24:21,793 INFO OptimizedRAG: Phase 2: Semantic grouping + LangChain recursive split
+2026-02-13 12:24:21,800 INFO OptimizedRAG: Created 22 base semantic groups.
+2026-02-13 12:24:21,805 INFO OptimizedRAG: After cleaning and filtering short groups (<300), 22 groups remain.
+2026-02-13 12:24:21,806 INFO OptimizedRAG: Final retrieval-optimized chunking produced 108 chunks in 0.01s
+2026-02-13 12:24:21,859 INFO OptimizedRAG: Finished Optimized RAG on cpu: 484 chunks in 247.10s
+2026-02-13 12:24:21,873 INFO OptimizedRAG: 
+############################################################
+### STARTING OPTIMIZED RAG: CUDA ###
+############################################################
+2026-02-13 12:24:21,951 INFO OptimizedRAG: Processing c_111.pdf ON cuda
+2026-02-13 12:24:21,953 INFO OptimizedRAG: ==== OPTIMIZED PARTITIONING: data\c_111.pdf ====
+2026-02-13 12:26:20,057 INFO OptimizedRAG: Hi-Res partitioning finished in 118.10s. Elements found: 2061
+2026-02-13 12:26:20,057 INFO OptimizedRAG: Phase 2: Semantic grouping + LangChain recursive split
+2026-02-13 12:26:20,073 INFO OptimizedRAG: Created 66 base semantic groups.
+2026-02-13 12:26:20,084 INFO OptimizedRAG: After cleaning and filtering short groups (<300), 64 groups remain.
+2026-02-13 12:26:20,088 INFO OptimizedRAG: Final retrieval-optimized chunking produced 257 chunks in 0.03s
+2026-02-13 12:26:20,089 INFO OptimizedRAG: Processing m_113.pdf ON cuda
+2026-02-13 12:26:20,092 INFO OptimizedRAG: ==== OPTIMIZED PARTITIONING: data\m_113.pdf ====
+2026-02-13 12:27:29,500 INFO OptimizedRAG: Hi-Res partitioning finished in 69.41s. Elements found: 1667
+2026-02-13 12:27:29,500 INFO OptimizedRAG: Phase 2: Semantic grouping + LangChain recursive split
+2026-02-13 12:27:29,515 INFO OptimizedRAG: Created 24 base semantic groups.
+2026-02-13 12:27:29,520 INFO OptimizedRAG: After cleaning and filtering short groups (<300), 24 groups remain.
+2026-02-13 12:27:29,522 INFO OptimizedRAG: Final retrieval-optimized chunking produced 119 chunks in 0.02s
+2026-02-13 12:27:29,524 INFO OptimizedRAG: Processing phy_chpq.pdf ON cuda
+2026-02-13 12:27:29,526 INFO OptimizedRAG: ==== OPTIMIZED PARTITIONING: data\phy_chpq.pdf ====
+2026-02-13 12:28:19,662 INFO OptimizedRAG: Hi-Res partitioning finished in 50.14s. Elements found: 854
+2026-02-13 12:28:19,662 INFO OptimizedRAG: Phase 2: Semantic grouping + LangChain recursive split
+2026-02-13 12:28:19,670 INFO OptimizedRAG: Created 22 base semantic groups.
+2026-02-13 12:28:19,674 INFO OptimizedRAG: After cleaning and filtering short groups (<300), 22 groups remain.
+2026-02-13 12:28:19,675 INFO OptimizedRAG: Final retrieval-optimized chunking produced 108 chunks in 0.01s
+2026-02-13 12:28:19,724 INFO OptimizedRAG: Finished Optimized RAG on cuda: 484 chunks in 237.73s

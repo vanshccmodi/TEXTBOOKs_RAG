@@ -1,0 +1,54 @@
+2026-02-13 14:05:57,626 INFO ConsensusBenchmark: 
+================================================================================
+FINAL RANKING BENCHMARK: 10 MODELS x COSINE SIMILARITY
+================================================================================
+2026-02-13 14:05:58,497 INFO ConsensusBenchmark: Loaded 159 chunks from Structure Aware strategy.
+2026-02-13 14:05:58,497 INFO ConsensusBenchmark: 
+[BENCHMARKING]: gte-large
+2026-02-13 14:06:09,696 INFO ConsensusBenchmark:    -> Avg Cosine: 0.8368 | Avg Time: 0.035s
+2026-02-13 14:06:09,696 INFO ConsensusBenchmark: 
+[BENCHMARKING]: gte-small
+2026-02-13 14:06:14,912 INFO ConsensusBenchmark:    -> Avg Cosine: 0.8433 | Avg Time: 0.017s
+2026-02-13 14:06:14,912 INFO ConsensusBenchmark: 
+[BENCHMARKING]: gte-base
+2026-02-13 14:06:21,038 INFO ConsensusBenchmark:    -> Avg Cosine: 0.8376 | Avg Time: 0.019s
+2026-02-13 14:06:21,040 INFO ConsensusBenchmark: 
+[BENCHMARKING]: e5-small-v2
+2026-02-13 14:06:27,788 INFO ConsensusBenchmark:    -> Avg Cosine: 0.8359 | Avg Time: 0.019s
+2026-02-13 14:06:27,788 INFO ConsensusBenchmark: 
+[BENCHMARKING]: e5-base-v2
+2026-02-13 14:06:37,140 INFO ConsensusBenchmark:    -> Avg Cosine: 0.8167 | Avg Time: 0.033s
+2026-02-13 14:06:37,141 INFO ConsensusBenchmark: 
+[BENCHMARKING]: e5-large-v2
+2026-02-13 14:06:51,666 INFO ConsensusBenchmark:    -> Avg Cosine: 0.8081 | Avg Time: 0.069s
+2026-02-13 14:06:51,666 INFO ConsensusBenchmark: 
+[BENCHMARKING]: nomic-embed-v1.5
+2026-02-13 14:07:14,450 INFO ConsensusBenchmark:    -> Avg Cosine: 0.6306 | Avg Time: 0.033s
+2026-02-13 14:07:14,450 INFO ConsensusBenchmark: 
+[BENCHMARKING]: bge-small-en-v1.5
+2026-02-13 14:07:22,873 INFO ConsensusBenchmark:    -> Avg Cosine: 0.7023 | Avg Time: 0.014s
+2026-02-13 14:07:22,873 INFO ConsensusBenchmark: 
+[BENCHMARKING]: bge-base-en-v1.5
+2026-02-13 14:07:32,174 INFO ConsensusBenchmark:    -> Avg Cosine: 0.6710 | Avg Time: 0.021s
+2026-02-13 14:07:32,174 INFO ConsensusBenchmark: 
+[BENCHMARKING]: bge-large-en-v1.5
+2026-02-13 14:07:46,062 INFO ConsensusBenchmark:    -> Avg Cosine: 0.6572 | Avg Time: 0.060s
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 
+================================================================================
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: FINAL LEADERBOARD (By Avg Max Cosine Similarity)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: ================================================================================
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: Rank  Model                     Avg Score  Latency   
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: -------------------------------------------------------
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 1     gte-small                 0.8433     (0.017s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 2     gte-base                  0.8376     (0.019s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 3     gte-large                 0.8368     (0.035s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 4     e5-small-v2               0.8359     (0.019s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 5     e5-base-v2                0.8167     (0.033s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 6     e5-large-v2               0.8081     (0.069s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 7     bge-small-en-v1.5         0.7023     (0.014s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 8     bge-base-en-v1.5          0.6710     (0.021s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 9     bge-large-en-v1.5         0.6572     (0.060s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 10    nomic-embed-v1.5          0.6306     (0.033s)
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: -------------------------------------------------------
+2026-02-13 14:07:46,063 INFO ConsensusBenchmark: 
+ Benchmark Complete.

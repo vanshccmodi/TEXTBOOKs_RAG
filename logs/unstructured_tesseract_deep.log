@@ -1,0 +1,40 @@
+2026-02-13 12:11:27,389 INFO UnstructuredTesseract: 
+############################################################
+### STARTING UNSTRUCTURED TESSERACT: CPU ###
+############################################################
+2026-02-13 12:11:28,286 INFO UnstructuredTesseract: Starting processing file: c_111.pdf ON cpu
+2026-02-13 12:11:28,287 INFO UnstructuredTesseract: ==== PARTITIONING PDF (TESSERACT FORCE): data\c_111.pdf ====
+2026-02-13 12:13:40,155 INFO UnstructuredTesseract: Partitioning (forced OCR) complete in 131.87s. Found 2061 elements.
+2026-02-13 12:13:40,156 INFO UnstructuredTesseract: Applying semantic chunking. Max chars: 1000
+2026-02-13 12:13:40,182 INFO UnstructuredTesseract: Produced 276 semantic chunks in 0.03s
+2026-02-13 12:13:40,184 INFO UnstructuredTesseract: Starting processing file: m_113.pdf ON cpu
+2026-02-13 12:13:40,184 INFO UnstructuredTesseract: ==== PARTITIONING PDF (TESSERACT FORCE): data\m_113.pdf ====
+2026-02-13 12:14:49,721 INFO UnstructuredTesseract: Partitioning (forced OCR) complete in 69.54s. Found 1667 elements.
+2026-02-13 12:14:49,721 INFO UnstructuredTesseract: Applying semantic chunking. Max chars: 1000
+2026-02-13 12:14:49,740 INFO UnstructuredTesseract: Produced 151 semantic chunks in 0.02s
+2026-02-13 12:14:49,742 INFO UnstructuredTesseract: Starting processing file: phy_chpq.pdf ON cpu
+2026-02-13 12:14:49,742 INFO UnstructuredTesseract: ==== PARTITIONING PDF (TESSERACT FORCE): data\phy_chpq.pdf ====
+2026-02-13 12:15:39,832 INFO UnstructuredTesseract: Partitioning (forced OCR) complete in 50.09s. Found 854 elements.
+2026-02-13 12:15:39,833 INFO UnstructuredTesseract: Applying semantic chunking. Max chars: 1000
+2026-02-13 12:15:39,842 INFO UnstructuredTesseract: Produced 120 semantic chunks in 0.01s
+2026-02-13 12:15:39,896 INFO UnstructuredTesseract: Final logging for cpu: 547 chunks in 251.56s
+2026-02-13 12:15:39,908 INFO UnstructuredTesseract: 
+############################################################
+### STARTING UNSTRUCTURED TESSERACT: CUDA ###
+############################################################
+2026-02-13 12:15:39,973 INFO UnstructuredTesseract: Starting processing file: c_111.pdf ON cuda
+2026-02-13 12:15:39,973 INFO UnstructuredTesseract: ==== PARTITIONING PDF (TESSERACT FORCE): data\c_111.pdf ====
+2026-02-13 12:17:49,608 INFO UnstructuredTesseract: Partitioning (forced OCR) complete in 129.63s. Found 2061 elements.
+2026-02-13 12:17:49,608 INFO UnstructuredTesseract: Applying semantic chunking. Max chars: 1000
+2026-02-13 12:17:49,647 INFO UnstructuredTesseract: Produced 276 semantic chunks in 0.04s
+2026-02-13 12:17:49,652 INFO UnstructuredTesseract: Starting processing file: m_113.pdf ON cuda
+2026-02-13 12:17:49,653 INFO UnstructuredTesseract: ==== PARTITIONING PDF (TESSERACT FORCE): data\m_113.pdf ====
+2026-02-13 12:19:10,833 INFO UnstructuredTesseract: Partitioning (forced OCR) complete in 81.18s. Found 1667 elements.
+2026-02-13 12:19:10,833 INFO UnstructuredTesseract: Applying semantic chunking. Max chars: 1000
+2026-02-13 12:19:10,852 INFO UnstructuredTesseract: Produced 151 semantic chunks in 0.02s
+2026-02-13 12:19:10,857 INFO UnstructuredTesseract: Starting processing file: phy_chpq.pdf ON cuda
+2026-02-13 12:19:10,858 INFO UnstructuredTesseract: ==== PARTITIONING PDF (TESSERACT FORCE): data\phy_chpq.pdf ====
+2026-02-13 12:20:01,499 INFO UnstructuredTesseract: Partitioning (forced OCR) complete in 50.64s. Found 854 elements.
+2026-02-13 12:20:01,499 INFO UnstructuredTesseract: Applying semantic chunking. Max chars: 1000
+2026-02-13 12:20:01,510 INFO UnstructuredTesseract: Produced 120 semantic chunks in 0.01s
+2026-02-13 12:20:01,555 INFO UnstructuredTesseract: Final logging for cuda: 547 chunks in 261.54s

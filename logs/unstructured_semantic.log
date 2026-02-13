@@ -1,0 +1,30 @@
+2026-02-13 10:59:20,377 INFO UnstructuredSemantic: Processing c_111.pdf on cpu
+2026-02-13 10:59:20,377 INFO UnstructuredSemantic: Partitioning PDF: data\c_111.pdf
+2026-02-13 11:02:52,878 INFO UnstructuredSemantic: Applying semantic chunking to 2062 elements
+2026-02-13 11:02:52,908 INFO UnstructuredSemantic: Processing m_113.pdf on cpu
+2026-02-13 11:02:52,912 INFO UnstructuredSemantic: Partitioning PDF: data\m_113.pdf
+2026-02-13 11:04:37,978 INFO UnstructuredSemantic: Applying semantic chunking to 1666 elements
+2026-02-13 11:04:37,996 INFO UnstructuredSemantic: Processing phy_chpq.pdf on cpu
+2026-02-13 11:04:37,996 INFO UnstructuredSemantic: Partitioning PDF: data\phy_chpq.pdf
+2026-02-13 11:05:38,492 INFO UnstructuredSemantic: Applying semantic chunking to 854 elements
+2026-02-13 11:05:38,539 INFO UnstructuredSemantic: Processing complete for cpu in 378.13s. Total chunks: 547
+2026-02-13 11:21:39,394 INFO UnstructuredSemantic: Processing c_111.pdf on cpu
+2026-02-13 11:21:39,394 INFO UnstructuredSemantic: Partitioning PDF: data\c_111.pdf
+2026-02-13 11:23:57,673 INFO UnstructuredSemantic: Applying semantic chunking to 2061 elements
+2026-02-13 11:23:57,698 INFO UnstructuredSemantic: Processing m_113.pdf on cpu
+2026-02-13 11:23:57,698 INFO UnstructuredSemantic: Partitioning PDF: data\m_113.pdf
+2026-02-13 11:25:08,087 INFO UnstructuredSemantic: Applying semantic chunking to 1667 elements
+2026-02-13 11:25:08,120 INFO UnstructuredSemantic: Processing phy_chpq.pdf on cpu
+2026-02-13 11:25:08,120 INFO UnstructuredSemantic: Partitioning PDF: data\phy_chpq.pdf
+2026-02-13 11:26:08,968 INFO UnstructuredSemantic: Applying semantic chunking to 854 elements
+2026-02-13 11:26:09,045 INFO UnstructuredSemantic: Processing complete for cpu in 269.59s. Total chunks: 547
+2026-02-13 11:26:09,152 INFO UnstructuredSemantic: Processing c_111.pdf on cuda
+2026-02-13 11:26:09,152 INFO UnstructuredSemantic: Partitioning PDF: data\c_111.pdf
+2026-02-13 11:28:26,370 INFO UnstructuredSemantic: Applying semantic chunking to 2061 elements
+2026-02-13 11:28:26,397 INFO UnstructuredSemantic: Processing m_113.pdf on cuda
+2026-02-13 11:28:26,397 INFO UnstructuredSemantic: Partitioning PDF: data\m_113.pdf
+2026-02-13 11:29:34,714 INFO UnstructuredSemantic: Applying semantic chunking to 1667 elements
+2026-02-13 11:29:34,737 INFO UnstructuredSemantic: Processing phy_chpq.pdf on cuda
+2026-02-13 11:29:34,737 INFO UnstructuredSemantic: Partitioning PDF: data\phy_chpq.pdf
+2026-02-13 11:30:24,230 INFO UnstructuredSemantic: Applying semantic chunking to 854 elements
+2026-02-13 11:30:24,278 INFO UnstructuredSemantic: Processing complete for cuda in 255.09s. Total chunks: 547

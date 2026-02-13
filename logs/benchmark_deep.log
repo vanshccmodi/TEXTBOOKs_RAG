@@ -1,0 +1,62 @@
+2026-02-13 13:42:37,353 INFO EmbeddingBenchmark: 
+============================================================
+TURBO MODE: RUNNING CORE 5 MODELS ON CUDA
+============================================================
+2026-02-13 13:42:38,016 INFO EmbeddingBenchmark: 
+[LOADING] Model: BGE-Small-V1.5
+2026-02-13 13:42:47,103 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:42:47,120 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:42:47,139 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.50 | MRR=0.62
+2026-02-13 13:42:47,997 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:42:48,014 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=0.50 | MRR=0.67
+2026-02-13 13:42:48,033 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:42:50,340 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:42:50,358 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:42:50,375 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:42:50,387 INFO EmbeddingBenchmark: 
+[LOADING] Model: Nomic-V1.5
+2026-02-13 13:43:09,686 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:43:09,704 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=0.50 | MRR=0.50
+2026-02-13 13:43:09,722 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.50 | MRR=0.67
+2026-02-13 13:43:13,484 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:43:13,503 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:43:13,522 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:43:22,102 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:43:22,119 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:43:22,137 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.50 | MRR=0.67
+2026-02-13 13:43:22,150 INFO EmbeddingBenchmark: 
+[LOADING] Model: GTE-Large
+2026-02-13 13:44:17,562 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:44:17,579 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=0.50 | MRR=0.75
+2026-02-13 13:44:17,597 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.50 | MRR=0.50
+2026-02-13 13:44:19,660 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:44:19,677 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=0.50 | MRR=0.75
+2026-02-13 13:44:19,695 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.50 | MRR=0.75
+2026-02-13 13:44:25,336 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:44:25,353 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:44:25,369 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.50 | MRR=0.50
+2026-02-13 13:44:25,381 INFO EmbeddingBenchmark: 
+[LOADING] Model: BGE-Large-V1.5
+2026-02-13 13:44:54,279 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:44:54,297 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=0.50 | MRR=0.75
+2026-02-13 13:44:54,315 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.00 | MRR=0.25
+2026-02-13 13:45:00,949 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:45:00,968 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=0.50 | MRR=0.75
+2026-02-13 13:45:00,985 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.00 | MRR=0.50
+2026-02-13 13:45:20,333 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:45:20,352 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:45:20,369 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.00 | MRR=0.42
+2026-02-13 13:45:20,383 INFO EmbeddingBenchmark: 
+[LOADING] Model: E5-Base-V2
+2026-02-13 13:46:19,174 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:46:19,195 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:46:19,217 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.50 | MRR=0.67
+2026-02-13 13:46:21,331 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:46:21,349 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=0.50 | MRR=0.75
+2026-02-13 13:46:21,366 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:46:27,010 INFO EmbeddingBenchmark:    [Chemistry ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:46:27,027 INFO EmbeddingBenchmark:    [Maths     ] Hit_1=1.00 | MRR=1.00
+2026-02-13 13:46:27,046 INFO EmbeddingBenchmark:    [Physics   ] Hit_1=0.00 | MRR=0.27
+2026-02-13 13:46:27,060 INFO EmbeddingBenchmark: 
+*** HYPER-FAST BENCHMARK COMPLETE ***
+

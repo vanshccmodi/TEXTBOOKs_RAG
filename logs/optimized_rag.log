@@ -1,0 +1,30 @@
+2026-02-13 11:11:37,230 INFO OptimizedRAG: Processing c_111.pdf on cpu
+2026-02-13 11:11:37,230 INFO OptimizedRAG: Partitioning PDF with Unstructured hi_res: data\c_111.pdf
+2026-02-13 11:14:09,714 INFO OptimizedRAG: Applying optimized semantic + token chunking to 2062 elements
+2026-02-13 11:14:09,751 INFO OptimizedRAG: Processing m_113.pdf on cpu
+2026-02-13 11:14:09,755 INFO OptimizedRAG: Partitioning PDF with Unstructured hi_res: data\m_113.pdf
+2026-02-13 11:15:40,639 INFO OptimizedRAG: Applying optimized semantic + token chunking to 1666 elements
+2026-02-13 11:15:40,662 INFO OptimizedRAG: Processing phy_chpq.pdf on cpu
+2026-02-13 11:15:40,665 INFO OptimizedRAG: Partitioning PDF with Unstructured hi_res: data\phy_chpq.pdf
+2026-02-13 11:16:40,720 INFO OptimizedRAG: Applying optimized semantic + token chunking to 854 elements
+2026-02-13 11:16:40,773 INFO OptimizedRAG: Processing complete for cpu in 303.51s. Total chunks: 484
+2026-02-13 11:39:22,901 INFO OptimizedRAG: Processing c_111.pdf on cpu
+2026-02-13 11:39:22,902 INFO OptimizedRAG: Partitioning PDF with Unstructured hi_res: data\c_111.pdf
+2026-02-13 11:41:41,539 INFO OptimizedRAG: Applying optimized semantic + token chunking to 2061 elements
+2026-02-13 11:41:41,572 INFO OptimizedRAG: Processing m_113.pdf on cpu
+2026-02-13 11:41:41,575 INFO OptimizedRAG: Partitioning PDF with Unstructured hi_res: data\m_113.pdf
+2026-02-13 11:42:50,670 INFO OptimizedRAG: Applying optimized semantic + token chunking to 1667 elements
+2026-02-13 11:42:50,692 INFO OptimizedRAG: Processing phy_chpq.pdf on cpu
+2026-02-13 11:42:50,694 INFO OptimizedRAG: Partitioning PDF with Unstructured hi_res: data\phy_chpq.pdf
+2026-02-13 11:43:40,689 INFO OptimizedRAG: Applying optimized semantic + token chunking to 854 elements
+2026-02-13 11:43:40,746 INFO OptimizedRAG: Processing complete for cpu in 257.80s. Total chunks: 484
+2026-02-13 11:43:40,829 INFO OptimizedRAG: Processing c_111.pdf on cuda
+2026-02-13 11:43:40,830 INFO OptimizedRAG: Partitioning PDF with Unstructured hi_res: data\c_111.pdf
+2026-02-13 11:45:39,132 INFO OptimizedRAG: Applying optimized semantic + token chunking to 2061 elements
+2026-02-13 11:45:39,164 INFO OptimizedRAG: Processing m_113.pdf on cuda
+2026-02-13 11:45:39,167 INFO OptimizedRAG: Partitioning PDF with Unstructured hi_res: data\m_113.pdf
+2026-02-13 11:46:48,178 INFO OptimizedRAG: Applying optimized semantic + token chunking to 1667 elements
+2026-02-13 11:46:48,200 INFO OptimizedRAG: Processing phy_chpq.pdf on cuda
+2026-02-13 11:46:48,203 INFO OptimizedRAG: Partitioning PDF with Unstructured hi_res: data\phy_chpq.pdf
+2026-02-13 11:47:38,264 INFO OptimizedRAG: Applying optimized semantic + token chunking to 854 elements
+2026-02-13 11:47:38,320 INFO OptimizedRAG: Processing complete for cuda in 237.45s. Total chunks: 484

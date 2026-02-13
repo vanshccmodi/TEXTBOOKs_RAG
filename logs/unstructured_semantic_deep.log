@@ -1,0 +1,46 @@
+2026-02-13 12:02:14,536 INFO UnstructuredSemantic: 
+############################################################
+### STARTING UNSTRUCTURED SEMANTIC: CPU ###
+############################################################
+2026-02-13 12:02:15,372 INFO UnstructuredSemantic: Processing c_111.pdf ON cpu
+2026-02-13 12:02:15,372 INFO UnstructuredSemantic: ==== PARTITIONING PDF: data\c_111.pdf ====
+2026-02-13 12:04:35,187 INFO UnstructuredSemantic: Partitioning complete in 139.82s. Found 2061 base elements.
+2026-02-13 12:04:35,188 INFO UnstructuredSemantic: Element Breakdown: {'Image': 545, 'UncategorizedText': 1127, 'NarrativeText': 246, 'ListItem': 53, 'Title': 22, 'PageBreak': 28, 'Formula': 28, 'Table': 11, 'FigureCaption': 1}
+2026-02-13 12:04:35,188 INFO UnstructuredSemantic: Applying semantic chunking (title strategy). Target size: 1000
+2026-02-13 12:04:35,231 INFO UnstructuredSemantic: Semantic chunking produced 276 chunks in 0.04s
+2026-02-13 12:04:35,236 INFO UnstructuredSemantic: Processing m_113.pdf ON cpu
+2026-02-13 12:04:35,236 INFO UnstructuredSemantic: ==== PARTITIONING PDF: data\m_113.pdf ====
+2026-02-13 12:06:08,430 INFO UnstructuredSemantic: Partitioning complete in 93.19s. Found 1667 base elements.
+2026-02-13 12:06:08,430 INFO UnstructuredSemantic: Element Breakdown: {'Image': 68, 'UncategorizedText': 1401, 'NarrativeText': 91, 'PageBreak': 33, 'FigureCaption': 2, 'Table': 7, 'Formula': 58, 'ListItem': 5, 'Title': 2}
+2026-02-13 12:06:08,430 INFO UnstructuredSemantic: Applying semantic chunking (title strategy). Target size: 1000
+2026-02-13 12:06:08,450 INFO UnstructuredSemantic: Semantic chunking produced 151 chunks in 0.02s
+2026-02-13 12:06:08,452 INFO UnstructuredSemantic: Processing phy_chpq.pdf ON cpu
+2026-02-13 12:06:08,452 INFO UnstructuredSemantic: ==== PARTITIONING PDF: data\phy_chpq.pdf ====
+2026-02-13 12:07:00,249 INFO UnstructuredSemantic: Partitioning complete in 51.80s. Found 854 base elements.
+2026-02-13 12:07:00,249 INFO UnstructuredSemantic: Element Breakdown: {'Image': 436, 'UncategorizedText': 285, 'NarrativeText': 78, 'PageBreak': 13, 'Formula': 7, 'FigureCaption': 1, 'Table': 4, 'ListItem': 29, 'Title': 1}
+2026-02-13 12:07:00,249 INFO UnstructuredSemantic: Applying semantic chunking (title strategy). Target size: 1000
+2026-02-13 12:07:00,260 INFO UnstructuredSemantic: Semantic chunking produced 120 chunks in 0.01s
+2026-02-13 12:07:00,315 INFO UnstructuredSemantic: Finished processing on cpu in 284.89s. Total chunks: 547
+2026-02-13 12:07:00,328 INFO UnstructuredSemantic: 
+############################################################
+### STARTING UNSTRUCTURED SEMANTIC: CUDA ###
+############################################################
+2026-02-13 12:07:00,396 INFO UnstructuredSemantic: Processing c_111.pdf ON cuda
+2026-02-13 12:07:00,396 INFO UnstructuredSemantic: ==== PARTITIONING PDF: data\c_111.pdf ====
+2026-02-13 12:09:19,085 INFO UnstructuredSemantic: Partitioning complete in 138.69s. Found 2061 base elements.
+2026-02-13 12:09:19,085 INFO UnstructuredSemantic: Element Breakdown: {'Image': 545, 'UncategorizedText': 1127, 'NarrativeText': 246, 'ListItem': 53, 'Title': 22, 'PageBreak': 28, 'Formula': 28, 'Table': 11, 'FigureCaption': 1}
+2026-02-13 12:09:19,085 INFO UnstructuredSemantic: Applying semantic chunking (title strategy). Target size: 1000
+2026-02-13 12:09:19,112 INFO UnstructuredSemantic: Semantic chunking produced 276 chunks in 0.03s
+2026-02-13 12:09:19,116 INFO UnstructuredSemantic: Processing m_113.pdf ON cuda
+2026-02-13 12:09:19,116 INFO UnstructuredSemantic: ==== PARTITIONING PDF: data\m_113.pdf ====
+2026-02-13 12:10:29,051 INFO UnstructuredSemantic: Partitioning complete in 69.93s. Found 1667 base elements.
+2026-02-13 12:10:29,052 INFO UnstructuredSemantic: Element Breakdown: {'Image': 68, 'UncategorizedText': 1401, 'NarrativeText': 91, 'PageBreak': 33, 'FigureCaption': 2, 'Table': 7, 'Formula': 58, 'ListItem': 5, 'Title': 2}
+2026-02-13 12:10:29,052 INFO UnstructuredSemantic: Applying semantic chunking (title strategy). Target size: 1000
+2026-02-13 12:10:29,071 INFO UnstructuredSemantic: Semantic chunking produced 151 chunks in 0.02s
+2026-02-13 12:10:29,077 INFO UnstructuredSemantic: Processing phy_chpq.pdf ON cuda
+2026-02-13 12:10:29,077 INFO UnstructuredSemantic: ==== PARTITIONING PDF: data\phy_chpq.pdf ====
+2026-02-13 12:11:19,896 INFO UnstructuredSemantic: Partitioning complete in 50.82s. Found 854 base elements.
+2026-02-13 12:11:19,896 INFO UnstructuredSemantic: Element Breakdown: {'Image': 436, 'UncategorizedText': 285, 'NarrativeText': 78, 'PageBreak': 13, 'Formula': 7, 'FigureCaption': 1, 'Table': 4, 'ListItem': 29, 'Title': 1}
+2026-02-13 12:11:19,896 INFO UnstructuredSemantic: Applying semantic chunking (title strategy). Target size: 1000
+2026-02-13 12:11:19,908 INFO UnstructuredSemantic: Semantic chunking produced 120 chunks in 0.01s
+2026-02-13 12:11:19,955 INFO UnstructuredSemantic: Finished processing on cuda in 259.52s. Total chunks: 547

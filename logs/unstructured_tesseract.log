@@ -1,0 +1,30 @@
+2026-02-13 11:05:46,876 INFO UnstructuredTesseract: Processing c_111.pdf on cpu
+2026-02-13 11:05:46,876 INFO UnstructuredTesseract: Partitioning PDF with Tesseract: data\c_111.pdf
+2026-02-13 11:08:18,390 INFO UnstructuredTesseract: Applying semantic chunking (title strategy) to 2062 elements
+2026-02-13 11:08:18,442 INFO UnstructuredTesseract: Processing m_113.pdf on cpu
+2026-02-13 11:08:18,442 INFO UnstructuredTesseract: Partitioning PDF with Tesseract: data\m_113.pdf
+2026-02-13 11:10:14,415 INFO UnstructuredTesseract: Applying semantic chunking (title strategy) to 1666 elements
+2026-02-13 11:10:14,433 INFO UnstructuredTesseract: Processing phy_chpq.pdf on cpu
+2026-02-13 11:10:14,433 INFO UnstructuredTesseract: Partitioning PDF with Tesseract: data\phy_chpq.pdf
+2026-02-13 11:11:19,666 INFO UnstructuredTesseract: Applying semantic chunking (title strategy) to 854 elements
+2026-02-13 11:11:19,744 INFO UnstructuredTesseract: Processing complete for cpu in 332.81s. Total chunks: 547
+2026-02-13 11:30:32,284 INFO UnstructuredTesseract: Processing c_111.pdf on cpu
+2026-02-13 11:30:32,284 INFO UnstructuredTesseract: Partitioning PDF with Tesseract: data\c_111.pdf
+2026-02-13 11:32:38,727 INFO UnstructuredTesseract: Applying semantic chunking (title strategy) to 2061 elements
+2026-02-13 11:32:38,757 INFO UnstructuredTesseract: Processing m_113.pdf on cpu
+2026-02-13 11:32:38,757 INFO UnstructuredTesseract: Partitioning PDF with Tesseract: data\m_113.pdf
+2026-02-13 11:33:47,449 INFO UnstructuredTesseract: Applying semantic chunking (title strategy) to 1667 elements
+2026-02-13 11:33:47,467 INFO UnstructuredTesseract: Processing phy_chpq.pdf on cpu
+2026-02-13 11:33:47,467 INFO UnstructuredTesseract: Partitioning PDF with Tesseract: data\phy_chpq.pdf
+2026-02-13 11:34:37,209 INFO UnstructuredTesseract: Applying semantic chunking (title strategy) to 854 elements
+2026-02-13 11:34:37,259 INFO UnstructuredTesseract: Processing complete for cpu in 244.94s. Total chunks: 547
+2026-02-13 11:34:37,340 INFO UnstructuredTesseract: Processing c_111.pdf on cuda
+2026-02-13 11:34:37,340 INFO UnstructuredTesseract: Partitioning PDF with Tesseract: data\c_111.pdf
+2026-02-13 11:36:36,956 INFO UnstructuredTesseract: Applying semantic chunking (title strategy) to 2061 elements
+2026-02-13 11:36:36,999 INFO UnstructuredTesseract: Processing m_113.pdf on cuda
+2026-02-13 11:36:36,999 INFO UnstructuredTesseract: Partitioning PDF with Tesseract: data\m_113.pdf
+2026-02-13 11:38:03,606 INFO UnstructuredTesseract: Applying semantic chunking (title strategy) to 1667 elements
+2026-02-13 11:38:03,637 INFO UnstructuredTesseract: Processing phy_chpq.pdf on cuda
+2026-02-13 11:38:03,637 INFO UnstructuredTesseract: Partitioning PDF with Tesseract: data\phy_chpq.pdf
+2026-02-13 11:39:03,950 INFO UnstructuredTesseract: Applying semantic chunking (title strategy) to 854 elements
+2026-02-13 11:39:04,024 INFO UnstructuredTesseract: Processing complete for cuda in 266.63s. Total chunks: 547

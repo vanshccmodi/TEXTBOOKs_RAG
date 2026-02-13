@@ -1,0 +1,15 @@
+mlflow
+pytesseract
+pillow
+pymupdf
+langchain-core
+unstructured[pdf]
+langchain-text-splitters
+numpy
+sentence-transformers
+scikit-learn
+python-magic
+libmagic
+torch
+torchvision
+onnxruntime-gpu
